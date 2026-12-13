@@ -19,10 +19,12 @@ The established palette favors deep and mid blues, warm cream, natural wood, and
 - Keep important people, objects, and gestures legible at the size where a website or app will display the image. Prefer a compact composition with natural spacing.
 - Show believable poses and hands. Check the number of arms and hands, finger placement, object contact, and how held items sit in the hands.
 - Do not add decorative text, logos, watermarks, or detailed interface copy. Any interface or diagram should be simple and secondary to the subject.
+- Object-only illustrations belong to this collection too. They must contain no people and use the same palette, lighting, and rendering as the character artwork.
 
 ## Background and edges
 
 - Deliver artwork as a PNG with a genuine transparent background unless a consuming surface specifically requires an opaque image.
+- Web-only full-bleed backgrounds are the one exception to the PNG rule: they ship as WebP, because they are opaque by design and a PNG copy would add tens of megabytes to every Swift bundle. Name them `*-hero-background-vN.webp` or `*-hero.webp`.
 - Do not place the scene on a colored or white rectangular canvas. Do not add a card, frame, border, full-image outline, vignette, background gradient, glow, or a blanket fade around the artwork.
 - Preserve the scene's natural silhouette. Use alpha only for normal antialiasing and local translucency that belongs to an object; do not deliberately feather the entire perimeter.
 - Keep contact shadows close to the objects that cast them. Avoid ambient color fields that appear as a background when composited on a page.

@@ -2,7 +2,9 @@
 
 📖 English | [中文版](README_zh.md)
 
-Shared PNG illustration assets for Lumi Softworks Swift and JavaScript projects. This compact release contains 34 selected `-v4` illustrations and the six images from the package’s first commit, retained as original references. Applications should use the `-v4` image for a subject when one exists; `incident-log-illustration.png` remains the preferred character-style reference.
+Shared illustration assets for Lumi Softworks Swift and JavaScript projects. This compact release contains 34 selected `-v4` illustrations and the six images from the package’s first commit, retained as original references. Applications should use the `-v4` image for a subject when one exists; `incident-log-illustration.png` remains the preferred character-style reference.
+
+It also contains the artwork contributed from kuaiyizhi: 37 transparent 1024×1024 `*-illustration.png` cutouts (17 with people, 20 object-only) and 13 opaque WebP hero backgrounds for web surfaces.
 
 ## Swift Package Manager
 

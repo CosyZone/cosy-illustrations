@@ -2,7 +2,9 @@
 
 📖 [中文版](README_zh.md) | [English](README.md)
 
-Lumi Softworks 的 Swift 与 JavaScript 项目共享的 PNG 插画资源。本精简版本包含 34 张精选 `-v4` 插画，以及包首次提交时的六张图片（保留为原始参考）。应用在存在某主题的 `-v4` 图片时应优先使用它；`incident-log-illustration.png` 仍是首选的人物风格参考。
+Lumi Softworks 的 Swift 与 JavaScript 项目共享的插画资源。本精简版本包含 34 张精选 `-v4` 插画，以及包首次提交时的六张图片（保留为原始参考）。应用在存在某主题的 `-v4` 图片时应优先使用它；`incident-log-illustration.png` 仍是首选的人物风格参考。
+
+此外还包含从 kuaiyizhi 并入的插画：37 张 1024×1024 的透明 `*-illustration.png`（17 张有人物，20 张只有物体），以及 13 张用于网页的 WebP 不透明 hero 背景。
 
 ## Swift Package Manager
 
