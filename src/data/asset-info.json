@@ -83,6 +83,12 @@
     "bytes": 951327,
     "transparent": true
   },
+  "bug-hunt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1035222,
+    "transparent": true
+  },
   "build-workbench-kit-v1.webp": {
     "width": 1030,
     "height": 774,
@@ -213,6 +219,12 @@
     "width": 1536,
     "height": 1024,
     "bytes": 1764361,
+    "transparent": true
+  },
+  "design-studio-desk-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1108614,
     "transparent": true
   },
   "designer-v4.png": {
@@ -395,6 +407,12 @@
     "bytes": 100342,
     "transparent": true
   },
+  "graduation-cap-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 921230,
+    "transparent": true
+  },
   "home-knowledge-hero.webp": {
     "width": 1536,
     "height": 1024,
@@ -539,6 +557,12 @@
     "bytes": 1445329,
     "transparent": true
   },
+  "library-shelf-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1871893,
+    "transparent": true
+  },
   "loading-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -591,6 +615,12 @@
     "width": 1536,
     "height": 1024,
     "bytes": 1900837,
+    "transparent": true
+  },
+  "morning-coffee-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 983599,
     "transparent": true
   },
   "netpause-shield-v1.png": {
@@ -647,16 +677,34 @@
     "bytes": 1073810,
     "transparent": true
   },
+  "password-vault-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1277840,
+    "transparent": true
+  },
   "payment-wallet-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 760081,
     "transparent": true
   },
+  "piano-keys-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1310349,
+    "transparent": true
+  },
   "playmoment-tabletop-games-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1081997,
+    "transparent": true
+  },
+  "podcast-studio-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1397643,
     "transparent": true
   },
   "pricing-illustration.png": {
@@ -677,10 +725,22 @@
     "bytes": 40252,
     "transparent": false
   },
+  "reading-nook-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1187815,
+    "transparent": true
+  },
   "reelpod-video-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1345934,
+    "transparent": true
+  },
+  "retro-handheld-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1485292,
     "transparent": true
   },
   "rocket-launch-illustration.png": {
@@ -725,6 +785,12 @@
     "bytes": 1081209,
     "transparent": true
   },
+  "server-rack-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1717364,
+    "transparent": true
+  },
   "service-availability-hero-background-v1.webp": {
     "width": 2058,
     "height": 764,
@@ -749,6 +815,12 @@
     "bytes": 1175998,
     "transparent": true
   },
+  "smart-desk-gadgets-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1369803,
+    "transparent": true
+  },
   "something-went-wrong-v4.png": {
     "width": 1254,
     "height": 1254,
@@ -767,6 +839,12 @@
     "bytes": 1149678,
     "transparent": true
   },
+  "storefront-market-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1426109,
+    "transparent": true
+  },
   "success-illustration.png": {
     "width": 1024,
     "height": 1024,
@@ -783,6 +861,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 1126856,
+    "transparent": true
+  },
+  "tea-time-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1076079,
     "transparent": true
   },
   "teacher-v4.png": {
@@ -815,6 +899,12 @@
     "bytes": 119702,
     "transparent": true
   },
+  "thank-you-note-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1234741,
+    "transparent": true
+  },
   "ticktone-metronome-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -825,6 +915,12 @@
     "width": 1254,
     "height": 1254,
     "bytes": 681917,
+    "transparent": true
+  },
+  "trophy-award-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 981814,
     "transparent": true
   },
   "values-hero-background-v1.webp": {

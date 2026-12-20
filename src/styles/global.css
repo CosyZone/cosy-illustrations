@@ -1172,8 +1172,12 @@ button {
 	.category-list {
 		flex-direction: column;
 		gap: 0.25rem;
-		overflow: visible;
+		max-height: calc(100vh - 7rem);
+		overflow-x: visible;
+		overflow-y: auto;
+		overscroll-behavior: contain;
 		padding-bottom: 0;
+		padding-right: 0.25rem;
 	}
 }
 
