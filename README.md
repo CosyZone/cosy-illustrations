@@ -1,12 +1,12 @@
 # Cosy Illustrations
 
-与 [Cosy UI](https://github.com/CosyZone/cosy-ui) 配套的插画资源站：浏览 159 张原创插画与网页背景，支持大图预览、搜索筛选，并可直接下载高清原图。
+与 [Cosy UI](https://github.com/CosyZone/cosy-ui) 配套的插画资源站：浏览 175 张原创插画与网页背景，支持大图预览、搜索筛选，并可直接下载高清原图。
 
 站点为 Astro 静态站，采用中文界面与暖色纸张视觉，支持桌面与移动端。
 
 ## 功能
 
-- **图库**：159 张插画与网页背景（106 张透明 PNG、37 张透明 WebP、13 张 WebP 网页背景、3 张不透明 WebP 入口卡片），按 20 个分类整理
+- **图库**：175 张插画与网页背景（122 张透明 PNG、37 张透明 WebP、13 张 WebP 网页背景、3 张不透明 WebP 入口卡片），按 20 个分类整理
 - **搜索与筛选**：左侧分类栏与格式开关实时筛选图库，支持 URL 查询参数（`?category=tech&format=PNG`）；页头右上角搜索弹层支持 `⌘K` / `Ctrl+K` 打开，按标题、主题、标签或文件名查找并直达详情页
 - **快速预览**：点击卡片打开预览弹层，支持键盘左右切换、复制署名、下载原图（可带修饰键点击进入详情页）
 - **详情页**：每张插画独立静态页面，包含元数据、下载、署名复制与同类推荐
@@ -54,7 +54,7 @@ pnpm dlx wrangler deploy
 
 ```
 src/
-  assets/illustrations/   159 张原始插画资源（Astro 图像管线处理）
+  assets/illustrations/   175 张原始插画资源（Astro 图像管线处理）
   components/             SiteHeader、SearchDialog、SiteFooter、IllustrationCard
   data/
     illustrations.ts      插画元数据、分类、slug 与站内数据

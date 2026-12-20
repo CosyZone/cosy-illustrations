@@ -143,6 +143,12 @@
     "bytes": 1160759,
     "transparent": true
   },
+  "circuit-lab-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1339699,
+    "transparent": true
+  },
   "cisum-audio-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -233,6 +239,12 @@
     "bytes": 1608380,
     "transparent": true
   },
+  "developer-toolbox-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1715546,
+    "transparent": true
+  },
   "devices-responsive-illustration.png": {
     "width": 1024,
     "height": 1024,
@@ -321,6 +333,12 @@
     "width": 1536,
     "height": 1024,
     "bytes": 1425817,
+    "transparent": true
+  },
+  "finance-ledger-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1420513,
     "transparent": true
   },
   "founding-story-hero-background-v1.webp": {
@@ -419,6 +437,12 @@
     "bytes": 129460,
     "transparent": false
   },
+  "home-mortgage-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1354602,
+    "transparent": true
+  },
   "idea-lightbulb-illustration.png": {
     "width": 1024,
     "height": 1024,
@@ -435,6 +459,12 @@
     "width": 1009,
     "height": 777,
     "bytes": 80254,
+    "transparent": true
+  },
+  "interview-whiteboard-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1051335,
     "transparent": true
   },
   "kaoyan-card-computer-408-v1.webp": {
@@ -611,6 +641,24 @@
     "bytes": 1677753,
     "transparent": true
   },
+  "math-abacus-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1238650,
+    "transparent": true
+  },
+  "math-geometry-set-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1170842,
+    "transparent": true
+  },
+  "mcp-plugboard-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1339712,
+    "transparent": true
+  },
   "meeting-v4.png": {
     "width": 1536,
     "height": 1024,
@@ -621,6 +669,18 @@
     "width": 1024,
     "height": 1024,
     "bytes": 983599,
+    "transparent": true
+  },
+  "music-rhythm-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1111077,
+    "transparent": true
+  },
+  "nature-specimen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 2054339,
     "transparent": true
   },
   "netpause-shield-v1.png": {
@@ -659,6 +719,12 @@
     "bytes": 1257262,
     "transparent": true
   },
+  "optics-prism-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 779309,
+    "transparent": true
+  },
   "package-delivery-illustration.png": {
     "width": 1024,
     "height": 1024,
@@ -687,6 +753,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 760081,
+    "transparent": true
+  },
+  "physics-pendulum-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 874339,
     "transparent": true
   },
   "piano-keys-v1.png": {
@@ -863,6 +935,12 @@
     "bytes": 1126856,
     "transparent": true
   },
+  "system-design-board-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1249109,
+    "transparent": true
+  },
   "tea-time-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -911,6 +989,12 @@
     "bytes": 846383,
     "transparent": true
   },
+  "time-manager-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1083566,
+    "transparent": true
+  },
   "to-the-moon-v4.png": {
     "width": 1254,
     "height": 1254,
@@ -941,6 +1025,12 @@
     "bytes": 1161909,
     "transparent": true
   },
+  "vision-test-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 896327,
+    "transparent": true
+  },
   "wakey-break-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -951,6 +1041,12 @@
     "width": 1254,
     "height": 1254,
     "bytes": 961817,
+    "transparent": true
+  },
+  "writing-workshop-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1129301,
     "transparent": true
   }
 }
