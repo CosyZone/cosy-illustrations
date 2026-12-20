@@ -66,6 +66,7 @@ src/
     license.astro         使用许可
     404.astro             404 页面
     search-index.json.ts  搜索弹层索引（构建时生成）
+    llms.txt.ts           AI 助手用的站点与插画索引（构建时生成 /llms.txt）
   scripts/                页头滚动与剪贴板复制
   styles/global.css       设计系统
 ```

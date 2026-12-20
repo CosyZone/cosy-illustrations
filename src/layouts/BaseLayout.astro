@@ -5,7 +5,7 @@ import "@fontsource/instrument-serif/400-italic.css";
 import "../styles/global.css";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-import { SITE_NAME } from "../data/illustrations";
+import { SITE_NAME, libraryStats } from "../data/illustrations";
 
 interface Props {
 	title?: string;
@@ -14,7 +14,7 @@ interface Props {
 
 const {
 	title = `${SITE_NAME} · 免费可商用的高清插画库`,
-	description = "130 张高清插画与网页背景，透明 PNG 与 WebP 即下即用。个人与商业项目均可免费使用，只需保留署名。",
+	description = `${libraryStats.total} 张高清插画与网页背景，透明 PNG 与 WebP 即下即用。个人与商业项目均可免费使用，只需保留署名。`,
 } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
 ---
@@ -29,6 +29,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
 		<meta name="description" content={description} />
 		<link rel="canonical" href={canonicalURL} />
 		<link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
+		<link rel="alternate" type="text/markdown" href="/llms.txt" />
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content={SITE_NAME} />
 		<meta property="og:title" content={title} />
