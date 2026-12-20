@@ -32,9 +32,9 @@ pnpm preview    # 本地预览构建产物
 
 ## 部署到 Cloudflare Workers
 
-站点是纯静态文件，通过 Cloudflare Workers Static Assets 托管，配置文件见 `wrangler.jsonc`，自定义域名为 `illustrations.coffic.cn`。
+站点是纯静态文件，通过 Cloudflare Workers Static Assets 托管，配置文件见 `wrangler.jsonc`，自定义域名为 `illustrations.coffic.cn`。推送到 `main` 后，`.github/workflows/deploy-cloudflare.yml` 会先检查、构建，再通过 `wrangler-action` 自动部署；仓库 Actions secrets 需配置 `CLOUDFLARE_API_TOKEN` 与 `CLOUDFLARE_ACCOUNT_ID`。
 
-首次部署或本地重新部署：
+本地手动部署：
 
 ```bash
 pnpm build
