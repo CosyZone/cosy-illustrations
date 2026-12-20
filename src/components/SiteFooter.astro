@@ -2,6 +2,12 @@
 import { LICENSE_NAME, LICENSE_URL, REPO_URL, SITE_NAME } from "../data/illustrations";
 
 const year = new Date().getFullYear();
+const companyLinks = [
+	{ label: "CofficLab 官网", href: "https://www.coffic.cn/zh-cn/" },
+	{ label: "快易知", href: "https://www.kuaiyizhi.cn/zh-cn/" },
+	{ label: "Cosy UI", href: "https://ui.coffic.cn/" },
+	{ label: "全部产品", href: "https://www.coffic.cn/zh-cn/products" },
+];
 ---
 
 <footer class="site-footer">
@@ -22,11 +28,24 @@ const year = new Date().getFullYear();
 				© {year} CofficLab · {SITE_NAME} · 插画采用 {LICENSE_NAME} 许可
 			</p>
 		</div>
-		<nav class="site-footer__links" aria-label="页脚导航">
-			<a href="/#gallery">图库</a>
-			<a href="/license/">使用许可</a>
-			<a href={LICENSE_URL} target="_blank" rel="noreferrer">{LICENSE_NAME}</a>
-			<a href={REPO_URL} target="_blank" rel="noreferrer">GitHub</a>
-		</nav>
+		<div class="site-footer__nav">
+			<div class="site-footer__group">
+				<p class="site-footer__heading">本站</p>
+				<nav class="site-footer__links" aria-label="页脚导航">
+					<a href="/#gallery">图库</a>
+					<a href="/license/">使用许可</a>
+					<a href={LICENSE_URL} target="_blank" rel="noreferrer">{LICENSE_NAME}</a>
+					<a href={REPO_URL} target="_blank" rel="noreferrer">GitHub</a>
+				</nav>
+			</div>
+			<div class="site-footer__group">
+				<p class="site-footer__heading">CofficLab</p>
+				<nav class="site-footer__links" aria-label="CofficLab 产品">
+					{companyLinks.map((link) => (
+						<a href={link.href} target="_blank" rel="noopener">{link.label}</a>
+					))}
+				</nav>
+			</div>
+		</div>
 	</div>
 </footer>

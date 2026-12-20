@@ -16,6 +16,7 @@ const {
 	title = `${SITE_NAME} · 免费可商用的高清插画库`,
 	description = "130 张高清插画与网页背景，透明 PNG 与 WebP 即下即用。个人与商业项目均可免费使用，只需保留署名。",
 } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
 ---
 
 <!doctype html>
@@ -26,10 +27,13 @@ const {
 		<meta name="generator" content={Astro.generator} />
 		<meta name="theme-color" content="#f7f3ea" />
 		<meta name="description" content={description} />
+		<link rel="canonical" href={canonicalURL} />
+		<link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content={SITE_NAME} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonicalURL} />
 		<meta property="og:locale" content="zh_CN" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://illustrations.coffic.cn/sitemap-index.xml
