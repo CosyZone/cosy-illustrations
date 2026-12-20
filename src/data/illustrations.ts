@@ -574,6 +574,13 @@ const META: Record<string, RawMeta> = {
 		category: "learning",
 		tags: ["考研", "心理学", "312", "大脑", "psychology"],
 	},
+	"kuzee-notes-v1.png": {
+		title: "伏案写笔记",
+		titleEn: "Taking notes",
+		description: "女生在木桌前用钢笔写笔记，旁边放着书本、便签卡片与木盒，适合学习与知识整理场景。",
+		category: "learning",
+		tags: ["人物", "笔记", "学习", "书写", "kuzee", "notes"],
+	},
 
 	// ---------- 工作协作 ----------
 	"checkout-illustration.png": {
@@ -687,6 +694,20 @@ const META: Record<string, RawMeta> = {
 		description: "戴耳麦的女性客服，适合帮助中心、客服与咨询。",
 		category: "work",
 		tags: ["人物", "客服", "帮助", "耳麦", "support"],
+	},
+	"gitok-project-board-v1.png": {
+		title: "项目看板与分支",
+		titleEn: "Project board and branches",
+		description: "木框看板上贴着任务卡片与分支连线，搭配搪瓷杯、卷起的蓝图与小旗，适合项目与版本管理主题。",
+		category: "work",
+		tags: ["物件", "看板", "项目", "分支", "gitok", "project"],
+	},
+	"bookletmaker-booklet-v1.png": {
+		title: "小册子装订",
+		titleEn: "Booklet making",
+		description: "彩色封面小册子、布面笔记本、折叠纸叠、装订夹与折纸刀，适合印刷装订与手作主题。",
+		category: "work",
+		tags: ["物件", "装订", "小册子", "纸张", "bookletmaker", "binding"],
 	},
 
 	// ---------- 科技产品 ----------
@@ -816,6 +837,41 @@ const META: Record<string, RawMeta> = {
 		category: "tech",
 		tags: ["内容保护", "挂锁", "封蜡", "权限", "content guard"],
 	},
+	"lumi-assistant-v1.png": {
+		title: "桌面 AI 助手",
+		titleEn: "Desktop AI assistant",
+		description: "戴眼镜的女生坐在木桌前使用笔记本，身旁悬浮着可爱的助手机器人与应用图标，适合 AI 助手与效率工具。",
+		category: "tech",
+		tags: ["人物", "AI", "助手", "桌面", "lumi", "assistant"],
+	},
+	"lode-database-v1.png": {
+		title: "数据库与检索",
+		titleEn: "Database and search",
+		description: "蓝色数据库、卡片抽屉、深色查询面板、木质看板与放大镜，适合数据库、检索与归档主题。",
+		category: "tech",
+		tags: ["物件", "数据库", "查询", "放大镜", "lode", "database"],
+	},
+	"diskdeck-drive-v1.png": {
+		title: "硬盘托盘与速度表盘",
+		titleEn: "Drive tray and speed gauge",
+		description: "滑盖硬盘盒露出盘片与木块，配黄铜表盘和波形卡片，适合存储、传输与测速主题。",
+		category: "tech",
+		tags: ["物件", "硬盘", "存储", "测速", "diskdeck", "storage"],
+	},
+	"netpause-shield-v1.png": {
+		title: "网络暂停防护",
+		titleEn: "Network pause shield",
+		description: "带暂停符号的深蓝盾牌、地球仪、应用卡片与开关由青色节点线相连，适合网络安全与专注工具。",
+		category: "tech",
+		tags: ["物件", "网络", "盾牌", "暂停", "netpause", "security"],
+	},
+	"cosy-ui-components-v1.png": {
+		title: "触感 UI 组件",
+		titleEn: "Tactile UI components",
+		description: "深蓝与黄铜质感的开关、滑块、按钮、旋钮、色卡与卡片组件，适合界面设计与组件库主题。",
+		category: "tech",
+		tags: ["物件", "UI", "组件", "开关", "cosy ui", "components"],
+	},
 
 	// ---------- 生活灵感 ----------
 	"launch-v4.png": {
@@ -859,6 +915,41 @@ const META: Record<string, RawMeta> = {
 		description: "火箭、星球与月亮，适合目标、梦想与发射。",
 		category: "life",
 		tags: ["火箭", "月球", "梦想", "物件", "moon"],
+	},
+	"cisum-audio-v1.png": {
+		title: "音频与黑胶",
+		titleEn: "Audio and vinyl",
+		description: "深蓝耳机、黑胶唱片、极简播放器与音叉，适合音乐、播客与音频产品。",
+		category: "life",
+		tags: ["物件", "音频", "耳机", "黑胶", "cisum", "music"],
+	},
+	"playmoment-tabletop-games-v1.png": {
+		title: "桌面棋类合集",
+		titleEn: "Tabletop games",
+		description: "木质棋盘、黑白棋子、国际象棋骑士、骰子、井字棋、沙漏与积木块组成的桌游合集。",
+		category: "life",
+		tags: ["物件", "桌游", "棋盘", "游戏", "playmoment", "games"],
+	},
+	"reelpod-video-v1.png": {
+		title: "视频与播客制作",
+		titleEn: "Video and podcast",
+		description: "场记板、胶片盘、胶片卷、耳机、麦克风与播放器卡片，适合视频和音频内容。",
+		category: "life",
+		tags: ["物件", "视频", "电影", "播客", "reelpod", "video"],
+	},
+	"ticktone-metronome-v1.png": {
+		title: "木质节拍器",
+		titleEn: "Wooden metronome",
+		description: "木质金字塔节拍器配黄铜摆锤，旁边有音叉、铜铃与三颗彩球，适合节拍与专注主题。",
+		category: "life",
+		tags: ["物件", "节拍器", "音乐", "节奏", "ticktone", "metronome"],
+	},
+	"wakey-break-v1.png": {
+		title: "捧杯小憩",
+		titleEn: "Warm drink break",
+		description: "男生闭眼双手捧着热杯，桌上放着沙漏与蓝色小书，适合休息提醒与放松场景。",
+		category: "life",
+		tags: ["人物", "休息", "热饮", "沙漏", "wakey", "break"],
 	},
 
 	// ---------- 界面状态 ----------

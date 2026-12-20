@@ -71,6 +71,12 @@
     "bytes": 62348,
     "transparent": true
   },
+  "bookletmaker-booklet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1037884,
+    "transparent": true
+  },
   "books-course-illustration.png": {
     "width": 1024,
     "height": 1024,
@@ -131,6 +137,12 @@
     "bytes": 1160759,
     "transparent": true
   },
+  "cisum-audio-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 967097,
+    "transparent": true
+  },
   "cloud-server-illustration.png": {
     "width": 1024,
     "height": 1024,
@@ -173,6 +185,12 @@
     "bytes": 37638,
     "transparent": false
   },
+  "cosy-ui-components-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1026637,
+    "transparent": true
+  },
   "course-pricing-hero-background-v1.webp": {
     "width": 2059,
     "height": 764,
@@ -207,6 +225,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 782947,
+    "transparent": true
+  },
+  "diskdeck-drive-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 981703,
     "transparent": true
   },
   "document-search-illustration.png": {
@@ -339,6 +363,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 765854,
+    "transparent": true
+  },
+  "gitok-project-board-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1134395,
     "transparent": true
   },
   "goal-setting-v4.png": {
@@ -491,6 +521,12 @@
     "bytes": 87758,
     "transparent": true
   },
+  "kuzee-notes-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1402992,
+    "transparent": true
+  },
   "landing-page-v4.png": {
     "width": 1536,
     "height": 1024,
@@ -509,10 +545,22 @@
     "bytes": 1267351,
     "transparent": true
   },
+  "lode-database-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 884402,
+    "transparent": true
+  },
   "love-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 2141225,
+    "transparent": true
+  },
+  "lumi-assistant-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1430063,
     "transparent": true
   },
   "mail-newsletter-illustration.png": {
@@ -543,6 +591,12 @@
     "width": 1536,
     "height": 1024,
     "bytes": 1900837,
+    "transparent": true
+  },
+  "netpause-shield-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1058032,
     "transparent": true
   },
   "notes-v4.png": {
@@ -599,6 +653,12 @@
     "bytes": 760081,
     "transparent": true
   },
+  "playmoment-tabletop-games-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1081997,
+    "transparent": true
+  },
   "pricing-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -616,6 +676,12 @@
     "height": 763,
     "bytes": 40252,
     "transparent": false
+  },
+  "reelpod-video-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1345934,
+    "transparent": true
   },
   "rocket-launch-illustration.png": {
     "width": 1024,
@@ -749,6 +815,12 @@
     "bytes": 119702,
     "transparent": true
   },
+  "ticktone-metronome-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 846383,
+    "transparent": true
+  },
   "to-the-moon-v4.png": {
     "width": 1254,
     "height": 1254,
@@ -771,6 +843,12 @@
     "width": 1254,
     "height": 1254,
     "bytes": 1161909,
+    "transparent": true
+  },
+  "wakey-break-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1460578,
     "transparent": true
   },
   "welcome-v4.png": {
