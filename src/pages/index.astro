@@ -43,17 +43,6 @@ const formatOptions = [
 	{ id: "WebP", label: "WebP 插画/背景" },
 ];
 
-const tickerItems = [
-	`${libraryStats.total} 张精选插画`,
-	`${libraryStats.transparent} 张透明插图`,
-	`${libraryStats.background} 张网页背景`,
-	"免费商用",
-	"无需注册",
-	"高清原图下载",
-	"CC BY 4.0",
-	"持续更新",
-];
-
 const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LICENSE_URL}`;
 ---
 
@@ -210,18 +199,6 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 			</div>
 		</div>
 	</section>
-
-	<div class="ticker" aria-hidden="true">
-		<div class="ticker__track">
-			{[0, 1].map(() => (
-				<div class="ticker__group">
-					{[...tickerItems, ...tickerItems].map((item) => (
-						<span class="ticker__item">{item}</span>
-					))}
-				</div>
-			))}
-		</div>
-	</div>
 
 	<section class="gallery" id="gallery" aria-labelledby="gallery-title">
 		<div class="container">

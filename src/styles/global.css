@@ -890,51 +890,6 @@ button {
 	color: #ffc48f;
 }
 
-/* ---------- Ticker ---------- */
-
-.ticker {
-	overflow: hidden;
-	border-block: 1px solid rgb(255 255 255 / 0.08);
-	background: var(--ink);
-	color: #f7f1e4;
-}
-
-.ticker__track {
-	display: flex;
-	width: max-content;
-	animation: marquee 38s linear infinite;
-}
-
-.ticker:hover .ticker__track {
-	animation-play-state: paused;
-}
-
-.ticker__group {
-	display: flex;
-	align-items: center;
-	flex: none;
-	gap: 2.4rem;
-	padding: 0.95rem 1.2rem;
-}
-
-.ticker__item {
-	display: inline-flex;
-	align-items: center;
-	gap: 2.4rem;
-	font-size: 0.72rem;
-	font-weight: 700;
-	letter-spacing: 0.14em;
-	text-transform: uppercase;
-	white-space: nowrap;
-}
-
-.ticker__item::after {
-	content: "✦";
-	color: #ffc48f;
-	font-size: 0.75rem;
-	letter-spacing: 0;
-}
-
 /* ---------- Gallery ---------- */
 
 .gallery {
@@ -2521,15 +2476,6 @@ button {
 
 /* ---------- Animations ---------- */
 
-@keyframes marquee {
-	from {
-		transform: translateX(0);
-	}
-	to {
-		transform: translateX(-50%);
-	}
-}
-
 @keyframes pulse-ring {
 	0% {
 		transform: scale(0.8);
@@ -2907,10 +2853,6 @@ button {
 @media (prefers-reduced-motion: reduce) {
 	html {
 		scroll-behavior: auto;
-	}
-
-	.ticker__track {
-		animation: none;
 	}
 
 	.hero__badge-dot::after {
