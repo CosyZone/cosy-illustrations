@@ -1,53 +1,76 @@
-# LumiIllustrations
+# Cosy Illustrations
 
-📖 English | [中文版](README_zh.md)
+与 [Cosy UI](https://github.com/CosyZone/cosy-ui) 配套的插画资源站：浏览 90 张原创插画与网页背景，支持大图预览、搜索筛选，并可直接下载高清原图。
 
-Shared illustration assets for Lumi Softworks Swift and JavaScript projects. This compact release contains 34 selected `-v4` illustrations and the six images from the package’s first commit, retained as original references. Applications should use the `-v4` image for a subject when one exists; `incident-log-illustration.png` remains the preferred character-style reference.
+站点为 Astro 静态站，采用中文界面与暖色纸张视觉，支持桌面与移动端。
 
-It also contains the artwork contributed from kuaiyizhi: 37 transparent 1024×1024 `*-illustration.png` cutouts (17 with people, 20 object-only) and 13 opaque WebP hero backgrounds for web surfaces.
+## 功能
 
-## Swift Package Manager
+- **图库**：90 张插画（77 张透明 PNG + 13 张 WebP 网页背景），按 6 个分类整理
+- **搜索与筛选**：按分类、格式、关键词实时筛选，支持 URL 查询参数（`?category=tech&q=火箭`）
+- **快速预览**：点击卡片打开预览弹层，支持键盘左右切换、复制署名、下载原图（可带修饰键点击进入详情页）
+- **详情页**：每张插画独立静态页面，包含元数据、下载、署名复制与同类推荐
+- **使用许可页**：CC BY 4.0 说明与可复制的署名模板
+- **响应式与无障碍**：键盘快捷键 `/` 聚焦搜索、`Esc` 清空/关闭，支持 reduced motion
 
-```swift
-.package(url: "https://github.com/lumi-softworks/LumiIllustrations.git", from: "2.0.0")
+## 本地开发
+
+需要 Node.js 22+ 与 pnpm。
+
+```bash
+pnpm install
+pnpm dev        # http://127.0.0.1:4321
 ```
 
-Add the `LumiIllustrationsKit` product to your target, then resolve an asset URL:
+其他命令：
 
-```swift
-import LumiIllustrationsKit
-
-let aboutURL = LumiIllustrationAsset.url(for: "about-illustration-v4.png")
+```bash
+pnpm check      # Astro / TypeScript 类型检查
+pnpm build      # 构建静态站点到 dist/
+pnpm preview    # 本地预览构建产物
 ```
 
-Use the returned URL with `UIImage(contentsOfFile:)`, `NSImage(contentsOf:)`, or another image loader appropriate to your app.
+## 部署到 Cloudflare Pages
 
-## JavaScript
+项目输出为纯静态文件，无需适配器。
 
-The package exposes each asset as a subpath, preserving bundler-native static asset imports:
+| 配置项 | 值 |
+| --- | --- |
+| Framework preset | Astro |
+| Build command | `pnpm build` |
+| Build output directory | `dist` |
+| Node.js version | `22`（已在 `.nvmrc` 指定） |
 
-```ts
-import AboutIllustration from "@coffic/lumi-illustrations/about-illustration-v4.png";
-import ValuesIllustration from "@coffic/lumi-illustrations/values-illustration-v4.png";
-import AnalyticsIllustration from "@coffic/lumi-illustrations/analytics-v4.png";
+也可以直接使用 Wrangler 部署：
+
+```bash
+pnpm build
+pnpm dlx wrangler pages deploy dist
 ```
 
-In Astro/Vite, use the returned asset URL as usual:
+## 目录结构
 
-```astro
-<img src={AboutIllustration.src} alt="About" />
+```
+src/
+  assets/illustrations/   90 张原始插画资源（Astro 图像管线处理）
+  components/             SiteHeader、SiteFooter、IllustrationCard
+  data/
+    illustrations.ts      插画元数据、分类、slug 与站内数据
+    asset-info.json       图片尺寸与文件大小（自动生成）
+  layouts/BaseLayout.astro
+  pages/
+    index.astro           图库首页（筛选、搜索、快速预览）
+    illustrations/[slug].astro  插画详情页
+    license.astro         使用许可
+    404.astro             404 页面
+  scripts/                页头滚动与剪贴板复制
+  styles/global.css       设计系统
 ```
 
-JavaScript projects can install the tagged release from GitHub:
+替换或新增插画时：把文件放入 `src/assets/illustrations/`，并在 `src/data/illustrations.ts` 的 `META` 中补充对应条目；构建时会校验元数据与实际资源是否一致。`src/data/asset-info.json` 记录每个文件的宽高和字节数。
 
-```json
-{
-  "dependencies": {
-    "@coffic/lumi-illustrations": "github:lumi-softworks/LumiIllustrations#v2.0.0"
-  }
-}
-```
+## 素材许可
 
-## Asset terms
-
-See [ASSET-LICENSES.md](ASSET-LICENSES.md) for artwork attribution and license terms. Package source code is licensed under the MIT License.
+- **插画**：CC BY 4.0，个人与商业项目均可免费使用，需保留署名 “CofficLab, LumiIllustrations” 并附上许可链接。详见 [ASSET-LICENSES.md](ASSET-LICENSES.md) 与站内 `/license/` 页面。
+- **源代码**：MIT，见 [LICENSE](LICENSE)。
+- **原始仓库**：[lumi-softworks/LumiIllustrations](https://github.com/lumi-softworks/LumiIllustrations)

@@ -1,0 +1,984 @@
+---
+import { Image } from "astro:assets";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import IllustrationCard from "../components/IllustrationCard.astro";
+import {
+	ATTRIBUTION,
+	CATEGORIES,
+	LICENSE_NAME,
+	LICENSE_URL,
+	categoryCounts,
+	illustrationBySlug,
+	illustrations,
+	libraryStats,
+	type CategoryId,
+} from "../data/illustrations";
+
+const bySlug = (slug: string) => {
+	const item = illustrationBySlug.get(slug);
+	if (!item) throw new Error(`Unknown illustration: ${slug}`);
+	return item;
+};
+
+const heroMain = bySlug("launch-v4");
+const heroBulb = bySlug("idea-lightbulb-illustration");
+const heroBooks = bySlug("books-course-illustration");
+
+const categoryOptions: {
+	id: "all" | CategoryId;
+	label: string;
+	count: number;
+}[] = [
+	{ id: "all", label: "全部作品", count: illustrations.length },
+	...CATEGORIES.map((category) => ({
+		id: category.id,
+		label: category.label,
+		count: categoryCounts[category.id],
+	})),
+];
+
+const formatOptions = [
+	{ id: "all", label: "全部格式" },
+	{ id: "PNG", label: "PNG 透明" },
+	{ id: "WebP", label: "WebP 背景" },
+];
+
+const tickerItems = [
+	`${libraryStats.total} 张精选插画`,
+	"透明 PNG + WebP 背景",
+	"免费商用",
+	"无需注册",
+	"高清原图下载",
+	"CC BY 4.0",
+	"持续更新",
+];
+
+const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LICENSE_URL}`;
+---
+
+<BaseLayout>
+	<section class="hero" aria-labelledby="hero-title">
+		<div class="container hero__grid">
+			<div class="hero__content">
+				<div class="hero__badge">
+					<span class="hero__badge-dot" aria-hidden="true"></span>
+					CC BY 4.0 · 免费可商用的插画库
+				</div>
+				<h1 class="hero__title" id="hero-title">
+					给好想法，<br />配一张<em>好插画。</em>
+				</h1>
+				<p class="hero__lead">
+					{libraryStats.total} 张高清插画与 {libraryStats.webp} 张网页背景，透明 PNG
+					即下即用。个人与商业项目均可免费使用，只需保留署名。
+				</p>
+
+				<form
+					class="hero__search"
+					data-hero-search-form
+					role="search"
+					action="/#gallery"
+				>
+					<svg
+						class="hero__search-icon"
+						viewBox="0 0 24 24"
+						fill="none"
+						aria-hidden="true"
+					>
+						<circle
+							cx="11"
+							cy="11"
+							r="6.5"
+							stroke="currentColor"
+							stroke-width="1.9"></circle>
+						<path
+							d="m16 16 4.2 4.2"
+							stroke="currentColor"
+							stroke-width="1.9"
+							stroke-linecap="round"></path>
+					</svg>
+					<input
+						type="search"
+						name="q"
+						placeholder="搜索插画：学习、火箭、空状态…"
+						aria-label="搜索插画"
+						autocomplete="off"
+						data-hero-search
+					/>
+					<kbd aria-hidden="true">/</kbd>
+					<button class="hero__search-submit" type="submit" aria-label="搜索">
+						<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+							<path
+								d="M5 12h14M13 6l6 6-6 6"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"></path>
+						</svg>
+					</button>
+				</form>
+
+				<div class="hero__quick">
+					<span class="hero__quick-label">热门：</span>
+					<button type="button" data-quick-filter="learning">学习成长</button>
+					<button type="button" data-quick-filter="tech">科技产品</button>
+					<button type="button" data-quick-filter="states">界面状态</button>
+					<button type="button" data-quick-filter="background">网页背景</button>
+				</div>
+
+				<div class="hero__stats" aria-label="图库数据">
+					<div class="hero__stat">
+						<strong>{libraryStats.total}</strong>
+						<span>张精选插画</span>
+					</div>
+					<div class="hero__stat">
+						<strong>{libraryStats.png} + {libraryStats.webp}</strong>
+						<span>PNG 与 WebP</span>
+					</div>
+					<div class="hero__stat">
+						<strong>100%</strong>
+						<span>免费商用</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="hero__stage" aria-hidden="true">
+				<div class="hero-stage__backdrop"></div>
+				<div class="hero-stage__ring"></div>
+
+				<figure class="hero-card hero-card--main">
+					<div class="hero-card__media">
+						<Image
+							src={heroMain.image}
+							alt=""
+							width={980}
+							format="webp"
+							quality={86}
+							loading="eager"
+							decoding="async"
+						/>
+					</div>
+					<figcaption>
+						<code>{heroMain.width}×{heroMain.height}</code>
+					</figcaption>
+				</figure>
+
+				<figure class="hero-card hero-card--bulb">
+					<div class="hero-card__media">
+						<Image
+							src={heroBulb.image}
+							alt=""
+							width={440}
+							format="webp"
+							quality={84}
+							loading="eager"
+							decoding="async"
+						/>
+					</div>
+					<figcaption>
+						<span>灵感灯泡</span>
+						<code>PNG</code>
+					</figcaption>
+				</figure>
+
+				<figure class="hero-card hero-card--books">
+					<div class="hero-card__media">
+						<Image
+							src={heroBooks.image}
+							alt=""
+							width={520}
+							format="webp"
+							quality={84}
+							loading="eager"
+							decoding="async"
+						/>
+					</div>
+					<figcaption>
+						<span>课程与书籍</span>
+						<code>PNG</code>
+					</figcaption>
+				</figure>
+
+				<div class="hero-sticker">
+					<svg viewBox="0 0 24 24" fill="currentColor">
+						<path
+							d="M12 2.5 14.7 9l6.8.5-5.2 4.4 1.6 6.6L12 17l-5.9 3.5 1.6-6.6L2.5 9.5 9.3 9 12 2.5Z"
+						></path>
+					</svg>
+					免费商用 · CC BY 4.0
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<div class="ticker" aria-hidden="true">
+		<div class="ticker__track">
+			{[0, 1].map(() => (
+				<div class="ticker__group">
+					{[...tickerItems, ...tickerItems].map((item) => (
+						<span class="ticker__item">{item}</span>
+					))}
+				</div>
+			))}
+		</div>
+	</div>
+
+	<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+		<div class="container">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">The collection</p>
+					<h2 id="gallery-title">挑一张，<em>开始你的故事。</em></h2>
+				</div>
+				<p class="section-heading__desc">
+					从学习、工作到产品界面，每一张都提供高清原图。点击卡片快速预览，或直接下载原图。
+				</p>
+			</div>
+
+			<div class="explore-bar">
+				<div class="explore-bar__top">
+					<div class="category-tabs" role="group" aria-label="按分类筛选">
+						{categoryOptions.map((option) => (
+							<button
+								class="filter-pill"
+								type="button"
+								data-filter-category={option.id}
+								data-filter-label={option.label}
+								aria-pressed={option.id === "all" ? "true" : "false"}
+							>
+								{option.label}
+								<span class="filter-pill__count">{option.count}</span>
+							</button>
+						))}
+					</div>
+				</div>
+
+				<div class="explore-bar__bottom">
+					<label class="search-field" data-search-field>
+						<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+							<circle
+								cx="11"
+								cy="11"
+								r="6.5"
+								stroke="currentColor"
+								stroke-width="1.9"></circle>
+							<path
+								d="m16 16 4.2 4.2"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"></path>
+						</svg>
+						<input
+							type="search"
+							placeholder="搜索标题、主题或文件名…"
+							aria-label="在图库中搜索"
+							autocomplete="off"
+							data-gallery-search
+						/>
+						<button
+							class="search-clear"
+							type="button"
+							aria-label="清空搜索"
+							data-search-clear
+						>
+							×
+						</button>
+						<kbd aria-hidden="true">/</kbd>
+					</label>
+
+					<div class="format-toggle" role="group" aria-label="按格式筛选">
+						{formatOptions.map((option) => (
+							<button
+								class="format-option"
+								type="button"
+								data-filter-format={option.id}
+								data-filter-label={option.label}
+								aria-pressed={option.id === "all" ? "true" : "false"}
+							>
+								{option.label}
+							</button>
+						))}
+					</div>
+				</div>
+			</div>
+
+			<div class="gallery-meta">
+				<span>
+					展示 <strong data-result-count>{illustrations.length}</strong> 张插画
+					<span data-active-summary></span>
+				</span>
+				<button class="reset-filters" type="button" data-reset-filters>
+					清除筛选
+					<span aria-hidden="true">×</span>
+				</button>
+			</div>
+
+			<div class="gallery-grid" data-gallery-grid>
+				{illustrations.map((item, index) => (
+					<IllustrationCard item={item} eager={index < 6} />
+				))}
+			</div>
+
+			<div class="empty-state" data-empty-state hidden>
+				<span class="empty-state__icon" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none">
+						<circle
+							cx="11"
+							cy="11"
+							r="6.5"
+							stroke="currentColor"
+							stroke-width="1.8"></circle>
+						<path
+							d="m16 16 4.2 4.2M8.8 11h4.4"
+							stroke="currentColor"
+							stroke-width="1.8"
+							stroke-linecap="round"></path>
+					</svg>
+				</span>
+				<h3>没有找到匹配的插画</h3>
+				<p>换个关键词，或者清空筛选条件再试试。</p>
+				<button class="btn btn--primary" type="button" data-reset-filters>
+					查看全部插画
+				</button>
+			</div>
+		</div>
+	</section>
+
+	<section class="license-section" id="license" aria-labelledby="license-title">
+		<div class="container">
+			<div class="license-panel">
+				<div class="license-panel__copy">
+					<p class="eyebrow">License · 使用许可</p>
+					<h2 id="license-title">开放使用，<em>认真署名。</em></h2>
+					<p>
+						本站所有插画采用 {LICENSE_NAME}
+						许可。你可以自由用于个人与商业项目、修改和再创作，只需保留署名并注明许可。
+					</p>
+					<ul class="license-perks">
+						<li>
+							<span class="perk-check" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none">
+									<path
+										d="m5 12.5 4.4 4.4L19 7.5"
+										stroke="currentColor"
+										stroke-width="2.2"
+										stroke-linecap="round"
+										stroke-linejoin="round"></path>
+								</svg>
+							</span>
+							免费用于个人与商业项目
+						</li>
+						<li>
+							<span class="perk-check" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none">
+									<path
+										d="m5 12.5 4.4 4.4L19 7.5"
+										stroke="currentColor"
+										stroke-width="2.2"
+										stroke-linecap="round"
+										stroke-linejoin="round"></path>
+								</svg>
+							</span>
+							自由裁剪、改色与二次创作
+						</li>
+						<li>
+							<span class="perk-check" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none">
+									<path
+										d="m5 12.5 4.4 4.4L19 7.5"
+										stroke="currentColor"
+										stroke-width="2.2"
+										stroke-linecap="round"
+										stroke-linejoin="round"></path>
+								</svg>
+							</span>
+							保留署名“{ATTRIBUTION}”并附上许可链接
+						</li>
+					</ul>
+				</div>
+
+				<div class="license-card">
+					<div class="license-card__label">
+						<span>Attribution</span>
+						<span>署名示例</span>
+					</div>
+					<p class="license-card__snippet">
+						<strong>{ATTRIBUTION}</strong><br />
+						“作品名” by {ATTRIBUTION}, licensed under {LICENSE_NAME}.<br />
+						{LICENSE_URL}
+					</p>
+					<div class="license-card__actions">
+						<button
+							class="copy-btn copy-btn--dark"
+							type="button"
+							data-copy-text={licenseSnippet}
+							data-copy-toast="署名信息已复制"
+						>
+							复制署名信息
+						</button>
+						<a class="license-card__link" href="/license/">
+							完整许可说明
+							<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+								<path
+									d="M5 12h14M13 6l6 6-6 6"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"></path>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<dialog class="asset-modal" data-asset-modal aria-labelledby="asset-modal-title">
+		<div class="asset-modal__panel">
+			<button
+				class="asset-modal__close"
+				type="button"
+				aria-label="关闭预览"
+				data-modal-close
+			>
+				<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+					<path
+						d="M6 6l12 12M18 6 6 18"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"></path>
+				</svg>
+			</button>
+
+			<div class="asset-modal__stage palette-sky" data-modal-stage>
+				<span class="asset-modal__stage-badge" data-modal-stage-format>PNG 透明</span>
+				<img data-modal-image src="" alt="" decoding="async" />
+			</div>
+
+			<div class="asset-modal__content">
+				<span class="asset-modal__eyebrow" data-modal-category></span>
+				<h2 class="asset-modal__title" id="asset-modal-title" data-modal-title></h2>
+				<p class="asset-modal__en" data-modal-en></p>
+				<p class="asset-modal__desc" data-modal-desc></p>
+
+				<dl class="asset-facts">
+					<div>
+						<dt>格式</dt>
+						<dd data-modal-format></dd>
+					</div>
+					<div>
+						<dt>尺寸</dt>
+						<dd data-modal-dimensions></dd>
+					</div>
+					<div>
+						<dt>文件大小</dt>
+						<dd data-modal-size></dd>
+					</div>
+					<div>
+						<dt>文件名</dt>
+						<dd data-modal-filename></dd>
+					</div>
+				</dl>
+
+				<div class="asset-modal__tags" data-modal-tags></div>
+
+				<div class="asset-modal__actions">
+					<a class="btn btn--primary" href="#" data-modal-download download>
+						下载原图
+						<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+							<path
+								d="M12 4v11m0 0 4.2-4.2M12 15l-4.2-4.2M5 19.5h14"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"
+								stroke-linejoin="round"></path>
+						</svg>
+					</a>
+					<a class="btn btn--ghost" href="#" data-modal-page>查看详情</a>
+				</div>
+
+				<div class="asset-modal__license">
+					<div>
+						<strong>{LICENSE_NAME}</strong>
+						<span>免费商用，请保留署名</span>
+					</div>
+					<button
+						class="copy-btn"
+						type="button"
+						data-copy-attribution=""
+						data-copy-toast="署名信息已复制"
+					>
+						复制署名
+					</button>
+				</div>
+
+				<div class="asset-modal__nav">
+					<button class="modal-nav-btn" type="button" data-modal-prev>
+						<span aria-hidden="true">←</span> 上一张
+					</button>
+					<span class="asset-modal__counter" data-modal-counter></span>
+					<button class="modal-nav-btn" type="button" data-modal-next>
+						下一张 <span aria-hidden="true">→</span>
+					</button>
+				</div>
+			</div>
+		</div>
+	</dialog>
+</BaseLayout>
+
+<script>
+	import { showToast } from "../scripts/clipboard";
+
+	type FilterState = {
+		category: string;
+		format: string;
+		query: string;
+	};
+
+	const cards = Array.from(
+		document.querySelectorAll<HTMLElement>("[data-illustration]"),
+	);
+	const grid = document.querySelector<HTMLElement>("[data-gallery-grid]");
+	const resultCount = document.querySelector<HTMLElement>("[data-result-count]");
+	const emptyState = document.querySelector<HTMLElement>("[data-empty-state]");
+	const resetButtons = Array.from(
+		document.querySelectorAll<HTMLButtonElement>("[data-reset-filters]"),
+	);
+	const categoryButtons = Array.from(
+		document.querySelectorAll<HTMLButtonElement>("[data-filter-category]"),
+	);
+	const formatButtons = Array.from(
+		document.querySelectorAll<HTMLButtonElement>("[data-filter-format]"),
+	);
+	const gallerySearch =
+		document.querySelector<HTMLInputElement>("[data-gallery-search]");
+	const gallerySearchField =
+		document.querySelector<HTMLElement>("[data-search-field]");
+	const searchClear =
+		document.querySelector<HTMLButtonElement>("[data-search-clear]");
+	const heroSearchForm =
+		document.querySelector<HTMLFormElement>("[data-hero-search-form]");
+	const heroSearchInput =
+		document.querySelector<HTMLInputElement>("[data-hero-search]");
+	const quickButtons = Array.from(
+		document.querySelectorAll<HTMLButtonElement>("[data-quick-filter]"),
+	);
+	const activeSummary = document.querySelector<HTMLElement>(
+		"[data-active-summary]",
+	);
+	const prefersReducedMotion = window.matchMedia(
+		"(prefers-reduced-motion: reduce)",
+	).matches;
+
+	if (cards.length > 0 && grid) {
+		const validCategories = new Set(
+			categoryButtons.map((button) => button.dataset.filterCategory ?? ""),
+		);
+		const validFormats = new Set(
+			formatButtons.map((button) => button.dataset.filterFormat ?? ""),
+		);
+		const categoryLabels = new Map(
+			categoryButtons.map((button) => [
+				button.dataset.filterCategory ?? "",
+				button.dataset.filterLabel ?? "",
+			]),
+		);
+		const formatLabels = new Map(
+			formatButtons.map((button) => [
+				button.dataset.filterFormat ?? "",
+				button.dataset.filterLabel ?? "",
+			]),
+		);
+
+		const state: FilterState = {
+			category: "all",
+			format: "all",
+			query: "",
+		};
+
+		const normalize = (value: string) => value.trim().toLowerCase();
+
+		const syncSearchInputs = () => {
+			if (gallerySearch) gallerySearch.value = state.query;
+			if (heroSearchInput) heroSearchInput.value = state.query;
+			gallerySearchField?.classList.toggle(
+				"has-value",
+				state.query.length > 0,
+			);
+		};
+
+		const updateUrl = () => {
+			const params = new URLSearchParams();
+			if (state.query.trim()) params.set("q", state.query.trim());
+			if (state.category !== "all") params.set("category", state.category);
+			if (state.format !== "all") params.set("format", state.format);
+			const queryString = params.toString();
+			const next = `${window.location.pathname}${queryString ? `?${queryString}` : ""}${window.location.hash}`;
+			window.history.replaceState(null, "", next);
+		};
+
+		const scrollToGallery = () => {
+			document.getElementById("gallery")?.scrollIntoView({
+				behavior: prefersReducedMotion ? "auto" : "smooth",
+				block: "start",
+			});
+		};
+
+		const applyFilters = (
+			options: { updateHistory?: boolean; scroll?: boolean } = {},
+		) => {
+			const query = normalize(state.query);
+			const tokens = query.split(/\s+/).filter(Boolean);
+			let count = 0;
+
+			for (const card of cards) {
+				const matchesCategory =
+					state.category === "all" ||
+					card.dataset.category === state.category;
+				const matchesFormat =
+					state.format === "all" || card.dataset.format === state.format;
+				const haystack = card.dataset.search ?? "";
+				const matchesQuery =
+					tokens.length === 0 ||
+					tokens.every((token) => haystack.includes(token));
+				const visible = matchesCategory && matchesFormat && matchesQuery;
+				card.hidden = !visible;
+				if (visible) count += 1;
+			}
+
+			if (resultCount) resultCount.textContent = String(count);
+			if (emptyState) emptyState.hidden = count > 0;
+
+			const hasFilters =
+				state.category !== "all" ||
+				state.format !== "all" ||
+				query.length > 0;
+			for (const button of resetButtons) {
+				button.classList.toggle("is-visible", hasFilters);
+			}
+			for (const button of categoryButtons) {
+				button.setAttribute(
+					"aria-pressed",
+					String(button.dataset.filterCategory === state.category),
+				);
+			}
+			for (const button of formatButtons) {
+				button.setAttribute(
+					"aria-pressed",
+					String(button.dataset.filterFormat === state.format),
+				);
+			}
+
+			if (activeSummary) {
+				const parts: string[] = [];
+				if (state.category !== "all") {
+					parts.push(categoryLabels.get(state.category) ?? "");
+				}
+				if (state.format !== "all") {
+					parts.push(formatLabels.get(state.format) ?? "");
+				}
+				if (query) parts.push(`“${state.query.trim()}”`);
+				activeSummary.textContent = parts.length
+					? ` · ${parts.filter(Boolean).join(" · ")}`
+					: "";
+			}
+
+			gallerySearchField?.classList.toggle(
+				"has-value",
+				state.query.length > 0,
+			);
+			if (options.updateHistory !== false) updateUrl();
+			if (options.scroll) scrollToGallery();
+		};
+
+		const resetFilters = () => {
+			state.category = "all";
+			state.format = "all";
+			state.query = "";
+			syncSearchInputs();
+			applyFilters();
+		};
+
+		const params = new URLSearchParams(window.location.search);
+		const initialQuery = params.get("q") ?? "";
+		const initialCategory = params.get("category") ?? "all";
+		const initialFormat = params.get("format") ?? "all";
+		state.query = initialQuery;
+		if (validCategories.has(initialCategory)) state.category = initialCategory;
+		if (validFormats.has(initialFormat)) state.format = initialFormat;
+		syncSearchInputs();
+		applyFilters({ updateHistory: false });
+
+		for (const button of categoryButtons) {
+			button.addEventListener("click", () => {
+				state.category = button.dataset.filterCategory ?? "all";
+				applyFilters();
+			});
+		}
+
+		for (const button of formatButtons) {
+			button.addEventListener("click", () => {
+				state.format = button.dataset.filterFormat ?? "all";
+				applyFilters();
+			});
+		}
+
+		for (const button of resetButtons) {
+			button.addEventListener("click", resetFilters);
+		}
+
+		gallerySearch?.addEventListener("input", () => {
+			state.query = gallerySearch.value;
+			if (heroSearchInput) heroSearchInput.value = state.query;
+			applyFilters();
+		});
+
+		searchClear?.addEventListener("click", () => {
+			state.query = "";
+			syncSearchInputs();
+			applyFilters();
+			gallerySearch?.focus();
+		});
+
+		heroSearchInput?.addEventListener("input", () => {
+			state.query = heroSearchInput.value;
+			if (gallerySearch) gallerySearch.value = state.query;
+			applyFilters();
+		});
+
+		heroSearchForm?.addEventListener("submit", (event) => {
+			event.preventDefault();
+			state.query = heroSearchInput?.value ?? "";
+			applyFilters({ scroll: true });
+		});
+
+		for (const button of quickButtons) {
+			button.addEventListener("click", () => {
+				state.category = button.dataset.quickFilter ?? "all";
+				state.format = "all";
+				state.query = "";
+				syncSearchInputs();
+				applyFilters({ scroll: true });
+			});
+		}
+
+		window.addEventListener("keydown", (event) => {
+			if (
+				document.querySelector<HTMLDialogElement>("[data-asset-modal]")?.open
+			) {
+				return;
+			}
+			const target = event.target as HTMLElement | null;
+			const isTyping =
+				target &&
+				(target.tagName === "INPUT" ||
+					target.tagName === "TEXTAREA" ||
+					target.tagName === "SELECT" ||
+					target.isContentEditable);
+			if (event.key === "/" && !isTyping) {
+				event.preventDefault();
+				gallerySearch?.focus({ preventScroll: true });
+				scrollToGallery();
+			}
+			if (
+				event.key === "Escape" &&
+				document.activeElement === gallerySearch &&
+				gallerySearch?.value
+			) {
+				state.query = "";
+				syncSearchInputs();
+				applyFilters();
+			}
+		});
+
+		// ---------- Quick preview modal ----------
+		const dialog =
+			document.querySelector<HTMLDialogElement>("[data-asset-modal]");
+		if (dialog) {
+			const modalTitle = dialog.querySelector<HTMLElement>(
+				"[data-modal-title]",
+			);
+			const modalEn = dialog.querySelector<HTMLElement>("[data-modal-en]");
+			const modalDesc = dialog.querySelector<HTMLElement>("[data-modal-desc]");
+			const modalCategory = dialog.querySelector<HTMLElement>(
+				"[data-modal-category]",
+			);
+			const modalStage = dialog.querySelector<HTMLElement>("[data-modal-stage]");
+			const modalImage = dialog.querySelector<HTMLImageElement>(
+				"[data-modal-image]",
+			);
+			const modalStageFormat = dialog.querySelector<HTMLElement>(
+				"[data-modal-stage-format]",
+			);
+			const modalFormat = dialog.querySelector<HTMLElement>(
+				"[data-modal-format]",
+			);
+			const modalDimensions = dialog.querySelector<HTMLElement>(
+				"[data-modal-dimensions]",
+			);
+			const modalSize = dialog.querySelector<HTMLElement>("[data-modal-size]");
+			const modalFilename = dialog.querySelector<HTMLElement>(
+				"[data-modal-filename]",
+			);
+			const modalTags = dialog.querySelector<HTMLElement>("[data-modal-tags]");
+			const modalDownload = dialog.querySelector<HTMLAnchorElement>(
+				"[data-modal-download]",
+			);
+			const modalPage = dialog.querySelector<HTMLAnchorElement>(
+				"[data-modal-page]",
+			);
+			const modalCopy = dialog.querySelector<HTMLElement>(
+				"[data-copy-attribution]",
+			);
+			const modalCounter = dialog.querySelector<HTMLElement>(
+				"[data-modal-counter]",
+			);
+			const modalPrev = dialog.querySelector<HTMLButtonElement>(
+				"[data-modal-prev]",
+			);
+			const modalNext = dialog.querySelector<HTMLButtonElement>(
+				"[data-modal-next]",
+			);
+			const modalClose = dialog.querySelector<HTMLButtonElement>(
+				"[data-modal-close]",
+			);
+
+			let visibleCards: HTMLElement[] = [];
+			let currentIndex = -1;
+			let lastTrigger: HTMLElement | null = null;
+
+			const fillModal = (card: HTMLElement) => {
+				const data = card.dataset;
+				if (modalTitle) modalTitle.textContent = data.title ?? "";
+				if (modalEn) modalEn.textContent = data.titleEn ?? "";
+				if (modalDesc) modalDesc.textContent = data.description ?? "";
+				if (modalCategory) modalCategory.textContent = data.categoryLabel ?? "";
+				if (modalStage) {
+					modalStage.className = `asset-modal__stage palette-${data.palette ?? "sky"}`;
+					if (data.palette === "cover") modalStage.classList.add("is-cover");
+				}
+				if (modalStageFormat) {
+					modalStageFormat.textContent = data.formatLabel ?? "";
+				}
+				if (modalImage) {
+					modalImage.src = data.original ?? "";
+					modalImage.alt = data.title ?? "";
+				}
+				if (modalFormat) modalFormat.textContent = data.formatLabel ?? "";
+				if (modalDimensions) {
+					modalDimensions.textContent = data.dimensions ?? "";
+				}
+				if (modalSize) modalSize.textContent = data.size ?? "";
+				if (modalFilename) modalFilename.textContent = data.filename ?? "";
+				if (modalTags) {
+					const tags = (data.tags ?? "")
+						.split(",")
+						.map((tag) => tag.trim())
+						.filter(Boolean);
+					modalTags.replaceChildren(
+						...tags.map((tag) => {
+							const span = document.createElement("span");
+							span.textContent = `#${tag}`;
+							return span;
+						}),
+					);
+				}
+				if (modalDownload) {
+					modalDownload.href = data.original ?? "#";
+					modalDownload.setAttribute("download", data.filename ?? "");
+				}
+				if (modalPage) modalPage.href = data.page ?? "#";
+				if (modalCopy) {
+					modalCopy.dataset.copyAttribution = data.attribution ?? "";
+				}
+				if (modalCounter) {
+					modalCounter.textContent = `${currentIndex + 1} / ${visibleCards.length}`;
+				}
+				const multiple = visibleCards.length > 1;
+				if (modalPrev) modalPrev.disabled = !multiple;
+				if (modalNext) modalNext.disabled = !multiple;
+			};
+
+			const openModal = (card: HTMLElement, trigger: HTMLElement) => {
+				visibleCards = cards.filter((item) => !item.hidden);
+				currentIndex = visibleCards.indexOf(card);
+				lastTrigger = trigger;
+				fillModal(card);
+				if (!dialog.open) {
+					dialog.showModal();
+					document.body.classList.add("modal-open");
+				}
+			};
+
+			const cleanupModal = () => {
+				document.body.classList.remove("modal-open");
+				if (modalImage) modalImage.removeAttribute("src");
+				lastTrigger?.focus?.({ preventScroll: true });
+				lastTrigger = null;
+			};
+
+			const closeModal = () => {
+				if (dialog.open) dialog.close();
+				cleanupModal();
+			};
+
+			const stepModal = (delta: number) => {
+				if (!dialog.open || visibleCards.length === 0) return;
+				currentIndex =
+					(currentIndex + delta + visibleCards.length) % visibleCards.length;
+				fillModal(visibleCards[currentIndex]);
+			};
+
+			document.addEventListener("click", (event) => {
+				const target = event.target as Element | null;
+				const link = target?.closest<HTMLElement>("[data-preview-link]");
+				if (!link) return;
+				if (
+					event instanceof MouseEvent &&
+					(event.metaKey ||
+						event.ctrlKey ||
+						event.shiftKey ||
+						event.altKey ||
+						event.button !== 0)
+				) {
+					return;
+				}
+				const card = link.closest<HTMLElement>("[data-illustration]");
+				if (!card || card.hidden) return;
+				event.preventDefault();
+				openModal(card, link);
+			});
+
+			modalClose?.addEventListener("click", closeModal);
+			modalPrev?.addEventListener("click", () => stepModal(-1));
+			modalNext?.addEventListener("click", () => stepModal(1));
+
+			dialog.addEventListener("click", (event) => {
+				if (event.target === dialog) closeModal();
+			});
+
+			dialog.addEventListener("keydown", (event) => {
+				if (event.key === "ArrowLeft") {
+					event.preventDefault();
+					stepModal(-1);
+				} else if (event.key === "ArrowRight") {
+					event.preventDefault();
+					stepModal(1);
+				}
+			});
+
+			dialog.addEventListener("close", cleanupModal);
+			dialog.addEventListener("cancel", cleanupModal);
+
+			// 让没有 JS 的浏览器也能正常使用下载链接
+			for (const link of document.querySelectorAll<HTMLAnchorElement>(
+				".illustration-card__download",
+			)) {
+				link.addEventListener("click", (event) => {
+					event.stopPropagation();
+				});
+			}
+		} else {
+			showToast("预览组件初始化失败");
+		}
+	}
+</script>

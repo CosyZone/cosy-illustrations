@@ -1,0 +1,134 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import {
+	ATTRIBUTION,
+	LICENSE_NAME,
+	LICENSE_URL,
+	REPO_URL,
+	SITE_NAME,
+	libraryStats,
+} from "../data/illustrations";
+
+const title = `使用许可 · ${SITE_NAME}`;
+const description = `${SITE_NAME} 的所有插画采用 ${LICENSE_NAME} 许可，个人与商业项目均可免费使用，只需保留署名并注明许可。`;
+const attributionSnippet = `“作品名” by ${ATTRIBUTION}, licensed under ${LICENSE_NAME}. ${LICENSE_URL}`;
+---
+
+<BaseLayout title={title} description={description}>
+	<div class="legal-page">
+		<div class="container">
+			<header class="legal-hero">
+				<p class="eyebrow">License · 使用许可</p>
+				<h1>开放使用，<br /><em>认真署名。</em></h1>
+				<p>
+					{SITE_NAME} 的 {libraryStats.total} 张插画与网页背景全部采用{" "}
+					{LICENSE_NAME}{" "}
+					许可发布。它们属于知识共享（Creative Commons）体系中的“署名”许可，你可以自由使用、修改和再创作，只需按照下面的方式署名。
+				</p>
+			</header>
+
+			<div class="legal-grid" id="about">
+				<article class="legal-card">
+					<span class="legal-card__icon" aria-hidden="true">
+						<svg viewBox="0 0 24 24" fill="none">
+							<path
+								d="m5 12.5 4.4 4.4L19 7.5"
+								stroke="currentColor"
+								stroke-width="2.2"
+								stroke-linecap="round"
+								stroke-linejoin="round"></path>
+						</svg>
+					</span>
+					<h2>你可以</h2>
+					<p>
+						免费用于个人和商业项目，包括网站、App、演示文稿、课程、广告与产品界面；也可以自由裁剪、改色、合成或二次创作，无需事前申请或支付费用。
+					</p>
+				</article>
+
+				<article class="legal-card">
+					<span class="legal-card__icon" aria-hidden="true">
+						<svg viewBox="0 0 24 24" fill="none">
+							<circle
+								cx="12"
+								cy="8.5"
+								r="3.5"
+								stroke="currentColor"
+								stroke-width="1.8"></circle>
+							<path
+								d="M5 19.5c.9-3 3.6-4.7 7-4.7s6.1 1.7 7 4.7"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"></path>
+						</svg>
+					</span>
+					<h2>你需要</h2>
+					<p>
+						保留署名：注明原作者为 “{ATTRIBUTION}”（或作品页中给出的完整署名），并附上{" "}
+						{LICENSE_NAME} 的许可链接。如果对作品进行了修改，请一并说明。
+					</p>
+				</article>
+
+				<article class="legal-card">
+					<span class="legal-card__icon" aria-hidden="true">
+						<svg viewBox="0 0 24 24" fill="none">
+							<circle
+								cx="12"
+								cy="12"
+								r="8.5"
+								stroke="currentColor"
+								stroke-width="1.8"></circle>
+							<path
+								d="M12 11v5.2M12 7.8v.4"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"></path>
+						</svg>
+					</span>
+					<h2>请注意</h2>
+					<p>
+						不要暗示原作者或 Lumi Softworks 为你的产品或服务背书；不要将未经修改的插画原样打包出售；也不要用“©
+						本人”等声明覆盖原作者的权利。代码部分采用 MIT 许可。
+					</p>
+				</article>
+			</div>
+
+			<section class="legal-attribution" aria-labelledby="attribution-title">
+				<h2 id="attribution-title">标准署名模板</h2>
+				<p>
+					复制下面这段文字，替换“作品名”即可。将模板放在作品附近、项目致谢页、关于页或文档中都可以。
+				</p>
+				<code data-attribution-template>{attributionSnippet}</code>
+				<div class="legal-attribution__actions">
+					<button
+						class="copy-btn copy-btn--dark"
+						type="button"
+						data-copy-text={attributionSnippet}
+						data-copy-toast="署名模板已复制"
+					>
+						复制署名模板
+					</button>
+					<a href={LICENSE_URL} target="_blank" rel="noreferrer">
+						阅读 {LICENSE_NAME} 全文
+					</a>
+					<a href={REPO_URL} target="_blank" rel="noreferrer">
+						查看原始仓库
+					</a>
+				</div>
+			</section>
+
+			<p class="legal-source">
+				关于素材：{SITE_NAME} 的插画由 CofficLab 与 Lumi Softworks
+				制作并开源发布。原始仓库中的{" "}
+				<a
+					href={`${REPO_URL}/blob/main/ASSET-LICENSES.md`}
+					target="_blank"
+					rel="noreferrer"
+				>
+					ASSET-LICENSES.md
+				</a>{" "}
+				记录了每个文件的许可与来源；本页为便于使用而整理的中文说明，如与{" "}
+				{LICENSE_NAME} 许可正文不一致，以许可正文为准。
+			</p>
+		</div>
+	</div>
+</BaseLayout>

@@ -1,0 +1,32 @@
+---
+import { LICENSE_NAME, LICENSE_URL, REPO_URL, SITE_NAME } from "../data/illustrations";
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+	<div class="container site-footer__inner">
+		<div>
+			<div class="site-footer__brand">
+				<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+					<path
+						d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"
+						stroke="currentColor"
+						stroke-width="2.2"
+						stroke-linecap="round"></path>
+					<circle cx="12" cy="12" r="2.1" fill="#e9854b"></circle>
+				</svg>
+				<span>{SITE_NAME}</span>
+			</div>
+			<p class="site-footer__note">
+				© {year} CofficLab · {SITE_NAME} · 插画采用 {LICENSE_NAME} 许可
+			</p>
+		</div>
+		<nav class="site-footer__links" aria-label="页脚导航">
+			<a href="/#gallery">图库</a>
+			<a href="/license/">使用许可</a>
+			<a href={LICENSE_URL} target="_blank" rel="noreferrer">{LICENSE_NAME}</a>
+			<a href={REPO_URL} target="_blank" rel="noreferrer">GitHub</a>
+		</nav>
+	</div>
+</footer>

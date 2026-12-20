@@ -1,0 +1,50 @@
+---
+import "@fontsource-variable/manrope";
+import "@fontsource/instrument-serif/400.css";
+import "@fontsource/instrument-serif/400-italic.css";
+import "../styles/global.css";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import { SITE_NAME } from "../data/illustrations";
+
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title = `${SITE_NAME} · 免费可商用的高清插画库`,
+	description = "90 张高清插画与网页背景，透明 PNG 与 WebP 即下即用。个人与商业项目均可免费使用，只需保留署名。",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="theme-color" content="#f7f3ea" />
+		<meta name="description" content={description} />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content={SITE_NAME} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:locale" content="zh_CN" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<title>{title}</title>
+	</head>
+	<body>
+		<a class="skip-link" href="#main">跳到主要内容</a>
+		<SiteHeader />
+		<main id="main">
+			<slot />
+		</main>
+		<SiteFooter />
+		<div class="toast" data-toast role="status" aria-live="polite"></div>
+		<script>
+			import "../scripts/site";
+		</script>
+	</body>
+</html>

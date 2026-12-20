@@ -1,0 +1,101 @@
+---
+import { Image } from "astro:assets";
+import {
+	getAttributionText,
+	type Illustration,
+} from "../data/illustrations";
+
+interface Props {
+	item: Illustration;
+	eager?: boolean;
+}
+
+const { item, eager = false } = Astro.props;
+const attribution = getAttributionText(item);
+---
+
+<article
+	class:list={["illustration-card", `palette-${item.palette}`]}
+	data-illustration
+	data-slug={item.slug}
+	data-category={item.category}
+	data-format={item.format}
+	data-search={item.searchText}
+	data-title={item.title}
+	data-title-en={item.titleEn}
+	data-description={item.description}
+	data-filename={item.file}
+	data-original={item.originalUrl}
+	data-dimensions={`${item.width} × ${item.height}`}
+	data-size={item.sizeLabel}
+	data-format-label={item.formatLabel}
+	data-category-label={item.categoryLabel}
+	data-tags={item.tags.slice(0, 5).join(", ")}
+	data-attribution={attribution}
+	data-page={item.pageUrl}
+	data-palette={item.palette}
+>
+	<div class="illustration-card__visual">
+		<span class="format-chip">
+			{item.format === "PNG" ? "PNG 透明" : "WebP 背景"}
+		</span>
+		<a
+			class="illustration-card__preview"
+			href={item.pageUrl}
+			data-preview-link
+			aria-label={`预览插画：${item.title}`}
+		>
+			<Image
+				src={item.image}
+				alt={item.title}
+				width={720}
+				format="webp"
+				quality={82}
+				loading={eager ? "eager" : "lazy"}
+				decoding="async"
+			/>
+		</a>
+		<a
+			class="illustration-card__download"
+			href={item.originalUrl}
+			download={item.file}
+			aria-label={`下载 ${item.title} 原图（${item.format}，${item.sizeLabel}）`}
+			title={`下载原图 · ${item.file}`}
+		>
+			<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+				<path
+					d="M12 4v11m0 0 4.2-4.2M12 15l-4.2-4.2M5 19.5h14"
+					stroke="currentColor"
+					stroke-width="1.9"
+					stroke-linecap="round"
+					stroke-linejoin="round"></path>
+			</svg>
+		</a>
+		<span class="illustration-card__hint" aria-hidden="true">
+			快速预览
+			<svg viewBox="0 0 24 24" fill="none">
+				<path
+					d="M7 17 17 7m0 0H9m8 0v8"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"></path>
+			</svg>
+		</span>
+	</div>
+	<div class="illustration-card__body">
+		<div class="illustration-card__meta">
+			<span class="illustration-card__meta-dot"></span>
+			<span>{item.categoryLabel}</span>
+			<span>·</span>
+			<span>{item.width} × {item.height}</span>
+		</div>
+		<h3 class="illustration-card__title">
+			<a href={item.pageUrl} data-preview-link>{item.title}</a>
+		</h3>
+		<p class="illustration-card__en">{item.titleEn}</p>
+		<div class="illustration-card__tags">
+			{item.tags.slice(0, 3).map((tag) => <span>#{tag}</span>)}
+		</div>
+	</div>
+</article>

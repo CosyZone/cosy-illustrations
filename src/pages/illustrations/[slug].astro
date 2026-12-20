@@ -1,0 +1,227 @@
+---
+import { Image } from "astro:assets";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import IllustrationCard from "../../components/IllustrationCard.astro";
+import {
+	ATTRIBUTION,
+	LICENSE_NAME,
+	LICENSE_URL,
+	SITE_NAME,
+	featuredIllustrations,
+	getAttributionText,
+	illustrations,
+	type Illustration,
+} from "../../data/illustrations";
+
+export function getStaticPaths() {
+	return illustrations.map((item) => ({
+		params: { slug: item.slug },
+		props: { item },
+	}));
+}
+
+interface Props {
+	item: Illustration;
+}
+
+const { item } = Astro.props;
+const attribution = getAttributionText(item);
+const sameCategory = illustrations.filter(
+	(other) => other.category === item.category && other.slug !== item.slug,
+);
+const related = [
+	...sameCategory,
+	...featuredIllustrations.filter(
+		(other) => other.slug !== item.slug && other.category !== item.category,
+	),
+	...illustrations.filter(
+		(other) => other.slug !== item.slug && other.category !== item.category,
+	),
+]
+	.filter(
+		(other, index, list) =>
+			list.findIndex((entry) => entry.slug === other.slug) === index,
+	)
+	.slice(0, 4);
+const title = `${item.title} · ${SITE_NAME}`;
+const description = `${item.description} ${item.formatLabel}，${item.width} × ${item.height}，${item.sizeLabel}。采用 ${LICENSE_NAME} 许可，免费商用。`;
+---
+
+<BaseLayout title={title} description={description}>
+	<div class="detail-page">
+		<div class="container">
+			<nav class="breadcrumb" aria-label="面包屑导航">
+				<a href="/#gallery">图库</a>
+				<span class="breadcrumb__sep" aria-hidden="true">/</span>
+				<a href={`/?category=${item.category}#gallery`}>{item.categoryLabel}</a>
+				<span class="breadcrumb__sep" aria-hidden="true">/</span>
+				<span class="breadcrumb__current" aria-current="page">{item.title}</span>
+			</nav>
+
+			<div class="detail-grid">
+				<div
+					class:list={["detail-stage", `palette-${item.palette}`, { "is-cover": item.format === "WebP" }]}
+					id="preview"
+				>
+					<span class="format-chip">{item.formatLabel}</span>
+					<Image
+						src={item.image}
+						alt={`${item.title}（${item.titleEn}）`}
+						width={1400}
+						format="webp"
+						quality={90}
+						loading="eager"
+						decoding="async"
+					/>
+				</div>
+
+				<div class="detail-info">
+					<span class="detail-info__category">{item.categoryLabel}</span>
+					<h1>{item.title}</h1>
+					<p class="detail-info__en">{item.titleEn}</p>
+					<p class="detail-info__desc">{item.description}</p>
+
+					<dl class="asset-facts">
+						<div>
+							<dt>格式</dt>
+							<dd>{item.formatLabel}</dd>
+						</div>
+						<div>
+							<dt>尺寸</dt>
+							<dd>{item.width} × {item.height}</dd>
+						</div>
+						<div>
+							<dt>文件大小</dt>
+							<dd>{item.sizeLabel}</dd>
+						</div>
+						<div>
+							<dt>文件名</dt>
+							<dd>{item.file}</dd>
+						</div>
+					</dl>
+
+					<div class="detail-actions">
+						<a
+							class="btn btn--primary"
+							href={item.originalUrl}
+							download={item.file}
+						>
+							下载原图
+							<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+								<path
+									d="M12 4v11m0 0 4.2-4.2M12 15l-4.2-4.2M5 19.5h14"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"></path>
+							</svg>
+						</a>
+						<button
+							class="btn btn--ghost"
+							type="button"
+							data-copy-attribution={attribution}
+							data-copy-toast="署名信息已复制"
+						>
+							<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+								<rect
+									x="9"
+									y="9"
+									width="10.5"
+									height="10.5"
+									rx="2.2"
+									stroke="currentColor"
+									stroke-width="1.8"></rect>
+								<path
+									d="M5.5 15V6.2A1.7 1.7 0 0 1 7.2 4.5H15"
+									stroke="currentColor"
+									stroke-width="1.8"
+									stroke-linecap="round"></path>
+							</svg>
+							复制署名
+						</button>
+					</div>
+
+					<div class="detail-license">
+						<p>
+							<strong>{LICENSE_NAME} · 免费商用</strong>
+							<span>署名：{ATTRIBUTION}，并附上许可链接。</span>
+						</p>
+						<a class="license-card__link" href="/license/">
+							使用许可
+							<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+								<path
+									d="M5 12h14M13 6l6 6-6 6"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"></path>
+							</svg>
+						</a>
+					</div>
+
+					<div class="detail-tags" aria-label="标签">
+						{item.tags.map((tag) => <span>#{tag}</span>)}
+					</div>
+
+					<p class="detail-note">
+						<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+							<circle
+								cx="12"
+								cy="12"
+								r="8.5"
+								stroke="currentColor"
+								stroke-width="1.7"></circle>
+							<path
+								d="M12 11v5.2M12 7.8v.4"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"></path>
+						</svg>
+						<span>
+							页面预览为优化后的 WebP，点击“下载原图”获取完整分辨率的
+							{item.format === "PNG" ? "透明 PNG" : "WebP 背景"} 文件。
+							许可全文见{" "}
+							<a href={LICENSE_URL} target="_blank" rel="noreferrer">
+								Creative Commons
+							</a>
+							。
+						</span>
+					</p>
+				</div>
+			</div>
+
+			{
+				related.length > 0 && (
+					<section class="related" aria-labelledby="related-title">
+						<div class="related__head">
+							<h2 id="related-title">也许你还会喜欢</h2>
+							<a href="/#gallery">
+								查看全部插画
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									aria-hidden="true"
+									width="16"
+									height="16"
+								>
+									<path
+										d="M5 12h14M13 6l6 6-6 6"
+										stroke="currentColor"
+										stroke-width="2"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+									/>
+								</svg>
+							</a>
+						</div>
+						<div class="related__grid">
+							{related.map((entry) => (
+								<IllustrationCard item={entry} />
+							))}
+						</div>
+					</section>
+				)
+			}
+		</div>
+	</div>
+</BaseLayout>

@@ -1,18 +1,24 @@
 {
-  "name": "@coffic/lumi-illustrations",
-  "version": "2.0.0",
-  "description": "Shared PNG illustration resources for Coffic Swift and JavaScript projects.",
-  "type": "module",
-  "exports": {
-    "./*": "./Sources/LumiIllustrationsKit/Resources/Illustrations/*"
-  },
-  "files": [
-    "Sources/LumiIllustrationsKit/LumiIllustrationAsset.swift",
-    "Sources/LumiIllustrationsKit/Resources/Illustrations",
-    "Package.swift",
-    "README.md",
-    "ASSET-LICENSES.md",
-    "LICENSE"
-  ],
-  "sideEffects": false
+	"name": "cosy-illustrations",
+	"description": "Cosy Illustrations — 与 Cosy UI 配套的免费可商用插画库",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "astro dev --host 127.0.0.1 --port 4321",
+		"build": "astro build",
+		"preview": "astro preview --host 127.0.0.1 --port 4321",
+		"check": "astro check"
+	},
+	"dependencies": {
+		"@fontsource-variable/manrope": "^5.3.2",
+		"@fontsource/instrument-serif": "^5.3.1",
+		"astro": "^7.5.2",
+		"sharp": "^0.34.5"
+	},
+	"devDependencies": {
+		"@astrojs/check": "^0.9.6",
+		"@types/node": "^25.0.0",
+		"typescript": "^5.9.3"
+	}
 }

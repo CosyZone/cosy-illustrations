@@ -1,0 +1,452 @@
+{
+	"about-hero-background-v1.webp": {
+		"width": 2060,
+		"height": 763,
+		"bytes": 107086
+	},
+	"about-illustration-v2.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 2158743
+	},
+	"about-illustration-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1858162
+	},
+	"access-denied-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 1070194
+	},
+	"accessibility-hero-background-v1.webp": {
+		"width": 2058,
+		"height": 764,
+		"bytes": 39726
+	},
+	"accessibility-illustration-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1177720
+	},
+	"accessibility-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1904450
+	},
+	"ai-usage-hero-background-v1.webp": {
+		"width": 2059,
+		"height": 764,
+		"bytes": 32592
+	},
+	"analytics-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1614674
+	},
+	"augmented-reality-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1707477
+	},
+	"books-course-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 951327
+	},
+	"calendar-clock-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 967728
+	},
+	"certificate-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 1097816
+	},
+	"chatbot-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1898943
+	},
+	"checkout-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 1160759
+	},
+	"cloud-server-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 621058
+	},
+	"cloud-storage-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1476074
+	},
+	"code-terminal-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 843082
+	},
+	"code-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1663451
+	},
+	"construction-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1919055
+	},
+	"cookie-preference-hero-background-v1.webp": {
+		"width": 2060,
+		"height": 763,
+		"bytes": 37638
+	},
+	"course-pricing-hero-background-v1.webp": {
+		"width": 2059,
+		"height": 764,
+		"bytes": 42832
+	},
+	"data-chart-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 875919
+	},
+	"data-report-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1764361
+	},
+	"designer-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1608380
+	},
+	"devices-responsive-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 782947
+	},
+	"document-search-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 899833
+	},
+	"email-marketing-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1940588
+	},
+	"email-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1714864
+	},
+	"empty-cart-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 885918
+	},
+	"empty-folder-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 709089
+	},
+	"empty-folder-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1607298
+	},
+	"empty-inbox-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 906430
+	},
+	"empty-state-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 1139871
+	},
+	"feedback-hero-background-v1.webp": {
+		"width": 2058,
+		"height": 764,
+		"bytes": 37668
+	},
+	"file-upload-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1425817
+	},
+	"founding-story-hero-background-v1.webp": {
+		"width": 2060,
+		"height": 763,
+		"bytes": 111416
+	},
+	"founding-story-illustration-v2.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 2304191
+	},
+	"founding-story-illustration-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1567383
+	},
+	"gift-reward-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 765854
+	},
+	"goal-setting-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1890044
+	},
+	"home-knowledge-hero.webp": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 129460
+	},
+	"idea-lightbulb-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 654078
+	},
+	"incident-log-illustration.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1053124
+	},
+	"landing-page-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1774072
+	},
+	"launch-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1445329
+	},
+	"loading-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1267351
+	},
+	"love-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 2141225
+	},
+	"mail-newsletter-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 499719
+	},
+	"maintenance-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 810193
+	},
+	"map-location-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 846469
+	},
+	"match-not-found-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1677753
+	},
+	"meeting-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1900837
+	},
+	"notes-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1765156
+	},
+	"notification-bell-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 674839
+	},
+	"notification-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 985609
+	},
+	"offline-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1228257
+	},
+	"onboarding-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 1257262
+	},
+	"package-delivery-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 566935
+	},
+	"page-not-found-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1073810
+	},
+	"payment-wallet-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 760081
+	},
+	"pricing-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1570536
+	},
+	"privacy-hero-background-v1.webp": {
+		"width": 2060,
+		"height": 763,
+		"bytes": 28484
+	},
+	"privacy-management-hero-background-v1.webp": {
+		"width": 2060,
+		"height": 763,
+		"bytes": 40252
+	},
+	"rocket-launch-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 501581
+	},
+	"schedule-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1070787
+	},
+	"school-teacher-v4.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1862757
+	},
+	"search-no-result-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 836521
+	},
+	"searching-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1197904
+	},
+	"security-lock-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 838344
+	},
+	"security-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1081209
+	},
+	"service-availability-hero-background-v1.webp": {
+		"width": 2058,
+		"height": 764,
+		"bytes": 36030
+	},
+	"settings-gears-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 855890
+	},
+	"settings-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1371924
+	},
+	"sign-in-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1175998
+	},
+	"something-went-wrong-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 974849
+	},
+	"space-exploration-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 733416
+	},
+	"stars-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1149678
+	},
+	"success-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 1068655
+	},
+	"success-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 937281
+	},
+	"support-illustration.png": {
+		"width": 1024,
+		"height": 1024,
+		"bytes": 1126856
+	},
+	"teacher-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1183191
+	},
+	"terms-hero-background-v1.webp": {
+		"width": 2060,
+		"height": 763,
+		"bytes": 42122
+	},
+	"terms-illustration-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1326023
+	},
+	"terms-illustration.png": {
+		"width": 1536,
+		"height": 1024,
+		"bytes": 1691368
+	},
+	"to-the-moon-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 681917
+	},
+	"values-hero-background-v1.webp": {
+		"width": 2060,
+		"height": 763,
+		"bytes": 78554
+	},
+	"values-illustration-v3.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1744652
+	},
+	"values-illustration-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 1161909
+	},
+	"welcome-v4.png": {
+		"width": 1254,
+		"height": 1254,
+		"bytes": 961817
+	}
+}
