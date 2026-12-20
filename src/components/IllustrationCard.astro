@@ -36,9 +36,7 @@ const attribution = getAttributionText(item);
 	data-palette={item.palette}
 >
 	<div class="illustration-card__visual">
-		<span class="format-chip">
-			{item.format === "PNG" ? "PNG 透明" : "WebP 背景"}
-		</span>
+		<span class="format-chip">{item.formatLabel}</span>
 		<a
 			class="illustration-card__preview"
 			href={item.pageUrl}

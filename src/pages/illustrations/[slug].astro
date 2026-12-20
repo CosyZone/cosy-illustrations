@@ -60,7 +60,7 @@ const description = `${item.description} ${item.formatLabel}，${item.width} × 
 
 			<div class="detail-grid">
 				<div
-					class:list={["detail-stage", `palette-${item.palette}`, { "is-cover": item.format === "WebP" }]}
+					class:list={["detail-stage", `palette-${item.palette}`, { "is-cover": item.palette === "cover" }]}
 					id="preview"
 				>
 					<span class="format-chip">{item.formatLabel}</span>
@@ -179,7 +179,7 @@ const description = `${item.description} ${item.formatLabel}，${item.width} × 
 						</svg>
 						<span>
 							页面预览为优化后的 WebP，点击“下载原图”获取完整分辨率的
-							{item.format === "PNG" ? "透明 PNG" : "WebP 背景"} 文件。
+							{item.formatLabel} 文件。
 							许可全文见{" "}
 							<a href={LICENSE_URL} target="_blank" rel="noreferrer">
 								Creative Commons

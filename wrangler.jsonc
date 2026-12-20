@@ -1,0 +1,16 @@
+{
+	"name": "cosy-illustrations",
+	"compatibility_date": "2026-12-20",
+	"workers_dev": false,
+	"preview_urls": false,
+	"assets": {
+		"directory": "./dist",
+		"not_found_handling": "404-page"
+	},
+	"routes": [
+		{
+			"pattern": "illustrations.coffic.cn",
+			"custom_domain": true
+		}
+	]
+}

@@ -5,7 +5,7 @@ export const SITE_NAME = "Cosy Illustrations";
 export const ATTRIBUTION = "CofficLab, LumiIllustrations";
 export const LICENSE_NAME = "CC BY 4.0";
 export const LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/";
-export const REPO_URL = "https://github.com/lumi-softworks/LumiIllustrations";
+export const REPO_URL = "https://github.com/CosyZone/cosy-illustrations";
 
 export type CategoryId =
 	| "learning"
@@ -315,6 +315,265 @@ const META: Record<string, RawMeta> = {
 		category: "learning",
 		tags: ["人物", "欢迎", "礼盒", "新手指引", "welcome"],
 	},
+	"auth-signin-study-v1.webp": {
+		title: "登录页 · 书桌学习",
+		titleEn: "Sign in study desk",
+		description: "马克杯、精装书、摊开的笔记本与钥匙，适合登录页与学习平台入口。",
+		category: "learning",
+		tags: ["登录", "书桌", "钥匙", "学习", "sign in"],
+	},
+	"auth-signup-start-v1.webp": {
+		title: "注册页 · 新的开始",
+		titleEn: "Sign up start",
+		description: "纸飞机、叠放的书本与彩色便签，适合注册页与新手启程场景。",
+		category: "learning",
+		tags: ["注册", "纸飞机", "书本", "开始", "sign up"],
+	},
+	"course-study-kit-v1.webp": {
+		title: "课程学习 · 书本笔记",
+		titleEn: "Course study kit",
+		description: "叠放的教材、打开的学习笔记与铅笔，适合课程目录与学习计划。",
+		category: "learning",
+		tags: ["课程", "笔记", "教材", "学习", "course"],
+	},
+	"experiment-discovery-kit-v1.webp": {
+		title: "实验探索 · 几何化学",
+		titleEn: "Experiment discovery",
+		description: "几何书本、圆规、烧杯与分子模型，适合实验课程与科学探索。",
+		category: "learning",
+		tags: ["实验", "几何", "化学", "探索", "experiment"],
+	},
+	"interview-prep-kit-v1.webp": {
+		title: "面试备考",
+		titleEn: "Interview prep kit",
+		description: "公文包、耳机、简历与便签卡片，适合面试准备与求职专题。",
+		category: "learning",
+		tags: ["面试", "求职", "公文包", "备考", "interview"],
+	},
+	"textbook-library-kit-v1.webp": {
+		title: "教材库 · 资料检索",
+		titleEn: "Textbook library",
+		description: "整齐叠放的教材、放大镜与图表资料，适合教材库与学习资源入口。",
+		category: "learning",
+		tags: ["教材", "图书馆", "放大镜", "检索", "textbook"],
+	},
+	"cet-hero-study-v1.webp": {
+		title: "四六级 · 备考书桌",
+		titleEn: "CET exam prep",
+		description: "叠放的书本、耳机、答题卡与文具，适合四六级首页与备考专题。",
+		category: "learning",
+		tags: ["四六级", "CET", "耳机", "备考", "exam"],
+	},
+	"cet-paper-cet4-v1.webp": {
+		title: "英语四级 · 试卷套装",
+		titleEn: "CET-4 paper kit",
+		description: "四级教材、耳机与答题卡组合，适合英语四级真题与考试入口。",
+		category: "learning",
+		tags: ["四级", "CET-4", "试卷", "听力", "english"],
+	},
+	"cet-paper-cet6-v1.webp": {
+		title: "英语六级 · 试卷套装",
+		titleEn: "CET-6 paper kit",
+		description: "六级真题书、耳机与答题卡组合，适合英语六级真题与备考页面。",
+		category: "learning",
+		tags: ["六级", "CET-6", "试卷", "听力", "english"],
+	},
+	"cet-paper-kit-v1.webp": {
+		title: "四六级 · 备考文具",
+		titleEn: "CET prep kit",
+		description: "教材、耳机、答题卡与各色文具，适合四六级备考资料与练习页。",
+		category: "learning",
+		tags: ["四六级", "文具", "答题卡", "备考", "CET"],
+	},
+	"exams-hero-papers-v1.webp": {
+		title: "考试中心 · 试卷资料",
+		titleEn: "Exams papers",
+		description: "试卷收纳架、笔记本与复习资料，适合考试中心与真题总览页面。",
+		category: "learning",
+		tags: ["考试", "试卷", "资料", "真题", "exams"],
+	},
+	"exams-paper-archive-v1.webp": {
+		title: "试卷归档",
+		titleEn: "Exam paper archive",
+		description: "装满试卷与便签的收纳架，适合历年真题归档与资料整理入口。",
+		category: "learning",
+		tags: ["试卷", "归档", "收纳", "真题", "archive"],
+	},
+	"gaokao-hero-study-v1.webp": {
+		title: "高考 · 备考书桌",
+		titleEn: "Gaokao study desk",
+		description: "教材、闹钟、计算器与答题卡，适合高考首页与备考计划场景。",
+		category: "learning",
+		tags: ["高考", "备考", "闹钟", "答题卡", "gaokao"],
+	},
+	"gaokao-paper-jiangsu-v1.webp": {
+		title: "江苏高考 · 窗边书桌",
+		titleEn: "Jiangsu Gaokao desk",
+		description: "江南窗景、绿植与书本文具，适合江苏卷真题与地方考试专题。",
+		category: "learning",
+		tags: ["高考", "江苏卷", "窗景", "书桌", "jiangsu"],
+	},
+	"gaokao-paper-kit-v1.webp": {
+		title: "高考 · 试卷文具",
+		titleEn: "Gaokao paper kit",
+		description: "教材、文件夹、笔筒与批改后的答题卡，适合高考真题与练习页。",
+		category: "learning",
+		tags: ["高考", "试卷", "文具", "答题卡", "gaokao"],
+	},
+	"gaokao-paper-national-v1.webp": {
+		title: "全国高考 · 试卷与天平",
+		titleEn: "National Gaokao papers",
+		description: "教材、天平、答题卡与印章，适合全国卷真题与考试公平主题。",
+		category: "learning",
+		tags: ["高考", "全国卷", "天平", "试卷", "national"],
+	},
+	"gaokao-paper-shandong-v1.webp": {
+		title: "山东高考 · 山海书卷",
+		titleEn: "Shandong Gaokao scroll",
+		description: "书卷、毛笔与山海日出造型，适合山东卷真题与地方考试专题。",
+		category: "learning",
+		tags: ["高考", "山东卷", "卷轴", "山海", "shandong"],
+	},
+	"gongkao-hero-study-v1.webp": {
+		title: "公考 · 备考书桌",
+		titleEn: "Civil service exam desk",
+		description: "教材、摊开的笔记、眼镜与印章，适合公务员考试首页与备考场景。",
+		category: "learning",
+		tags: ["公考", "公务员", "备考", "书桌", "civil service"],
+	},
+	"gongkao-paper-kit-v1.webp": {
+		title: "公考 · 申论试卷套装",
+		titleEn: "Civil service paper kit",
+		description: "系着红丝带的教材、方格答题卡与印章，适合申论真题与写作练习。",
+		category: "learning",
+		tags: ["公考", "申论", "答题卡", "印章", "shenlun"],
+	},
+	"gongkao-paper-xingce-guokao-v1.webp": {
+		title: "国考行测 · 试卷套装",
+		titleEn: "National civil service exam kit",
+		description: "教材、闹钟、答题卡与印章，适合国考行测真题与限时训练。",
+		category: "learning",
+		tags: ["公考", "国考", "行测", "闹钟", "xingce"],
+	},
+	"kaoyan-hero-study-v1.webp": {
+		title: "考研 · 备考书桌",
+		titleEn: "Kaoyan study desk",
+		description: "叠放的教材、摊开的笔记与沙漏，适合考研首页与备考规划。",
+		category: "learning",
+		tags: ["考研", "备考", "沙漏", "书桌", "kaoyan"],
+	},
+	"kaoyan-entry-papers-v1.webp": {
+		title: "考研真题 · 试卷资料",
+		titleEn: "Kaoyan papers",
+		description: "叠放的教材与铅笔，适合考研历年真题入口与资料下载页面。",
+		category: "learning",
+		tags: ["考研", "真题", "试卷", "教材", "papers"],
+	},
+	"kaoyan-entry-practice-v1.webp": {
+		title: "考研刷题 · 答题练习",
+		titleEn: "Kaoyan practice",
+		description: "答题卡、红勾、闹钟与文具，适合考研刷题练习与模拟测试入口。",
+		category: "learning",
+		tags: ["考研", "刷题", "答题卡", "闹钟", "practice"],
+	},
+	"kaoyan-entry-syllabus-v1.webp": {
+		title: "考研大纲 · 要点检索",
+		titleEn: "Kaoyan syllabus",
+		description: "夹板、放大镜与翻开的教材，适合考研大纲与考试要点入口。",
+		category: "learning",
+		tags: ["考研", "大纲", "放大镜", "教材", "syllabus"],
+	},
+	"kaoyan-card-computer-408-v1.webp": {
+		title: "考研 408 · 计算机",
+		titleEn: "Computer Science 408",
+		description: "笔记本电脑、马克杯与便签，适合计算机 408 备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "计算机", "408", "笔记本", "coding"],
+	},
+	"kaoyan-card-economics-396-v1.webp": {
+		title: "考研 396 · 经济类",
+		titleEn: "Economics 396",
+		description: "计算器、饼图与金币，适合经济类联考 396 备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "经济", "396", "计算器", "economics"],
+	},
+	"kaoyan-card-education-311-v1.webp": {
+		title: "考研 311 · 教育学",
+		titleEn: "Education 311",
+		description: "苹果、书本、小黑板与铃铛，适合教育学 311 备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "教育学", "311", "黑板", "education"],
+	},
+	"kaoyan-card-education-333-v1.webp": {
+		title: "考研 333 · 教育综合",
+		titleEn: "Education 333",
+		description: "打开的教材、灯泡、学位帽与证书，适合教育综合 333 备考卡片。",
+		category: "learning",
+		tags: ["考研", "教育综合", "333", "学位帽", "education"],
+	},
+	"kaoyan-card-english-exam-1-v1.webp": {
+		title: "考研英语一",
+		titleEn: "English Exam 1",
+		description: "摊开的书本、眼镜与文具，适合考研英语一备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "英语一", "书本", "眼镜", "english"],
+	},
+	"kaoyan-card-english-exam-2-v1.webp": {
+		title: "考研英语二",
+		titleEn: "English Exam 2",
+		description: "笔记本、耳机与纸飞机，适合考研英语二备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "英语二", "耳机", "纸飞机", "english"],
+	},
+	"kaoyan-card-higher-mathematics-v1.webp": {
+		title: "考研数学一",
+		titleEn: "Mathematics 1",
+		description: "函数图像笔记、铅笔与直尺，适合考研数学一备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "数学一", "函数", "直尺", "mathematics"],
+	},
+	"kaoyan-card-higher-mathematics-2-v1.webp": {
+		title: "考研数学二",
+		titleEn: "Mathematics 2",
+		description: "函数笔记、量角器与三角尺，适合考研数学二备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "数学二", "量角器", "三角尺", "mathematics"],
+	},
+	"kaoyan-card-higher-mathematics-3-v1.webp": {
+		title: "考研数学三",
+		titleEn: "Mathematics 3",
+		description: "图表笔记、计算器与直尺，适合考研数学三备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "数学三", "计算器", "图表", "mathematics"],
+	},
+	"kaoyan-card-history-313-v1.webp": {
+		title: "考研 313 · 历史学",
+		titleEn: "History 313",
+		description: "卷轴、沙漏、史书与印章，适合历史学 313 备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "历史学", "313", "卷轴", "history"],
+	},
+	"kaoyan-card-management-199-v1.webp": {
+		title: "考研 199 · 管理类联考",
+		titleEn: "Management 199",
+		description: "公文包、绿植、棋子与财务报表，适合管理类联考 199 备考卡片。",
+		category: "learning",
+		tags: ["考研", "管理类", "199", "公文包", "management"],
+	},
+	"kaoyan-card-politics-exam-v1.webp": {
+		title: "考研 · 思想政治",
+		titleEn: "Politics exam",
+		description: "书籍、红绸卷轴、银杏叶与印章，适合考研政治备考卡片与科目入口。",
+		category: "learning",
+		tags: ["考研", "政治", "卷轴", "印章", "politics"],
+	},
+	"kaoyan-card-psychology-312-v1.webp": {
+		title: "考研 312 · 心理学",
+		titleEn: "Psychology 312",
+		description: "大脑头像、爱心、放大镜与拼图，适合心理学 312 备考卡片。",
+		category: "learning",
+		tags: ["考研", "心理学", "312", "大脑", "psychology"],
+	},
 
 	// ---------- 工作协作 ----------
 	"checkout-illustration.png": {
@@ -543,6 +802,20 @@ const META: Record<string, RawMeta> = {
 		category: "tech",
 		tags: ["设置", "齿轮", "配置", "物件", "gears"],
 	},
+	"build-workbench-kit-v1.webp": {
+		title: "构建工作台",
+		titleEn: "Build workbench",
+		description: "显示代码的笔记本、工程蓝图、齿轮与工具箱，适合开发构建与技术教程。",
+		category: "tech",
+		tags: ["构建", "代码", "工具箱", "工程", "build"],
+	},
+	"content-guard-lock-kit-v1.webp": {
+		title: "内容保护 · 安全锁",
+		titleEn: "Content guard lock",
+		description: "带挂锁与封蜡的蓝色精装书，适合内容保护、权限限制与防复制提示。",
+		category: "tech",
+		tags: ["内容保护", "挂锁", "封蜡", "权限", "content guard"],
+	},
 
 	// ---------- 生活灵感 ----------
 	"launch-v4.png": {
@@ -715,6 +988,13 @@ const META: Record<string, RawMeta> = {
 		category: "states",
 		tags: ["人物", "成功", "勾选", "验证", "done"],
 	},
+	"page-not-found-kit-v1.webp": {
+		title: "页面未找到（书本版）",
+		titleEn: "Page not found kit",
+		description: "放大镜、翻开的书与彩色便签，适合 404 与内容未找到提示。",
+		category: "states",
+		tags: ["404", "未找到", "书本", "放大镜", "page not found"],
+	},
 };
 
 const FEATURED = [
@@ -744,7 +1024,7 @@ const urlModules = import.meta.glob(
 
 const assetInfoMap = assetInfo as Record<
 	string,
-	{ width: number; height: number; bytes: number }
+	{ width: number; height: number; bytes: number; transparent: boolean }
 >;
 
 const fileOf = (modulePath: string) => modulePath.split("/").pop() ?? "";
@@ -802,7 +1082,16 @@ const makeIllustration = (
 	const format = file.endsWith(".webp") ? "WebP" : "PNG";
 	const slug = slugOf(file);
 	const categoryLabel = CATEGORY_MAP[meta.category].label;
-	const formatLabel = format === "PNG" ? "PNG 透明" : "WebP 背景";
+	const transparent = info.transparent;
+	const formatLabel = transparent
+		? format === "PNG"
+			? "PNG 透明"
+			: "WebP 透明"
+		: meta.category === "background"
+			? "WebP 背景"
+			: format === "WebP"
+				? "WebP 插画"
+				: "PNG 插画";
 	const sizeLabel = formatFileSize(info.bytes);
 	return {
 		slug,
@@ -815,7 +1104,7 @@ const makeIllustration = (
 		tags: meta.tags,
 		format,
 		formatLabel,
-		transparent: format === "PNG",
+		transparent,
 		width: info.width,
 		height: info.height,
 		bytes: info.bytes,
@@ -884,6 +1173,8 @@ export const libraryStats = {
 	total: illustrations.length,
 	png: illustrations.filter((item) => item.format === "PNG").length,
 	webp: illustrations.filter((item) => item.format === "WebP").length,
+	transparent: illustrations.filter((item) => item.transparent).length,
+	background: illustrations.filter((item) => item.category === "background").length,
 	categories: CATEGORIES.length,
 };
 

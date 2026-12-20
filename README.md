@@ -1,12 +1,12 @@
 # Cosy Illustrations
 
-与 [Cosy UI](https://github.com/CosyZone/cosy-ui) 配套的插画资源站：浏览 90 张原创插画与网页背景，支持大图预览、搜索筛选，并可直接下载高清原图。
+与 [Cosy UI](https://github.com/CosyZone/cosy-ui) 配套的插画资源站：浏览 130 张原创插画与网页背景，支持大图预览、搜索筛选，并可直接下载高清原图。
 
 站点为 Astro 静态站，采用中文界面与暖色纸张视觉，支持桌面与移动端。
 
 ## 功能
 
-- **图库**：90 张插画（77 张透明 PNG + 13 张 WebP 网页背景），按 6 个分类整理
+- **图库**：130 张插画与网页背景（77 张透明 PNG、37 张透明 WebP、13 张 WebP 网页背景、3 张不透明 WebP 入口卡片），按 6 个分类整理
 - **搜索与筛选**：按分类、格式、关键词实时筛选，支持 URL 查询参数（`?category=tech&q=火箭`）
 - **快速预览**：点击卡片打开预览弹层，支持键盘左右切换、复制署名、下载原图（可带修饰键点击进入详情页）
 - **详情页**：每张插画独立静态页面，包含元数据、下载、署名复制与同类推荐
@@ -30,9 +30,18 @@ pnpm build      # 构建静态站点到 dist/
 pnpm preview    # 本地预览构建产物
 ```
 
-## 部署到 Cloudflare Pages
+## 部署到 Cloudflare Workers
 
-项目输出为纯静态文件，无需适配器。
+站点是纯静态文件，通过 Cloudflare Workers Static Assets 托管，配置文件见 `wrangler.jsonc`，自定义域名为 `illustrations.coffic.cn`。
+
+首次部署或本地重新部署：
+
+```bash
+pnpm build
+pnpm dlx wrangler deploy
+```
+
+如果改用 Cloudflare Pages 的 Git 集成，构建配置为：
 
 | 配置项 | 值 |
 | --- | --- |
@@ -41,18 +50,11 @@ pnpm preview    # 本地预览构建产物
 | Build output directory | `dist` |
 | Node.js version | `22`（已在 `.nvmrc` 指定） |
 
-也可以直接使用 Wrangler 部署：
-
-```bash
-pnpm build
-pnpm dlx wrangler pages deploy dist
-```
-
 ## 目录结构
 
 ```
 src/
-  assets/illustrations/   90 张原始插画资源（Astro 图像管线处理）
+  assets/illustrations/   130 张原始插画资源（Astro 图像管线处理）
   components/             SiteHeader、SiteFooter、IllustrationCard
   data/
     illustrations.ts      插画元数据、分类、slug 与站内数据
@@ -73,4 +75,4 @@ src/
 
 - **插画**：CC BY 4.0，个人与商业项目均可免费使用，需保留署名 “CofficLab, LumiIllustrations” 并附上许可链接。详见 [ASSET-LICENSES.md](ASSET-LICENSES.md) 与站内 `/license/` 页面。
 - **源代码**：MIT，见 [LICENSE](LICENSE)。
-- **原始仓库**：[lumi-softworks/LumiIllustrations](https://github.com/lumi-softworks/LumiIllustrations)
+- **原始仓库**：[CosyZone/cosy-illustrations](https://github.com/CosyZone/cosy-illustrations)，上游参考 [lumi-softworks/LumiIllustrations](https://github.com/lumi-softworks/LumiIllustrations)

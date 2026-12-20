@@ -40,12 +40,13 @@ const categoryOptions: {
 const formatOptions = [
 	{ id: "all", label: "全部格式" },
 	{ id: "PNG", label: "PNG 透明" },
-	{ id: "WebP", label: "WebP 背景" },
+	{ id: "WebP", label: "WebP 插画/背景" },
 ];
 
 const tickerItems = [
 	`${libraryStats.total} 张精选插画`,
-	"透明 PNG + WebP 背景",
+	`${libraryStats.transparent} 张透明插图`,
+	`${libraryStats.background} 张网页背景`,
 	"免费商用",
 	"无需注册",
 	"高清原图下载",
@@ -68,8 +69,8 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 					给好想法，<br />配一张<em>好插画。</em>
 				</h1>
 				<p class="hero__lead">
-					{libraryStats.total} 张高清插画与 {libraryStats.webp} 张网页背景，透明 PNG
-					即下即用。个人与商业项目均可免费使用，只需保留署名。
+					{libraryStats.total} 张高清插画，含 {libraryStats.background} 张网页背景，透明 PNG
+					与 WebP 即下即用。个人与商业项目均可免费使用，只需保留署名。
 				</p>
 
 				<form
@@ -131,8 +132,8 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 						<span>张精选插画</span>
 					</div>
 					<div class="hero__stat">
-						<strong>{libraryStats.png} + {libraryStats.webp}</strong>
-						<span>PNG 与 WebP</span>
+						<strong>{libraryStats.transparent} + {libraryStats.background}</strong>
+						<span>透明图 + 背景</span>
 					</div>
 					<div class="hero__stat">
 						<strong>100%</strong>
