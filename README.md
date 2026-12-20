@@ -7,11 +7,11 @@
 ## 功能
 
 - **图库**：130 张插画与网页背景（77 张透明 PNG、37 张透明 WebP、13 张 WebP 网页背景、3 张不透明 WebP 入口卡片），按 6 个分类整理
-- **搜索与筛选**：按分类、格式、关键词实时筛选，支持 URL 查询参数（`?category=tech&q=火箭`）
+- **搜索与筛选**：左侧分类栏与格式开关实时筛选图库，支持 URL 查询参数（`?category=tech&format=PNG`）；页头右上角搜索弹层支持 `⌘K` / `Ctrl+K` 打开，按标题、主题、标签或文件名查找并直达详情页
 - **快速预览**：点击卡片打开预览弹层，支持键盘左右切换、复制署名、下载原图（可带修饰键点击进入详情页）
 - **详情页**：每张插画独立静态页面，包含元数据、下载、署名复制与同类推荐
 - **使用许可页**：CC BY 4.0 说明与可复制的署名模板
-- **响应式与无障碍**：键盘快捷键 `/` 聚焦搜索、`Esc` 清空/关闭，支持 reduced motion
+- **响应式与无障碍**：分类栏在移动端横向滚动，支持 reduced motion
 
 ## 本地开发
 
@@ -55,16 +55,17 @@ pnpm dlx wrangler deploy
 ```
 src/
   assets/illustrations/   130 张原始插画资源（Astro 图像管线处理）
-  components/             SiteHeader、SiteFooter、IllustrationCard
+  components/             SiteHeader、SearchDialog、SiteFooter、IllustrationCard
   data/
     illustrations.ts      插画元数据、分类、slug 与站内数据
     asset-info.json       图片尺寸与文件大小（自动生成）
   layouts/BaseLayout.astro
   pages/
-    index.astro           图库首页（筛选、搜索、快速预览）
+    index.astro           图库首页（左侧分类、格式筛选、快速预览）
     illustrations/[slug].astro  插画详情页
     license.astro         使用许可
     404.astro             404 页面
+    search-index.json.ts  搜索弹层索引（构建时生成）
   scripts/                页头滚动与剪贴板复制
   styles/global.css       设计系统
 ```
