@@ -73,6 +73,6 @@ src/
 
 ## 素材许可
 
-- **插画**：CC BY 4.0，个人与商业项目均可免费使用，需保留署名 “CofficLab, LumiIllustrations” 并附上许可链接。详见 [ASSET-LICENSES.md](ASSET-LICENSES.md) 与站内 `/license/` 页面。
+- **插画**：CC BY 4.0，个人与商业项目均可免费使用，需保留署名 “CofficLab, Cosy Illustrations” 并附上许可链接。详见 [ASSET-LICENSES.md](ASSET-LICENSES.md) 与站内 `/license/` 页面。
 - **源代码**：MIT，见 [LICENSE](LICENSE)。
-- **原始仓库**：[CosyZone/cosy-illustrations](https://github.com/CosyZone/cosy-illustrations)，上游参考 [lumi-softworks/LumiIllustrations](https://github.com/lumi-softworks/LumiIllustrations)
+- **仓库**：[CosyZone/cosy-illustrations](https://github.com/CosyZone/cosy-illustrations)

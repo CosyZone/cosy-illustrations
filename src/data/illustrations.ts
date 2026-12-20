@@ -2,7 +2,7 @@ import type { ImageMetadata } from "astro";
 import assetInfo from "./asset-info.json";
 
 export const SITE_NAME = "Cosy Illustrations";
-export const ATTRIBUTION = "CofficLab, LumiIllustrations";
+export const ATTRIBUTION = "CofficLab, Cosy Illustrations";
 export const LICENSE_NAME = "CC BY 4.0";
 export const LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/";
 export const REPO_URL = "https://github.com/CosyZone/cosy-illustrations";

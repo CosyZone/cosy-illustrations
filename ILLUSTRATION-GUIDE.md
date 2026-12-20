@@ -1,6 +1,6 @@
-# LumiIllustrations Contribution Guide
+# Cosy Illustrations Contribution Guide
 
-This guide defines the visual direction and contribution rules for artwork in this package. The goal is a coherent library of illustrations that sits naturally inside Lumi and Coffic product pages.
+This guide defines the visual direction and contribution rules for artwork in this package. The goal is a coherent library of illustrations that sits naturally inside Cosy and Coffic product pages.
 
 ## Style reference
 
@@ -32,7 +32,7 @@ The established palette favors deep and mid blues, warm cream, natural wood, and
 
 ## File naming and revisions
 
-- Keep each approved asset in `Sources/LumiIllustrationsKit/Resources/Illustrations/`.
+- Keep each approved asset in `src/assets/illustrations/`.
 - Never overwrite a published or previously approved image. Add a version suffix to create a sibling variant, for example `analytics-v4.png`. Keep the six first-commit reference images and the selected current `-v4` artwork; do not add superseded intermediate variants to the published collection.
 - Match the aspect ratio and framing needed by the consuming surface. Landscape artwork is common in this package, but use a square composition when the actual placement calls for one.
 - Keep review-only generations outside the repository. Copy only assets approved by the project owner into the package.
