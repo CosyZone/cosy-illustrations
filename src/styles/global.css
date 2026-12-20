@@ -118,7 +118,7 @@ button {
 }
 
 .container {
-	width: min(1240px, calc(100% - 3rem));
+	width: min(1680px, calc(100% - 3rem));
 	margin-inline: auto;
 }
 
@@ -2782,7 +2782,7 @@ button {
 
 @media (max-width: 720px) {
 	.container {
-		width: min(100% - 2rem, 1240px);
+		width: min(1680px, 100% - 2rem);
 	}
 
 	.site-nav {
