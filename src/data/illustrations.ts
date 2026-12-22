@@ -1549,6 +1549,239 @@ const STYLE_VARIANTS: StyleVariantSource[] = [
 			tags: ["人物", "笔记", "学习", "书写", "扁平", "notes"],
 		},
 	},
+	{
+		style: "clean-flat",
+		file: "accessibility-illustration-v4.png",
+		scene: "accessibility-illustration-v4",
+		meta: {
+			title: "无障碍学习",
+			titleEn: "Accessible learning",
+			description:
+				"使用轮椅的女性在书桌前使用电脑，适合无障碍与包容主题。",
+			category: "learning",
+			tags: ["人物", "无障碍", "轮椅", "学习", "accessibility", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "goal-setting-v4.png",
+		scene: "goal-setting-v4",
+		meta: {
+			title: "目标与计划",
+			titleEn: "Goal setting",
+			description:
+				"手捧计划本的女性，旗帜与星光点缀，适合目标设定与成长。",
+			category: "learning",
+			tags: ["人物", "目标", "计划", "成长", "goal", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "idea-lightbulb-illustration.png",
+		scene: "idea-lightbulb-illustration",
+		meta: {
+			title: "灵感灯泡",
+			titleEn: "Idea lightbulb",
+			description:
+				"发光的灯泡与闪电符号，适合创意、灵感和提示。",
+			category: "learning",
+			tags: ["灵感", "灯泡", "创意", "物件", "idea", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "notes-v4.png",
+		scene: "notes-v4",
+		meta: {
+			title: "笔记与记录",
+			titleEn: "Notes",
+			description:
+				"摊开的线圈笔记本、钢笔与便签，适合学习笔记与记录。",
+			category: "learning",
+			tags: ["笔记", "文具", "记录", "物件", "notes", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "school-teacher-v4.png",
+		scene: "school-teacher-v4",
+		meta: {
+			title: "课堂辅导",
+			titleEn: "School teacher",
+			description:
+				"老师陪伴孩子读书，适合基础教育、课堂与亲子学习。",
+			category: "learning",
+			tags: ["人物", "老师", "孩子", "课堂", "teacher", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "teacher-v4.png",
+		scene: "teacher-v4",
+		meta: {
+			title: "一对一讲解",
+			titleEn: "Teacher",
+			description:
+				"老师与学生一起看书讨论，适合辅导、教学与答疑。",
+			category: "learning",
+			tags: ["人物", "老师", "学生", "辅导", "tutor", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "course-study-kit-v1.png",
+		scene: "course-study-kit-v1",
+		meta: {
+			title: "课程学习 · 书本笔记",
+			titleEn: "Course study kit",
+			description:
+				"叠放的教材、打开的学习笔记与铅笔，适合课程目录与学习计划。",
+			category: "learning",
+			tags: ["课程", "笔记", "教材", "学习", "course", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "experiment-discovery-kit-v1.png",
+		scene: "experiment-discovery-kit-v1",
+		meta: {
+			title: "实验探索 · 几何化学",
+			titleEn: "Experiment discovery",
+			description:
+				"几何书本、圆规、烧杯与分子模型，适合实验课程与科学探索。",
+			category: "learning",
+			tags: ["实验", "几何", "化学", "探索", "experiment", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "math-geometry-set-v1.png",
+		scene: "math-geometry-set-v1",
+		meta: {
+			title: "几何课 · 尺规与模型",
+			titleEn: "Geometry set",
+			description:
+				"木质几何体、三角尺、圆规与画着几何草图的线圈本。",
+			category: "learning",
+			tags: ["几何", "尺规", "模型", "数学", "geometry", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "math-abacus-v1.png",
+		scene: "math-abacus-v1",
+		meta: {
+			title: "珠算与口算 · 木质算盘",
+			titleEn: "Abacus",
+			description:
+				"木质算盘、木质积木、几何小黑板与黄铜珠盘。",
+			category: "learning",
+			tags: ["算盘", "珠算", "数学", "算术", "abacus", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "optics-prism-v1.png",
+		scene: "optics-prism-v1",
+		meta: {
+			title: "光学实验 · 三棱镜色散",
+			titleEn: "Optics prism",
+			description:
+				"深蓝台灯、玻璃三棱镜与色散色卡组成的光学实验装置。",
+			category: "learning",
+			tags: ["光学", "棱镜", "色散", "实验", "optics", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "physics-pendulum-v1.png",
+		scene: "physics-pendulum-v1",
+		meta: {
+			title: "物理实验 · 单摆与秒表",
+			titleEn: "Pendulum experiment",
+			description:
+				"木质单摆支架、黄铜摆锤、翻开的实验笔记本与秒表。",
+			category: "learning",
+			tags: ["物理", "单摆", "秒表", "实验", "pendulum", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "circuit-lab-v1.png",
+		scene: "circuit-lab-v1",
+		meta: {
+			title: "电学实验 · 电池与灯泡",
+			titleEn: "Circuit lab",
+			description:
+				"木底板上的电池组、发光的灯泡、开关与小电动机。",
+			category: "learning",
+			tags: ["电学", "电路", "灯泡", "实验", "circuit", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "nature-specimen-v1.png",
+		scene: "nature-specimen-v1",
+		meta: {
+			title: "自然观察 · 标本与放大镜",
+			titleEn: "Nature specimen",
+			description:
+				"装满秋叶的木质标本盒、黄铜放大镜与叶片写生本。",
+			category: "learning",
+			tags: ["自然", "标本", "放大镜", "观察", "nature", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "writing-workshop-v1.png",
+		scene: "writing-workshop-v1",
+		meta: {
+			title: "写作工坊 · 钢笔与稿纸",
+			titleEn: "Writing workshop",
+			description:
+				"线圈稿纸、海军蓝钢笔、墨水瓶、铅笔筒与黄铜星形镇纸。",
+			category: "learning",
+			tags: ["写作", "钢笔", "稿纸", "工坊", "writing", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "time-manager-v1.png",
+		scene: "time-manager-v1",
+		meta: {
+			title: "时间管理 · 沙漏与时钟",
+			titleEn: "Time manager",
+			description: "黄铜闹钟、沙漏、台历、铅笔与手摇铃。",
+			category: "learning",
+			tags: ["时间管理", "沙漏", "时钟", "计划", "time", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "music-rhythm-v1.png",
+		scene: "music-rhythm-v1",
+		meta: {
+			title: "节奏课 · 木琴与铃鼓",
+			titleEn: "Music rhythm",
+			description:
+				"彩色木琴、琴槌、铃鼓、手铃与画着音符的节奏卡。",
+			category: "learning",
+			tags: ["音乐", "节奏", "木琴", "铃鼓", "rhythm", "扁平"],
+		},
+	},
+	{
+		style: "clean-flat",
+		file: "vision-test-v1.png",
+		scene: "vision-test-v1",
+		meta: {
+			title: "视力课堂 · 镜片与试镜箱",
+			titleEn: "Vision test",
+			description:
+				"几何视标板、眼球模型、试镜箱、黄铜眼镜与折叠擦镜布。",
+			category: "learning",
+			tags: ["视力", "镜片", "眼镜", "验光", "vision", "扁平"],
+		},
+	},
 ];
 
 const baseSources: AssetSource[] = Object.entries(META).map(([file, meta]) => ({

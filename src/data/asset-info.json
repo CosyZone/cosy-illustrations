@@ -1,8 +1,116 @@
 {
+  "clean-flat/accessibility-illustration-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 387425,
+    "transparent": true
+  },
+  "clean-flat/circuit-lab-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 750819,
+    "transparent": true
+  },
+  "clean-flat/course-study-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 734430,
+    "transparent": true
+  },
+  "clean-flat/experiment-discovery-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 360049,
+    "transparent": true
+  },
+  "clean-flat/goal-setting-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 468658,
+    "transparent": true
+  },
+  "clean-flat/idea-lightbulb-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 268252,
+    "transparent": true
+  },
   "clean-flat/kuzee-notes-v1.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1388006,
+    "transparent": true
+  },
+  "clean-flat/math-abacus-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 751301,
+    "transparent": true
+  },
+  "clean-flat/math-geometry-set-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 688526,
+    "transparent": true
+  },
+  "clean-flat/music-rhythm-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 675414,
+    "transparent": true
+  },
+  "clean-flat/nature-specimen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1011403,
+    "transparent": true
+  },
+  "clean-flat/notes-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 946204,
+    "transparent": true
+  },
+  "clean-flat/optics-prism-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 201811,
+    "transparent": true
+  },
+  "clean-flat/physics-pendulum-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 608974,
+    "transparent": true
+  },
+  "clean-flat/school-teacher-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 866330,
+    "transparent": true
+  },
+  "clean-flat/teacher-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 612034,
+    "transparent": true
+  },
+  "clean-flat/time-manager-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 580842,
+    "transparent": true
+  },
+  "clean-flat/vision-test-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 644313,
+    "transparent": true
+  },
+  "clean-flat/writing-workshop-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 614893,
     "transparent": true
   },
   "warm-painterly/about-hero-background-v1.webp": {
