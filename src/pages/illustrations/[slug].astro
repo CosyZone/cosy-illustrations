@@ -9,6 +9,7 @@ import {
 	SITE_NAME,
 	featuredIllustrations,
 	getAttributionText,
+	getSceneIllustrations,
 	illustrations,
 	type Illustration,
 } from "../../data/illustrations";
@@ -26,16 +27,20 @@ interface Props {
 
 const { item } = Astro.props;
 const attribution = getAttributionText(item);
+const sceneVariants = getSceneIllustrations(item.sceneId);
 const sameCategory = illustrations.filter(
-	(other) => other.category === item.category && other.slug !== item.slug,
+	(other) =>
+		other.category === item.category && other.sceneId !== item.sceneId,
 );
 const related = [
 	...sameCategory,
 	...featuredIllustrations.filter(
-		(other) => other.slug !== item.slug && other.category !== item.category,
+		(other) =>
+			other.sceneId !== item.sceneId && other.category !== item.category,
 	),
 	...illustrations.filter(
-		(other) => other.slug !== item.slug && other.category !== item.category,
+		(other) =>
+			other.sceneId !== item.sceneId && other.category !== item.category,
 	),
 ]
 	.filter(
@@ -81,7 +86,31 @@ const description = `${item.description} ${item.formatLabel}，${item.width} × 
 					<p class="detail-info__en">{item.titleEn}</p>
 					<p class="detail-info__desc">{item.description}</p>
 
+					<div class="style-switcher" role="group" aria-label="切换风格">
+						<span class="style-switcher__label">风格</span>
+						{sceneVariants.length > 1 ? (
+							sceneVariants.map((variant) => (
+								<a
+									class:list={[
+										"style-switch",
+										variant.slug === item.slug && "is-active",
+									]}
+									href={variant.pageUrl}
+									aria-current={variant.slug === item.slug ? "page" : undefined}
+								>
+									{variant.styleName}
+								</a>
+							))
+						) : (
+							<span class="style-switch is-active">{item.styleName}</span>
+						)}
+					</div>
+
 					<dl class="asset-facts">
+						<div>
+							<dt>风格</dt>
+							<dd>{item.styleName} · {item.styleNameEn}</dd>
+						</div>
 						<div>
 							<dt>格式</dt>
 							<dd>{item.formatLabel}</dd>

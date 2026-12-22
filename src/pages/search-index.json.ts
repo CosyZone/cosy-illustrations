@@ -5,7 +5,7 @@ export const GET: APIRoute = () => {
 	const entries = illustrations.map((item) => ({
 		u: item.pageUrl,
 		t: item.title,
-		d: `${item.categoryLabel} · ${item.description}`,
+		d: `${item.categoryLabel} · ${item.styleName} · ${item.description}`,
 		k: item.searchText,
 	}));
 

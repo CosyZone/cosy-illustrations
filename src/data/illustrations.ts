@@ -163,6 +163,39 @@ export const CATEGORY_MAP = Object.fromEntries(
 	CATEGORIES.map((category) => [category.id, category]),
 ) as Record<CategoryId, Category>;
 
+export type StyleId = "warm-painterly" | "clean-flat";
+
+export interface Style {
+	id: StyleId;
+	name: string;
+	nameEn: string;
+	description: string;
+	order: number;
+}
+
+export const STYLES: Style[] = [
+	{
+		id: "warm-painterly",
+		name: "暖光厚涂",
+		nameEn: "Warm Painterly",
+		description: "柔和塑形的笔触与暖调配色，人物场景饱满自然",
+		order: 0,
+	},
+	{
+		id: "clean-flat",
+		name: "清透扁平",
+		nameEn: "Clean Flat",
+		description: "纯色块与简化造型，轻盈留白，适合界面与空状态",
+		order: 1,
+	},
+];
+
+export const DEFAULT_STYLE_ID: StyleId = "warm-painterly";
+
+export const STYLE_MAP = Object.fromEntries(
+	STYLES.map((style) => [style.id, style]),
+) as Record<StyleId, Style>;
+
 interface RawMeta {
 	title: string;
 	titleEn: string;
@@ -1420,12 +1453,12 @@ const FEATURED = [
 ];
 
 const imageModules = import.meta.glob(
-	"../assets/illustrations/*.{png,webp}",
+	"../assets/illustrations/**/*.{png,webp}",
 	{ eager: true, import: "default" },
 ) as Record<string, ImageMetadata>;
 
 const urlModules = import.meta.glob(
-	"../assets/illustrations/*.{png,webp}",
+	"../assets/illustrations/**/*.{png,webp}",
 	{ eager: true, query: "?url", import: "default" },
 ) as Record<string, string>;
 
@@ -1434,16 +1467,19 @@ const assetInfoMap = assetInfo as Record<
 	{ width: number; height: number; bytes: number; transparent: boolean }
 >;
 
-const fileOf = (modulePath: string) => modulePath.split("/").pop() ?? "";
+const relPathOf = (modulePath: string) => {
+	const match = modulePath.match(/(?:^|\/)assets\/illustrations\/(.+)$/);
+	return match ? match[1] : modulePath;
+};
 
-const imageByFile = new Map<string, ImageMetadata>();
+const imageByPath = new Map<string, ImageMetadata>();
 for (const [modulePath, image] of Object.entries(imageModules)) {
-	imageByFile.set(fileOf(modulePath), image);
+	imageByPath.set(relPathOf(modulePath), image);
 }
 
-const urlByFile = new Map<string, string>();
+const urlByPath = new Map<string, string>();
 for (const [modulePath, url] of Object.entries(urlModules)) {
-	urlByFile.set(fileOf(modulePath), url);
+	urlByPath.set(relPathOf(modulePath), url);
 }
 
 const PALETTES = ["sky", "peach", "mint", "butter", "lilac"] as const;
@@ -1457,6 +1493,10 @@ export interface Illustration {
 	description: string;
 	category: CategoryId;
 	categoryLabel: string;
+	styleId: StyleId;
+	styleName: string;
+	styleNameEn: string;
+	sceneId: string;
 	tags: string[];
 	format: "PNG" | "WebP";
 	formatLabel: string;
@@ -1473,21 +1513,88 @@ export interface Illustration {
 	searchText: string;
 }
 
-const slugOf = (file: string) => file.replace(/\.(png|webp)$/i, "");
+const slugOf = (name: string) => name.replace(/\.(png|webp)$/i, "");
 
-const makeIllustration = (
-	file: string,
-	meta: RawMeta,
-	index: number,
-): Illustration => {
-	const info = assetInfoMap[file];
-	const image = imageByFile.get(file);
-	const originalUrl = urlByFile.get(file);
-	if (!info || !image || !originalUrl) {
-		throw new Error(`Missing asset data for ${file}`);
+interface AssetSource {
+	styleId: StyleId;
+	/** 相对 `src/assets/illustrations/` 的路径，形如 `<styleId>/<file>` */
+	path: string;
+	sceneId: string;
+	meta: RawMeta;
+}
+
+interface StyleVariantSource {
+	style: StyleId;
+	file: string;
+	/** 复用默认风格资源的 slug 作为场景 id，用于风格间切换 */
+	scene: string;
+	meta: RawMeta;
+}
+
+/**
+ * 非默认风格的场景变体。同一场景只需在这里登记变体，
+ * 详情页会自动出现风格切换器；新场景请先加入默认风格的 META。
+ */
+const STYLE_VARIANTS: StyleVariantSource[] = [
+	{
+		style: "clean-flat",
+		file: "kuzee-notes-v1.png",
+		scene: "kuzee-notes-v1",
+		meta: {
+			title: "伏案写笔记",
+			titleEn: "Taking notes",
+			description:
+				"女生在木桌前用钢笔写笔记，配笔记本、书堆与咖啡，清透扁平风格的学习场景。",
+			category: "learning",
+			tags: ["人物", "笔记", "学习", "书写", "扁平", "notes"],
+		},
+	},
+];
+
+const baseSources: AssetSource[] = Object.entries(META).map(([file, meta]) => ({
+	styleId: DEFAULT_STYLE_ID,
+	path: `${DEFAULT_STYLE_ID}/${file}`,
+	sceneId: slugOf(file),
+	meta,
+}));
+
+const baseSourceByFile = new Map(
+	baseSources.map((source) => [source.path.slice(DEFAULT_STYLE_ID.length + 1), source] as const),
+);
+
+const variantSources: AssetSource[] = STYLE_VARIANTS.map((variant) => {
+	if (!STYLE_MAP[variant.style] || variant.style === DEFAULT_STYLE_ID) {
+		throw new Error(`Invalid variant style: ${variant.style}`);
 	}
-	const format = file.endsWith(".webp") ? "WebP" : "PNG";
-	const slug = slugOf(file);
+	return {
+		styleId: variant.style,
+		path: `${variant.style}/${variant.file}`,
+		sceneId: variant.scene,
+		meta: variant.meta,
+	};
+});
+
+const baseSceneIds = new Set(baseSources.map((source) => source.sceneId));
+for (const variant of variantSources) {
+	if (!baseSceneIds.has(variant.sceneId)) {
+		throw new Error(
+			`Unknown scene '${variant.sceneId}' for style variant ${variant.path}`,
+		);
+	}
+}
+
+const makeIllustration = (source: AssetSource, index: number): Illustration => {
+	const { styleId, path: assetPath, sceneId, meta } = source;
+	const info = assetInfoMap[assetPath];
+	const image = imageByPath.get(assetPath);
+	const originalUrl = urlByPath.get(assetPath);
+	if (!info || !image || !originalUrl) {
+		throw new Error(`Missing asset data for ${assetPath}`);
+	}
+	const format = assetPath.endsWith(".webp") ? "WebP" : "PNG";
+	const ext = format === "WebP" ? ".webp" : ".png";
+	const slug = styleId === DEFAULT_STYLE_ID ? sceneId : `${sceneId}-${styleId}`;
+	const style = STYLE_MAP[styleId];
 	const categoryLabel = CATEGORY_MAP[meta.category].label;
 	const transparent = info.transparent;
 	const formatLabel = transparent
@@ -1502,12 +1609,16 @@ const makeIllustration = (
 	const sizeLabel = formatFileSize(info.bytes);
 	return {
 		slug,
-		file,
+		file: `${slug}${ext}`,
 		title: meta.title,
 		titleEn: meta.titleEn,
 		description: meta.description,
 		category: meta.category,
 		categoryLabel,
+		styleId,
+		styleName: style.name,
+		styleNameEn: style.nameEn,
+		sceneId,
 		tags: meta.tags,
 		format,
 		formatLabel,
@@ -1528,9 +1639,11 @@ const makeIllustration = (
 			meta.description,
 			meta.category,
 			categoryLabel,
+			style.name,
+			style.nameEn,
 			format,
 			formatLabel,
-			file,
+			slug,
 			...meta.tags,
 		]
 			.join(" ")
@@ -1538,7 +1651,7 @@ const makeIllustration = (
 	};
 };
 
-const orderedFiles = (() => {
+const orderedBaseFiles = (() => {
 	const featuredFiles = FEATURED.filter((file) => file in META);
 	const remainingFiles = Object.keys(META).filter(
 		(file) => !featuredFiles.includes(file),
@@ -1557,8 +1670,28 @@ const orderedFiles = (() => {
 	return [...featuredFiles, ...mixed];
 })();
 
-export const illustrations: Illustration[] = orderedFiles.map((file, index) =>
-	makeIllustration(file, META[file], index),
+const variantsByScene = new Map<string, AssetSource[]>();
+for (const variant of variantSources) {
+	const list = variantsByScene.get(variant.sceneId) ?? [];
+	list.push(variant);
+	variantsByScene.set(variant.sceneId, list);
+}
+for (const list of variantsByScene.values()) {
+	list.sort(
+		(a, b) => STYLE_MAP[a.styleId].order - STYLE_MAP[b.styleId].order,
+	);
+}
+
+const orderedSources: AssetSource[] = [];
+for (const file of orderedBaseFiles) {
+	const base = baseSourceByFile.get(file);
+	if (!base) throw new Error(`Missing base source for ${file}`);
+	orderedSources.push(base);
+	orderedSources.push(...(variantsByScene.get(base.sceneId) ?? []));
+}
+
+export const illustrations: Illustration[] = orderedSources.map((source, index) =>
+	makeIllustration(source, index),
 );
 
 export const illustrationBySlug = new Map(
@@ -1566,14 +1699,30 @@ export const illustrationBySlug = new Map(
 );
 
 const allAssets = Object.keys(assetInfoMap).sort();
-const missingMeta = allAssets.filter((file) => !(file in META));
-const unknownMeta = Object.keys(META).filter(
-	(file) => !(file in assetInfoMap),
-);
+const expectedPaths = new Set(orderedSources.map((source) => source.path));
+const missingMeta = allAssets.filter((path) => !expectedPaths.has(path));
+const unknownMeta = [...expectedPaths].filter((path) => !(path in assetInfoMap));
 if (missingMeta.length > 0 || unknownMeta.length > 0) {
 	throw new Error(
 		`Illustration metadata mismatch. Missing: [${missingMeta.join(", ")}], unknown: [${unknownMeta.join(", ")}]`,
 	);
+}
+
+const sceneIllustrations = new Map<string, Illustration[]>();
+for (const item of illustrations) {
+	const list = sceneIllustrations.get(item.sceneId) ?? [];
+	list.push(item);
+	sceneIllustrations.set(item.sceneId, list);
+}
+for (const list of sceneIllustrations.values()) {
+	list.sort(
+		(a, b) => STYLE_MAP[a.styleId].order - STYLE_MAP[b.styleId].order,
+	);
+}
+
+/** 返回同一场景在所有风格下的资源，按风格顺序排列。 */
+export function getSceneIllustrations(sceneId: string): Illustration[] {
+	return sceneIllustrations.get(sceneId) ?? [];
 }
 
 export const libraryStats = {
@@ -1583,6 +1732,7 @@ export const libraryStats = {
 	transparent: illustrations.filter((item) => item.transparent).length,
 	background: illustrations.filter((item) => item.category === "background").length,
 	categories: CATEGORIES.length,
+	styles: STYLES.length,
 };
 
 export const categoryCounts = Object.fromEntries(
@@ -1591,6 +1741,13 @@ export const categoryCounts = Object.fromEntries(
 		illustrations.filter((item) => item.category === category.id).length,
 	]),
 ) as Record<CategoryId, number>;
+
+export const styleCounts = Object.fromEntries(
+	STYLES.map((style) => [
+		style.id,
+		illustrations.filter((item) => item.styleId === style.id).length,
+	]),
+) as Record<StyleId, number>;
 
 export const featuredIllustrations = FEATURED.map((file) =>
 	illustrations.find((item) => item.file === file),

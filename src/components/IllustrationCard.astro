@@ -19,6 +19,9 @@ const attribution = getAttributionText(item);
 	data-illustration
 	data-slug={item.slug}
 	data-category={item.category}
+	data-style={item.styleId}
+	data-style-label={item.styleName}
+	data-style-label-en={item.styleNameEn}
 	data-format={item.format}
 	data-search={item.searchText}
 	data-title={item.title}
@@ -85,6 +88,8 @@ const attribution = getAttributionText(item);
 		<div class="illustration-card__meta">
 			<span class="illustration-card__meta-dot"></span>
 			<span>{item.categoryLabel}</span>
+			<span>·</span>
+			<span>{item.styleName}</span>
 			<span>·</span>
 			<span>{item.width} × {item.height}</span>
 		</div>

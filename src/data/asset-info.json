@@ -1,1049 +1,1055 @@
 {
-  "about-hero-background-v1.webp": {
+  "clean-flat/kuzee-notes-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1388006,
+    "transparent": true
+  },
+  "warm-painterly/about-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
     "bytes": 107086,
     "transparent": false
   },
-  "about-illustration-v2.png": {
+  "warm-painterly/about-illustration-v2.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 2158743,
     "transparent": true
   },
-  "about-illustration-v4.png": {
+  "warm-painterly/about-illustration-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1858162,
     "transparent": true
   },
-  "access-denied-illustration.png": {
+  "warm-painterly/access-denied-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1070194,
     "transparent": true
   },
-  "accessibility-hero-background-v1.webp": {
+  "warm-painterly/accessibility-hero-background-v1.webp": {
     "width": 2058,
     "height": 764,
     "bytes": 39726,
     "transparent": false
   },
-  "accessibility-illustration-v4.png": {
+  "warm-painterly/accessibility-illustration-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1177720,
     "transparent": true
   },
-  "accessibility-illustration.png": {
+  "warm-painterly/accessibility-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1904450,
     "transparent": true
   },
-  "ai-usage-hero-background-v1.webp": {
+  "warm-painterly/ai-usage-hero-background-v1.webp": {
     "width": 2059,
     "height": 764,
     "bytes": 32592,
     "transparent": false
   },
-  "analytics-v4.png": {
+  "warm-painterly/analytics-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1614674,
     "transparent": true
   },
-  "augmented-reality-v4.png": {
+  "warm-painterly/augmented-reality-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1707477,
     "transparent": true
   },
-  "auth-signin-study-v1.webp": {
+  "warm-painterly/auth-signin-study-v1.webp": {
     "width": 929,
     "height": 689,
     "bytes": 55992,
     "transparent": true
   },
-  "auth-signup-start-v1.webp": {
+  "warm-painterly/auth-signup-start-v1.webp": {
     "width": 847,
     "height": 750,
     "bytes": 62348,
     "transparent": true
   },
-  "bookletmaker-booklet-v1.png": {
+  "warm-painterly/bookletmaker-booklet-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1037884,
     "transparent": true
   },
-  "books-course-illustration.png": {
+  "warm-painterly/books-course-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 951327,
     "transparent": true
   },
-  "bug-hunt-v1.png": {
+  "warm-painterly/bug-hunt-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1035222,
     "transparent": true
   },
-  "build-workbench-kit-v1.webp": {
+  "warm-painterly/build-workbench-kit-v1.webp": {
     "width": 1030,
     "height": 774,
     "bytes": 73028,
     "transparent": true
   },
-  "calendar-clock-illustration.png": {
+  "warm-painterly/calendar-clock-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 967728,
     "transparent": true
   },
-  "certificate-illustration.png": {
+  "warm-painterly/certificate-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1097816,
     "transparent": true
   },
-  "cet-hero-study-v1.webp": {
+  "warm-painterly/cet-hero-study-v1.webp": {
     "width": 1330,
     "height": 878,
     "bytes": 133050,
     "transparent": true
   },
-  "cet-paper-cet4-v1.webp": {
+  "warm-painterly/cet-paper-cet4-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 82974,
     "transparent": true
   },
-  "cet-paper-cet6-v1.webp": {
+  "warm-painterly/cet-paper-cet6-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 102304,
     "transparent": true
   },
-  "cet-paper-kit-v1.webp": {
+  "warm-painterly/cet-paper-kit-v1.webp": {
     "width": 1277,
     "height": 848,
     "bytes": 128848,
     "transparent": true
   },
-  "chatbot-v4.png": {
+  "warm-painterly/chatbot-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1898943,
     "transparent": true
   },
-  "checkout-illustration.png": {
+  "warm-painterly/checkout-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1160759,
     "transparent": true
   },
-  "circuit-lab-v1.png": {
+  "warm-painterly/circuit-lab-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1339699,
     "transparent": true
   },
-  "cisum-audio-v1.png": {
+  "warm-painterly/cisum-audio-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 967097,
     "transparent": true
   },
-  "cloud-server-illustration.png": {
+  "warm-painterly/cloud-server-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 621058,
     "transparent": true
   },
-  "cloud-storage-v4.png": {
+  "warm-painterly/cloud-storage-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1476074,
     "transparent": true
   },
-  "code-terminal-illustration.png": {
+  "warm-painterly/code-terminal-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 843082,
     "transparent": true
   },
-  "code-v4.png": {
+  "warm-painterly/code-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1663451,
     "transparent": true
   },
-  "construction-v4.png": {
+  "warm-painterly/construction-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1919055,
     "transparent": true
   },
-  "content-guard-lock-kit-v1.webp": {
+  "warm-painterly/content-guard-lock-kit-v1.webp": {
     "width": 640,
     "height": 389,
     "bytes": 29028,
     "transparent": true
   },
-  "cookie-preference-hero-background-v1.webp": {
+  "warm-painterly/cookie-preference-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
     "bytes": 37638,
     "transparent": false
   },
-  "cosy-ui-components-v1.png": {
+  "warm-painterly/cosy-ui-components-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1026637,
     "transparent": true
   },
-  "course-pricing-hero-background-v1.webp": {
+  "warm-painterly/course-pricing-hero-background-v1.webp": {
     "width": 2059,
     "height": 764,
     "bytes": 42832,
     "transparent": false
   },
-  "course-study-kit-v1.webp": {
+  "warm-painterly/course-study-kit-v1.webp": {
     "width": 1108,
     "height": 724,
     "bytes": 71518,
     "transparent": true
   },
-  "data-chart-illustration.png": {
+  "warm-painterly/data-chart-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 875919,
     "transparent": true
   },
-  "data-report-v4.png": {
+  "warm-painterly/data-report-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1764361,
     "transparent": true
   },
-  "design-studio-desk-v1.png": {
+  "warm-painterly/design-studio-desk-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1108614,
     "transparent": true
   },
-  "designer-v4.png": {
+  "warm-painterly/designer-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1608380,
     "transparent": true
   },
-  "developer-toolbox-v1.png": {
+  "warm-painterly/developer-toolbox-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1715546,
     "transparent": true
   },
-  "devices-responsive-illustration.png": {
+  "warm-painterly/devices-responsive-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 782947,
     "transparent": true
   },
-  "diskdeck-drive-v1.png": {
+  "warm-painterly/diskdeck-drive-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 981703,
     "transparent": true
   },
-  "document-search-illustration.png": {
+  "warm-painterly/document-search-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 899833,
     "transparent": true
   },
-  "email-marketing-v4.png": {
+  "warm-painterly/email-marketing-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1940588,
     "transparent": true
   },
-  "email-v4.png": {
+  "warm-painterly/email-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1714864,
     "transparent": true
   },
-  "empty-cart-illustration.png": {
+  "warm-painterly/empty-cart-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 885918,
     "transparent": true
   },
-  "empty-folder-illustration.png": {
+  "warm-painterly/empty-folder-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 709089,
     "transparent": true
   },
-  "empty-folder-v4.png": {
+  "warm-painterly/empty-folder-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1607298,
     "transparent": true
   },
-  "empty-inbox-illustration.png": {
+  "warm-painterly/empty-inbox-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 906430,
     "transparent": true
   },
-  "empty-state-illustration.png": {
+  "warm-painterly/empty-state-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1139871,
     "transparent": true
   },
-  "exams-hero-papers-v1.webp": {
+  "warm-painterly/exams-hero-papers-v1.webp": {
     "width": 875,
     "height": 753,
     "bytes": 69454,
     "transparent": true
   },
-  "exams-paper-archive-v1.webp": {
+  "warm-painterly/exams-paper-archive-v1.webp": {
     "width": 772,
     "height": 580,
     "bytes": 50878,
     "transparent": true
   },
-  "experiment-discovery-kit-v1.webp": {
+  "warm-painterly/experiment-discovery-kit-v1.webp": {
     "width": 947,
     "height": 663,
     "bytes": 55978,
     "transparent": true
   },
-  "feedback-hero-background-v1.webp": {
+  "warm-painterly/feedback-hero-background-v1.webp": {
     "width": 2058,
     "height": 764,
     "bytes": 37668,
     "transparent": false
   },
-  "file-upload-illustration.png": {
+  "warm-painterly/file-upload-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1425817,
     "transparent": true
   },
-  "finance-ledger-v1.png": {
+  "warm-painterly/finance-ledger-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1420513,
     "transparent": true
   },
-  "founding-story-hero-background-v1.webp": {
+  "warm-painterly/founding-story-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
     "bytes": 111416,
     "transparent": false
   },
-  "founding-story-illustration-v2.png": {
+  "warm-painterly/founding-story-illustration-v2.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 2304191,
     "transparent": true
   },
-  "founding-story-illustration-v4.png": {
+  "warm-painterly/founding-story-illustration-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1567383,
     "transparent": true
   },
-  "gaokao-hero-study-v1.webp": {
+  "warm-painterly/gaokao-hero-study-v1.webp": {
     "width": 1233,
     "height": 720,
     "bytes": 135682,
     "transparent": true
   },
-  "gaokao-paper-jiangsu-v1.webp": {
+  "warm-painterly/gaokao-paper-jiangsu-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 71324,
     "transparent": true
   },
-  "gaokao-paper-kit-v1.webp": {
+  "warm-painterly/gaokao-paper-kit-v1.webp": {
     "width": 1467,
     "height": 880,
     "bytes": 132546,
     "transparent": true
   },
-  "gaokao-paper-national-v1.webp": {
+  "warm-painterly/gaokao-paper-national-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 69132,
     "transparent": true
   },
-  "gaokao-paper-shandong-v1.webp": {
+  "warm-painterly/gaokao-paper-shandong-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 68252,
     "transparent": true
   },
-  "gift-reward-illustration.png": {
+  "warm-painterly/gift-reward-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 765854,
     "transparent": true
   },
-  "gitok-project-board-v1.png": {
+  "warm-painterly/gitok-project-board-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1134395,
     "transparent": true
   },
-  "goal-setting-v4.png": {
+  "warm-painterly/goal-setting-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1890044,
     "transparent": true
   },
-  "gongkao-hero-study-v1.webp": {
+  "warm-painterly/gongkao-hero-study-v1.webp": {
     "width": 1361,
     "height": 759,
     "bytes": 111642,
     "transparent": true
   },
-  "gongkao-paper-kit-v1.webp": {
+  "warm-painterly/gongkao-paper-kit-v1.webp": {
     "width": 1255,
     "height": 860,
     "bytes": 122398,
     "transparent": true
   },
-  "gongkao-paper-xingce-guokao-v1.webp": {
+  "warm-painterly/gongkao-paper-xingce-guokao-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 100342,
     "transparent": true
   },
-  "graduation-cap-v1.png": {
+  "warm-painterly/graduation-cap-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 921230,
     "transparent": true
   },
-  "home-knowledge-hero.webp": {
+  "warm-painterly/home-knowledge-hero.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 129460,
     "transparent": false
   },
-  "home-mortgage-v1.png": {
+  "warm-painterly/home-mortgage-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1354602,
     "transparent": true
   },
-  "idea-lightbulb-illustration.png": {
+  "warm-painterly/idea-lightbulb-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 654078,
     "transparent": true
   },
-  "incident-log-illustration.png": {
+  "warm-painterly/incident-log-illustration.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1053124,
     "transparent": true
   },
-  "interview-prep-kit-v1.webp": {
+  "warm-painterly/interview-prep-kit-v1.webp": {
     "width": 1009,
     "height": 777,
     "bytes": 80254,
     "transparent": true
   },
-  "interview-whiteboard-v1.png": {
+  "warm-painterly/interview-whiteboard-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1051335,
     "transparent": true
   },
-  "kaoyan-card-computer-408-v1.webp": {
+  "warm-painterly/kaoyan-card-computer-408-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 46846,
     "transparent": true
   },
-  "kaoyan-card-economics-396-v1.webp": {
+  "warm-painterly/kaoyan-card-economics-396-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 54988,
     "transparent": true
   },
-  "kaoyan-card-education-311-v1.webp": {
+  "warm-painterly/kaoyan-card-education-311-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 59492,
     "transparent": true
   },
-  "kaoyan-card-education-333-v1.webp": {
+  "warm-painterly/kaoyan-card-education-333-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 45074,
     "transparent": true
   },
-  "kaoyan-card-english-exam-1-v1.webp": {
+  "warm-painterly/kaoyan-card-english-exam-1-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 80438,
     "transparent": true
   },
-  "kaoyan-card-english-exam-2-v1.webp": {
+  "warm-painterly/kaoyan-card-english-exam-2-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 54208,
     "transparent": true
   },
-  "kaoyan-card-higher-mathematics-2-v1.webp": {
+  "warm-painterly/kaoyan-card-higher-mathematics-2-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 65542,
     "transparent": true
   },
-  "kaoyan-card-higher-mathematics-3-v1.webp": {
+  "warm-painterly/kaoyan-card-higher-mathematics-3-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 74670,
     "transparent": true
   },
-  "kaoyan-card-higher-mathematics-v1.webp": {
+  "warm-painterly/kaoyan-card-higher-mathematics-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 73488,
     "transparent": true
   },
-  "kaoyan-card-history-313-v1.webp": {
+  "warm-painterly/kaoyan-card-history-313-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 71000,
     "transparent": true
   },
-  "kaoyan-card-management-199-v1.webp": {
+  "warm-painterly/kaoyan-card-management-199-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 69592,
     "transparent": true
   },
-  "kaoyan-card-politics-exam-v1.webp": {
+  "warm-painterly/kaoyan-card-politics-exam-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 51692,
     "transparent": true
   },
-  "kaoyan-card-psychology-312-v1.webp": {
+  "warm-painterly/kaoyan-card-psychology-312-v1.webp": {
     "width": 1536,
     "height": 1024,
     "bytes": 47656,
     "transparent": true
   },
-  "kaoyan-entry-papers-v1.webp": {
+  "warm-painterly/kaoyan-entry-papers-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 69654,
     "transparent": false
   },
-  "kaoyan-entry-practice-v1.webp": {
+  "warm-painterly/kaoyan-entry-practice-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 51372,
     "transparent": false
   },
-  "kaoyan-entry-syllabus-v1.webp": {
+  "warm-painterly/kaoyan-entry-syllabus-v1.webp": {
     "width": 1024,
     "height": 768,
     "bytes": 62876,
     "transparent": false
   },
-  "kaoyan-hero-study-v1.webp": {
+  "warm-painterly/kaoyan-hero-study-v1.webp": {
     "width": 1224,
     "height": 713,
     "bytes": 87758,
     "transparent": true
   },
-  "kuzee-notes-v1.png": {
+  "warm-painterly/kuzee-notes-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1402992,
     "transparent": true
   },
-  "landing-page-v4.png": {
+  "warm-painterly/landing-page-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1774072,
     "transparent": true
   },
-  "launch-v4.png": {
+  "warm-painterly/launch-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1445329,
     "transparent": true
   },
-  "library-shelf-v1.png": {
+  "warm-painterly/library-shelf-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1871893,
     "transparent": true
   },
-  "loading-illustration.png": {
+  "warm-painterly/loading-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1267351,
     "transparent": true
   },
-  "lode-database-v1.png": {
+  "warm-painterly/lode-database-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 884402,
     "transparent": true
   },
-  "love-v4.png": {
+  "warm-painterly/love-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 2141225,
     "transparent": true
   },
-  "lumi-assistant-v1.png": {
+  "warm-painterly/lumi-assistant-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1430063,
     "transparent": true
   },
-  "mail-newsletter-illustration.png": {
+  "warm-painterly/mail-newsletter-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 499719,
     "transparent": true
   },
-  "maintenance-illustration.png": {
+  "warm-painterly/maintenance-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 810193,
     "transparent": true
   },
-  "map-location-illustration.png": {
+  "warm-painterly/map-location-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 846469,
     "transparent": true
   },
-  "match-not-found-v4.png": {
+  "warm-painterly/match-not-found-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1677753,
     "transparent": true
   },
-  "math-abacus-v1.png": {
+  "warm-painterly/math-abacus-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1238650,
     "transparent": true
   },
-  "math-geometry-set-v1.png": {
+  "warm-painterly/math-geometry-set-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1170842,
     "transparent": true
   },
-  "mcp-plugboard-v1.png": {
+  "warm-painterly/mcp-plugboard-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1339712,
     "transparent": true
   },
-  "meeting-v4.png": {
+  "warm-painterly/meeting-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1900837,
     "transparent": true
   },
-  "morning-coffee-v1.png": {
+  "warm-painterly/morning-coffee-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 983599,
     "transparent": true
   },
-  "music-rhythm-v1.png": {
+  "warm-painterly/music-rhythm-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1111077,
     "transparent": true
   },
-  "nature-specimen-v1.png": {
+  "warm-painterly/nature-specimen-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 2054339,
     "transparent": true
   },
-  "netpause-shield-v1.png": {
+  "warm-painterly/netpause-shield-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1058032,
     "transparent": true
   },
-  "notes-v4.png": {
+  "warm-painterly/notes-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1765156,
     "transparent": true
   },
-  "notification-bell-illustration.png": {
+  "warm-painterly/notification-bell-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 674839,
     "transparent": true
   },
-  "notification-illustration.png": {
+  "warm-painterly/notification-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 985609,
     "transparent": true
   },
-  "offline-illustration.png": {
+  "warm-painterly/offline-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1228257,
     "transparent": true
   },
-  "onboarding-illustration.png": {
+  "warm-painterly/onboarding-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1257262,
     "transparent": true
   },
-  "optics-prism-v1.png": {
+  "warm-painterly/optics-prism-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 779309,
     "transparent": true
   },
-  "package-delivery-illustration.png": {
+  "warm-painterly/package-delivery-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 566935,
     "transparent": true
   },
-  "page-not-found-kit-v1.webp": {
+  "warm-painterly/page-not-found-kit-v1.webp": {
     "width": 926,
     "height": 856,
     "bytes": 52884,
     "transparent": true
   },
-  "page-not-found-v4.png": {
+  "warm-painterly/page-not-found-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1073810,
     "transparent": true
   },
-  "password-vault-v1.png": {
+  "warm-painterly/password-vault-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1277840,
     "transparent": true
   },
-  "payment-wallet-illustration.png": {
+  "warm-painterly/payment-wallet-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 760081,
     "transparent": true
   },
-  "physics-pendulum-v1.png": {
+  "warm-painterly/physics-pendulum-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 874339,
     "transparent": true
   },
-  "piano-keys-v1.png": {
+  "warm-painterly/piano-keys-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1310349,
     "transparent": true
   },
-  "playmoment-tabletop-games-v1.png": {
+  "warm-painterly/playmoment-tabletop-games-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1081997,
     "transparent": true
   },
-  "podcast-studio-v1.png": {
+  "warm-painterly/podcast-studio-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1397643,
     "transparent": true
   },
-  "pricing-illustration.png": {
+  "warm-painterly/pricing-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1570536,
     "transparent": true
   },
-  "privacy-hero-background-v1.webp": {
+  "warm-painterly/privacy-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
     "bytes": 28484,
     "transparent": false
   },
-  "privacy-management-hero-background-v1.webp": {
+  "warm-painterly/privacy-management-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
     "bytes": 40252,
     "transparent": false
   },
-  "reading-nook-v1.png": {
+  "warm-painterly/reading-nook-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1187815,
     "transparent": true
   },
-  "reelpod-video-v1.png": {
+  "warm-painterly/reelpod-video-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1345934,
     "transparent": true
   },
-  "retro-handheld-v1.png": {
+  "warm-painterly/retro-handheld-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1485292,
     "transparent": true
   },
-  "rocket-launch-illustration.png": {
+  "warm-painterly/rocket-launch-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 501581,
     "transparent": true
   },
-  "schedule-illustration.png": {
+  "warm-painterly/schedule-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1070787,
     "transparent": true
   },
-  "school-teacher-v4.png": {
+  "warm-painterly/school-teacher-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1862757,
     "transparent": true
   },
-  "search-no-result-illustration.png": {
+  "warm-painterly/search-no-result-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 836521,
     "transparent": true
   },
-  "searching-v4.png": {
+  "warm-painterly/searching-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1197904,
     "transparent": true
   },
-  "security-lock-illustration.png": {
+  "warm-painterly/security-lock-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 838344,
     "transparent": true
   },
-  "security-v4.png": {
+  "warm-painterly/security-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1081209,
     "transparent": true
   },
-  "server-rack-v1.png": {
+  "warm-painterly/server-rack-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1717364,
     "transparent": true
   },
-  "service-availability-hero-background-v1.webp": {
+  "warm-painterly/service-availability-hero-background-v1.webp": {
     "width": 2058,
     "height": 764,
     "bytes": 36030,
     "transparent": false
   },
-  "settings-gears-illustration.png": {
+  "warm-painterly/settings-gears-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 855890,
     "transparent": true
   },
-  "settings-illustration.png": {
+  "warm-painterly/settings-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1371924,
     "transparent": true
   },
-  "sign-in-illustration.png": {
+  "warm-painterly/sign-in-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1175998,
     "transparent": true
   },
-  "smart-desk-gadgets-v1.png": {
+  "warm-painterly/smart-desk-gadgets-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1369803,
     "transparent": true
   },
-  "something-went-wrong-v4.png": {
+  "warm-painterly/something-went-wrong-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 974849,
     "transparent": true
   },
-  "space-exploration-v4.png": {
+  "warm-painterly/space-exploration-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 733416,
     "transparent": true
   },
-  "stars-v4.png": {
+  "warm-painterly/stars-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1149678,
     "transparent": true
   },
-  "storefront-market-v1.png": {
+  "warm-painterly/storefront-market-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1426109,
     "transparent": true
   },
-  "success-illustration.png": {
+  "warm-painterly/success-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1068655,
     "transparent": true
   },
-  "success-v4.png": {
+  "warm-painterly/success-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 937281,
     "transparent": true
   },
-  "support-illustration.png": {
+  "warm-painterly/support-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1126856,
     "transparent": true
   },
-  "system-design-board-v1.png": {
+  "warm-painterly/system-design-board-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1249109,
     "transparent": true
   },
-  "tea-time-v1.png": {
+  "warm-painterly/tea-time-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1076079,
     "transparent": true
   },
-  "teacher-v4.png": {
+  "warm-painterly/teacher-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1183191,
     "transparent": true
   },
-  "terms-hero-background-v1.webp": {
+  "warm-painterly/terms-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
     "bytes": 42122,
     "transparent": false
   },
-  "terms-illustration-v4.png": {
+  "warm-painterly/terms-illustration-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1326023,
     "transparent": true
   },
-  "terms-illustration.png": {
+  "warm-painterly/terms-illustration.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1691368,
     "transparent": true
   },
-  "textbook-library-kit-v1.webp": {
+  "warm-painterly/textbook-library-kit-v1.webp": {
     "width": 1469,
     "height": 897,
     "bytes": 119702,
     "transparent": true
   },
-  "thank-you-note-v1.png": {
+  "warm-painterly/thank-you-note-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1234741,
     "transparent": true
   },
-  "ticktone-metronome-v1.png": {
+  "warm-painterly/ticktone-metronome-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 846383,
     "transparent": true
   },
-  "time-manager-v1.png": {
+  "warm-painterly/time-manager-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1083566,
     "transparent": true
   },
-  "to-the-moon-v4.png": {
+  "warm-painterly/to-the-moon-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 681917,
     "transparent": true
   },
-  "trophy-award-v1.png": {
+  "warm-painterly/trophy-award-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 981814,
     "transparent": true
   },
-  "values-hero-background-v1.webp": {
+  "warm-painterly/values-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
     "bytes": 78554,
     "transparent": false
   },
-  "values-illustration-v3.png": {
+  "warm-painterly/values-illustration-v3.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1744652,
     "transparent": true
   },
-  "values-illustration-v4.png": {
+  "warm-painterly/values-illustration-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 1161909,
     "transparent": true
   },
-  "vision-test-v1.png": {
+  "warm-painterly/vision-test-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 896327,
     "transparent": true
   },
-  "wakey-break-v1.png": {
+  "warm-painterly/wakey-break-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1460578,
     "transparent": true
   },
-  "welcome-v4.png": {
+  "warm-painterly/welcome-v4.png": {
     "width": 1254,
     "height": 1254,
     "bytes": 961817,
     "transparent": true
   },
-  "writing-workshop-v1.png": {
+  "warm-painterly/writing-workshop-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1129301,

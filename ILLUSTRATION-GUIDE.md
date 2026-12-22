@@ -2,6 +2,13 @@
 
 This guide defines the visual direction and contribution rules for artwork in this package. The goal is a coherent library of illustrations that sits naturally inside Cosy and Coffic product pages.
 
+## Styles
+
+- `warm-painterly`（暖光厚涂 / Warm Painterly）：默认风格，以 `incident-log-illustration.png` 与 `-v4` 系列为参考，采用下文「Style reference」描述的画风。
+- `clean-flat`（清透扁平 / Clean Flat）：第二套风格，使用纯色块与简化几何造型、留白充足、少量无描边细节；配色沿用深蓝、暖奶油、灰绿与原木色，不要厚涂笔触、渐变、复杂阴影或 Q 版比例。样图见 `src/assets/illustrations/clean-flat/kuzee-notes-v1.png`。
+
+新风格通过“风格 id 目录 + 场景变体”扩展：在 `src/assets/illustrations/<styleId>/` 放入透明 PNG，并在 `src/data/illustrations.ts` 的 `STYLES` 与 `STYLE_VARIANTS` 中登记；同一场景的各风格变体共用默认风格资源的 slug 作为 `scene`。
+
 ## Style reference
 
 Use the six illustrations retained from the package’s first commit as the original reference set. The primary reference is `incident-log-illustration.png`, selected by the project owner as the clearest example of the desired character style. The `-v4` images are the selected current artwork for their subjects and should guide new additions alongside that original reference set.
@@ -32,7 +39,7 @@ The established palette favors deep and mid blues, warm cream, natural wood, and
 
 ## File naming and revisions
 
-- Keep each approved asset in `src/assets/illustrations/`.
+- Keep each approved asset in `src/assets/illustrations/<styleId>/` (e.g. `warm-painterly/`, `clean-flat/`).
 - Never overwrite a published or previously approved image. Add a version suffix to create a sibling variant, for example `analytics-v4.png`. Keep the six first-commit reference images and the selected current `-v4` artwork; do not add superseded intermediate variants to the published collection.
 - Match the aspect ratio and framing needed by the consuming surface. Landscape artwork is common in this package, but use a square composition when the actual placement calls for one.
 - Keep review-only generations outside the repository. Copy only assets approved by the project owner into the package.
@@ -50,3 +57,5 @@ Before adding an asset:
 ## Rights and provenance
 
 Only add artwork whose source and redistribution rights are clear for this public package. Follow [ASSET-LICENSES.md](ASSET-LICENSES.md) for attribution and license information. Keep provenance records for generated or externally sourced artwork with the package's asset-license documentation.
+
+**Watermarks:** never add an AI-generated watermark (such as the bottom-right “AI生成” mark) or any other text/logo watermark. Remove watermarks and clean the image before the asset enters the repository, and review the final file on the intended page background.

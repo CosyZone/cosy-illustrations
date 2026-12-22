@@ -7,10 +7,12 @@ import {
 	CATEGORIES,
 	LICENSE_NAME,
 	LICENSE_URL,
+	STYLES,
 	categoryCounts,
 	illustrationBySlug,
 	illustrations,
 	libraryStats,
+	styleCounts,
 	type CategoryId,
 } from "../data/illustrations";
 
@@ -37,6 +39,19 @@ const categoryOptions: {
 	})),
 ];
 
+const styleOptions: {
+	id: "all" | string;
+	label: string;
+	count: number;
+}[] = [
+	{ id: "all", label: "全部风格", count: illustrations.length },
+	...STYLES.map((style) => ({
+		id: style.id,
+		label: style.name,
+		count: styleCounts[style.id],
+	})),
+];
+
 const formatOptions = [
 	{ id: "all", label: "全部格式" },
 	{ id: "PNG", label: "PNG 透明" },
@@ -58,8 +73,8 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 					给好想法，<br />配一张<em>好插画。</em>
 				</h1>
 				<p class="hero__lead">
-					{libraryStats.total} 张高清插画，含 {libraryStats.background} 张网页背景，透明 PNG
-					与 WebP 即下即用。个人与商业项目均可免费使用，只需保留署名。
+					{libraryStats.total} 张高清插画，含 {libraryStats.background} 张网页背景，{libraryStats.styles}
+					种风格可选，透明 PNG 与 WebP 即下即用。个人与商业项目均可免费使用，只需保留署名。
 				</p>
 
 				<div class="hero__quick">
@@ -163,7 +178,8 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 					<h2 id="gallery-title">挑一张，<em>开始你的故事。</em></h2>
 				</div>
 				<p class="section-heading__desc">
-					从学习备考、工作协作到编程开发与网页背景，{libraryStats.categories} 个分类，每一张都提供高清原图。点击卡片快速预览，或直接下载原图。
+					从学习备考、工作协作到编程开发与网页背景，{libraryStats.categories} 个分类、{libraryStats.styles}
+					种风格，每一张都提供高清原图。点击卡片快速预览，或直接下载原图。
 				</p>
 			</div>
 
@@ -193,6 +209,21 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 
 				<div class="gallery-main">
 					<div class="gallery-toolbar">
+						<div class="style-toggle" role="group" aria-label="按风格筛选">
+							{styleOptions.map((option) => (
+								<button
+									class="style-option"
+									type="button"
+									data-filter-style={option.id}
+									data-filter-label={option.label}
+									aria-pressed={option.id === "all" ? "true" : "false"}
+								>
+									{option.label}
+									<span class="style-option__count">{option.count}</span>
+								</button>
+							))}
+						</div>
+
 						<div class="format-toggle" role="group" aria-label="按格式筛选">
 							{formatOptions.map((option) => (
 								<button
@@ -371,6 +402,10 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 
 				<dl class="asset-facts">
 					<div>
+						<dt>风格</dt>
+						<dd data-modal-style></dd>
+					</div>
+					<div>
 						<dt>格式</dt>
 						<dd data-modal-format></dd>
 					</div>
@@ -439,6 +474,7 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 
 	type FilterState = {
 		category: string;
+		style: string;
 		format: string;
 	};
 
@@ -453,6 +489,9 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 	);
 	const categoryButtons = Array.from(
 		document.querySelectorAll<HTMLButtonElement>("[data-filter-category]"),
+	);
+	const styleButtons = Array.from(
+		document.querySelectorAll<HTMLButtonElement>("[data-filter-style]"),
 	);
 	const formatButtons = Array.from(
 		document.querySelectorAll<HTMLButtonElement>("[data-filter-format]"),
@@ -471,12 +510,21 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 		const validCategories = new Set(
 			categoryButtons.map((button) => button.dataset.filterCategory ?? ""),
 		);
+		const validStyles = new Set(
+			styleButtons.map((button) => button.dataset.filterStyle ?? ""),
+		);
 		const validFormats = new Set(
 			formatButtons.map((button) => button.dataset.filterFormat ?? ""),
 		);
 		const categoryLabels = new Map(
 			categoryButtons.map((button) => [
 				button.dataset.filterCategory ?? "",
+				button.dataset.filterLabel ?? "",
+			]),
+		);
+		const styleLabels = new Map(
+			styleButtons.map((button) => [
+				button.dataset.filterStyle ?? "",
 				button.dataset.filterLabel ?? "",
 			]),
 		);
@@ -489,12 +537,14 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 
 		const state: FilterState = {
 			category: "all",
+			style: "all",
 			format: "all",
 		};
 
 		const updateUrl = () => {
 			const params = new URLSearchParams();
 			if (state.category !== "all") params.set("category", state.category);
+			if (state.style !== "all") params.set("style", state.style);
 			if (state.format !== "all") params.set("format", state.format);
 			const queryString = params.toString();
 			const next = `${window.location.pathname}${queryString ? `?${queryString}` : ""}${window.location.hash}`;
@@ -517,9 +567,11 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 				const matchesCategory =
 					state.category === "all" ||
 					card.dataset.category === state.category;
+				const matchesStyle =
+					state.style === "all" || card.dataset.style === state.style;
 				const matchesFormat =
 					state.format === "all" || card.dataset.format === state.format;
-				const visible = matchesCategory && matchesFormat;
+				const visible = matchesCategory && matchesStyle && matchesFormat;
 				card.hidden = !visible;
 				if (visible) count += 1;
 			}
@@ -527,7 +579,10 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 			if (resultCount) resultCount.textContent = String(count);
 			if (emptyState) emptyState.hidden = count > 0;
 
-			const hasFilters = state.category !== "all" || state.format !== "all";
+			const hasFilters =
+				state.category !== "all" ||
+				state.style !== "all" ||
+				state.format !== "all";
 			for (const button of resetButtons) {
 				button.classList.toggle("is-visible", hasFilters);
 			}
@@ -535,6 +590,12 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 				const active = button.dataset.filterCategory === state.category;
 				button.classList.toggle("is-active", active);
 				button.setAttribute("aria-pressed", String(active));
+			}
+			for (const button of styleButtons) {
+				button.setAttribute(
+					"aria-pressed",
+					String(button.dataset.filterStyle === state.style),
+				);
 			}
 			for (const button of formatButtons) {
 				button.setAttribute(
@@ -547,6 +608,9 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 				const parts: string[] = [];
 				if (state.category !== "all") {
 					parts.push(categoryLabels.get(state.category) ?? "");
+				}
+				if (state.style !== "all") {
+					parts.push(styleLabels.get(state.style) ?? "");
 				}
 				if (state.format !== "all") {
 					parts.push(formatLabels.get(state.format) ?? "");
@@ -562,20 +626,30 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 
 		const resetFilters = () => {
 			state.category = "all";
+			state.style = "all";
 			state.format = "all";
 			applyFilters();
 		};
 
 		const params = new URLSearchParams(window.location.search);
 		const initialCategory = params.get("category") ?? "all";
+		const initialStyle = params.get("style") ?? "all";
 		const initialFormat = params.get("format") ?? "all";
 		if (validCategories.has(initialCategory)) state.category = initialCategory;
+		if (validStyles.has(initialStyle)) state.style = initialStyle;
 		if (validFormats.has(initialFormat)) state.format = initialFormat;
 		applyFilters({ updateHistory: false });
 
 		for (const button of categoryButtons) {
 			button.addEventListener("click", () => {
 				state.category = button.dataset.filterCategory ?? "all";
+				applyFilters();
+			});
+		}
+
+		for (const button of styleButtons) {
+			button.addEventListener("click", () => {
+				state.style = button.dataset.filterStyle ?? "all";
 				applyFilters();
 			});
 		}
@@ -617,6 +691,9 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 			);
 			const modalStageFormat = dialog.querySelector<HTMLElement>(
 				"[data-modal-stage-format]",
+			);
+			const modalStyle = dialog.querySelector<HTMLElement>(
+				"[data-modal-style]",
 			);
 			const modalFormat = dialog.querySelector<HTMLElement>(
 				"[data-modal-format]",
@@ -661,6 +738,9 @@ const licenseSnippet = `插画：${ATTRIBUTION} · 许可：${LICENSE_NAME} ${LI
 				if (modalEn) modalEn.textContent = data.titleEn ?? "";
 				if (modalDesc) modalDesc.textContent = data.description ?? "";
 				if (modalCategory) modalCategory.textContent = data.categoryLabel ?? "";
+				if (modalStyle) {
+					modalStyle.textContent = `${data.styleLabel ?? ""} · ${data.styleLabelEn ?? ""}`.trim();
+				}
 				if (modalStage) {
 					modalStage.className = `asset-modal__stage palette-${data.palette ?? "sky"}`;
 					if (data.palette === "cover") modalStage.classList.add("is-cover");
