@@ -131,6 +131,12 @@
     "bytes": 1858162,
     "transparent": true
   },
+  "warm-painterly/academic-research-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1292264,
+    "transparent": true
+  },
   "warm-painterly/access-denied-illustration.png": {
     "width": 1024,
     "height": 1024,
@@ -375,6 +381,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 899833,
+    "transparent": true
+  },
+  "warm-painterly/download-complete-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 382591,
     "transparent": true
   },
   "warm-painterly/email-marketing-v4.png": {
@@ -857,6 +869,12 @@
     "bytes": 1073810,
     "transparent": true
   },
+  "warm-painterly/pair-programming-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1041610,
+    "transparent": true
+  },
   "warm-painterly/password-vault-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -867,6 +885,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 760081,
+    "transparent": true
+  },
+  "warm-painterly/photography-kit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 431822,
     "transparent": true
   },
   "warm-painterly/physics-pendulum-v1.png": {
@@ -927,6 +951,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 1485292,
+    "transparent": true
+  },
+  "warm-painterly/review-stars-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 750660,
     "transparent": true
   },
   "warm-painterly/rocket-launch-illustration.png": {
@@ -1113,6 +1143,12 @@
     "width": 1254,
     "height": 1254,
     "bytes": 681917,
+    "transparent": true
+  },
+  "warm-painterly/travel-planning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 861038,
     "transparent": true
   },
   "warm-painterly/trophy-award-v1.png": {

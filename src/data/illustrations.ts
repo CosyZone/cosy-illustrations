@@ -1435,6 +1435,48 @@ const META: Record<string, RawMeta> = {
 		category: "work",
 		tags: ["面试", "白板", "流程图", "算法", "interview"],
 	},
+	"academic-research-v1.png": {
+		title: "学术研读 · 文献与书签",
+		titleEn: "Academic research",
+		description: "摊开的参考书、索引书签、文献卡片、黄铜眼镜与钢笔，适合学术阅读与资料研读。",
+		category: "reading",
+		tags: ["学术", "研读", "文献", "书签", "眼镜", "research"],
+	},
+	"photography-kit-v1.png": {
+		title: "摄影创作 · 相机与照片",
+		titleEn: "Photography kit",
+		description: "青绿相机、黄铜镜头、照片与胶卷，适合摄影、相册与视觉创作主题。",
+		category: "media",
+		tags: ["摄影", "相机", "照片", "胶卷", "创作", "photography"],
+	},
+	"travel-planning-v1.png": {
+		title: "旅行规划 · 背包与地图",
+		titleEn: "Travel planning",
+		description: "帆布背包、折叠地图、黄铜指南针与望远镜，适合旅行计划与户外探索。",
+		category: "explore",
+		tags: ["旅行", "规划", "背包", "地图", "指南针", "travel"],
+	},
+	"pair-programming-v1.png": {
+		title: "结对编程 · 一起解决问题",
+		titleEn: "Pair programming",
+		description: "两位开发伙伴在木桌前使用同一台笔记本协作，适合结对编程与技术讨论。",
+		category: "development",
+		tags: ["人物", "结对编程", "协作", "开发", "笔记本", "pair programming"],
+	},
+	"download-complete-v1.png": {
+		title: "下载完成 · 云端文件",
+		titleEn: "Download complete",
+		description: "云朵、向下箭头、文件夹与完成勾选，适合文件下载与云端保存完成提示。",
+		category: "cloud",
+		tags: ["下载", "完成", "云端", "文件夹", "勾选", "download"],
+	},
+	"review-stars-v1.png": {
+		title: "用户评价 · 五星反馈",
+		titleEn: "Review stars",
+		description: "反馈卡片、五颗黄铜星与青绿铅笔，适合用户评价、满意度与意见收集。",
+		category: "feedback",
+		tags: ["评价", "反馈", "五星", "评论", "满意度", "review"],
+	},
 };
 
 const FEATURED = [
