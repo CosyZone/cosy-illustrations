@@ -1,14 +1,14 @@
 # Cosy Illustrations
 
-与 [Cosy UI](https://github.com/CosyZone/cosy-ui) 配套的插画资源站：浏览 362 张原创插画与网页背景，181 个场景均提供暖光厚涂与清透扁平两种风格，支持按分类、风格与格式筛选，大图预览、搜索，并可直接下载高清原图。
+与 [Cosy UI](https://github.com/CosyZone/cosy-ui) 配套的插画资源站：浏览 543 张原创插画与网页背景，181 个场景全部提供暖光厚涂、清透扁平与轻线淡彩三种风格，支持按分类、风格与格式筛选，大图预览、搜索，并可直接下载高清原图。
 
 站点为 Astro 静态站，采用中文界面与暖色纸张视觉，支持桌面与移动端。
 
 ## 功能
 
-- **图库**：362 张插画与网页背景，181 个场景均提供两种风格，按 20 个分类整理
+- **图库**：543 张插画与网页背景，按 20 个分类整理；181 个场景全部含暖光厚涂、清透扁平与轻线淡彩三种风格
 - **搜索与筛选**：左侧分类栏、风格开关与格式开关实时筛选图库，支持 URL 查询参数（`?category=learning&style=clean-flat&format=PNG`）；页头右上角搜索弹层支持 `⌘K` / `Ctrl+K` 打开，按标题、主题、标签或文件名查找并直达详情页
-- **多风格场景切换**：每个场景均可在详情页切换暖光厚涂与清透扁平两种风格
+- **多风格场景切换**：每个场景均可在详情页切换三种已上线风格（暖光厚涂 / 清透扁平 / 轻线淡彩）
 - **快速预览**：点击卡片打开预览弹层，支持键盘左右切换、复制署名、下载原图（可带修饰键点击进入详情页）
 - **详情页**：每张插画独立静态页面，包含元数据、下载、署名复制与同类推荐
 - **使用许可页**：CC BY 4.0 说明与可复制的署名模板
@@ -58,6 +58,7 @@ src/
   assets/illustrations/
     warm-painterly/       暖光厚涂风格原始插画（Astro 图像管线处理）
     clean-flat/           清透扁平风格原始插画
+    line-wash/            轻线淡彩风格原始插画
   components/             SiteHeader、SearchDialog、SiteFooter、IllustrationCard
   data/
     illustrations.ts      插画元数据、分类、slug 与站内数据
@@ -74,7 +75,7 @@ src/
   styles/global.css       设计系统
 ```
 
-新增或替换插画时：把文件放入 `src/assets/illustrations/<风格 id>/`，默认风格（`warm-painterly`）的条目补进 `src/data/illustrations.ts` 的 `META`。清透扁平资源使用同场景文件名放入 `clean-flat/`，数据层会自动配对并显示详情页风格切换器；需要独立文案时补进 `CUSTOM_STYLE_VARIANTS`。构建时会校验元数据与实际资源是否一致。`src/data/asset-info.json` 以 `<风格 id>/<文件名>` 为键记录每个文件的宽高和字节数。
+新增或替换插画时：把文件放入 `src/assets/illustrations/<风格 id>/`，默认风格（`warm-painterly`）的条目补进 `src/data/illustrations.ts` 的 `META`。非默认风格使用 `<sceneId>.png` 或 `<sceneId>.webp` 同名文件放入对应风格目录，数据层会自动配对（缺某风格文件时跳过），详情页对已覆盖多种风格的场景显示切换器；需要独立文案或文件名不同时补进 `CUSTOM_STYLE_VARIANTS`（按 `style` + `scene` 匹配）。同步更新 `src/data/asset-info.json`（可运行 `node scripts/line-wash-tools.mjs sync-info` 重新生成全部索引，记录宽高、字节数与是否透明），构建时会校验元数据、索引与实际资源一致。轻线淡彩的绿幕抠图、全幅 WebP 转换与审片拼图也可使用 `scripts/line-wash-tools.mjs`（子命令 `cutout`、`fullbleed`、`sheet`）。
 
 ## 素材许可
 

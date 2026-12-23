@@ -163,7 +163,7 @@ export const CATEGORY_MAP = Object.fromEntries(
 	CATEGORIES.map((category) => [category.id, category]),
 ) as Record<CategoryId, Category>;
 
-export type StyleId = "warm-painterly" | "clean-flat";
+export type StyleId = "warm-painterly" | "clean-flat" | "line-wash";
 
 export interface Style {
 	id: StyleId;
@@ -187,6 +187,13 @@ export const STYLES: Style[] = [
 		nameEn: "Clean Flat",
 		description: "纯色块与简化造型，轻盈留白，适合界面与空状态",
 		order: 1,
+	},
+	{
+		id: "line-wash",
+		name: "轻线淡彩",
+		nameEn: "Line & Wash",
+		description: "深蓝灰细描边与薄水彩晕染，清爽留白，适合产品页与空状态",
+		order: 2,
 	},
 ];
 
@@ -1574,7 +1581,7 @@ interface StyleVariantSource {
 }
 
 /**
- * 已有清透扁平插画的独立文案；其余场景复用默认风格元数据。
+ * 非默认风格的独立文案；按 `style` + `scene` 匹配，未登记的场景复用默认风格元数据。
  */
 const CUSTOM_STYLE_VARIANTS: StyleVariantSource[] = [
 	{
@@ -1823,6 +1830,32 @@ const CUSTOM_STYLE_VARIANTS: StyleVariantSource[] = [
 			tags: ["视力", "镜片", "眼镜", "验光", "vision", "扁平"],
 		},
 	},
+	{
+		style: "line-wash",
+		file: "kuzee-notes-v1.png",
+		scene: "kuzee-notes-v1",
+		meta: {
+			title: "伏案写笔记",
+			titleEn: "Taking notes",
+			description:
+				"女生在木桌前用钢笔写笔记，旁边放着书堆与木盒，轻线淡彩风格的学习场景。",
+			category: "learning",
+			tags: ["人物", "笔记", "学习", "书写", "kuzee", "notes", "淡彩"],
+		},
+	},
+	{
+		style: "line-wash",
+		file: "kaoyan-entry-practice-v1.webp",
+		scene: "kaoyan-entry-practice-v1",
+		meta: {
+			title: "考研刷题 · 答题练习",
+			titleEn: "Kaoyan practice",
+			description:
+				"答题卡、红勾、沙漏与文具，适合考研刷题练习与模拟测试入口，轻线淡彩风格。",
+			category: "exams",
+			tags: ["考研", "刷题", "答题卡", "沙漏", "practice", "淡彩"],
+		},
+	},
 ];
 
 const baseSources: AssetSource[] = Object.entries(META).map(([file, meta]) => ({
@@ -1836,25 +1869,48 @@ const baseSourceByFile = new Map(
 	baseSources.map((source) => [source.path.slice(DEFAULT_STYLE_ID.length + 1), source] as const),
 );
 
-const variantSources: AssetSource[] = baseSources.map((base) => {
-	const customVariant = CUSTOM_STYLE_VARIANTS.find(
-		(variant) => variant.scene === base.sceneId,
-	);
-	const file =
-		customVariant?.file ??
-		["png", "webp"]
-			.map((extension) => `${base.sceneId}.${extension}`)
-			.find((name) => imageByPath.has(`clean-flat/${name}`));
-	if (!file) {
-		throw new Error(`Missing clean-flat variant for ${base.sceneId}`);
+const variantStyleIds = STYLES.map((style) => style.id).filter(
+	(id) => id !== DEFAULT_STYLE_ID,
+);
+
+const variantSources: AssetSource[] = [];
+for (const base of baseSources) {
+	for (const styleId of variantStyleIds) {
+		const customVariant = CUSTOM_STYLE_VARIANTS.find(
+			(variant) => variant.scene === base.sceneId && variant.style === styleId,
+		);
+		const file =
+			customVariant?.file ??
+			["png", "webp"]
+				.map((extension) => `${base.sceneId}.${extension}`)
+				.find((name) => imageByPath.has(`${styleId}/${name}`));
+		if (!file) continue;
+		variantSources.push({
+			styleId,
+			path: `${styleId}/${file}`,
+			sceneId: base.sceneId,
+			meta: customVariant?.meta ?? base.meta,
+		});
 	}
-	return {
-		styleId: "clean-flat",
-		path: `clean-flat/${file}`,
-		sceneId: base.sceneId,
-		meta: customVariant?.meta ?? base.meta,
-	};
-});
+}
+
+for (const variant of CUSTOM_STYLE_VARIANTS) {
+	if (!STYLE_MAP[variant.style] || variant.style === DEFAULT_STYLE_ID) {
+		throw new Error(`Invalid variant style: ${variant.style}`);
+	}
+	if (
+		!variantSources.some(
+			(source) =>
+				source.styleId === variant.style &&
+				source.sceneId === variant.scene &&
+				source.path === `${variant.style}/${variant.file}`,
+		)
+	) {
+		throw new Error(
+			`Unmatched style variant entry: ${variant.style}/${variant.file} (${variant.scene})`,
+		);
+	}
+}
 
 const baseSceneIds = new Set(baseSources.map((source) => source.sceneId));
 for (const variant of variantSources) {
@@ -1984,9 +2040,16 @@ const allAssets = Object.keys(assetInfoMap).sort();
 const expectedPaths = new Set(orderedSources.map((source) => source.path));
 const missingMeta = allAssets.filter((path) => !expectedPaths.has(path));
 const unknownMeta = [...expectedPaths].filter((path) => !(path in assetInfoMap));
-if (missingMeta.length > 0 || unknownMeta.length > 0) {
+const unindexedImages = [...imageByPath.keys()].filter(
+	(path) => !expectedPaths.has(path),
+);
+if (
+	missingMeta.length > 0 ||
+	unknownMeta.length > 0 ||
+	unindexedImages.length > 0
+) {
 	throw new Error(
-		`Illustration metadata mismatch. Missing: [${missingMeta.join(", ")}], unknown: [${unknownMeta.join(", ")}]`,
+		`Illustration metadata mismatch. Missing: [${missingMeta.join(", ")}], unknown: [${unknownMeta.join(", ")}], unindexed: [${unindexedImages.join(", ")}]`,
 	);
 }
 

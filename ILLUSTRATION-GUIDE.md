@@ -6,8 +6,9 @@ This guide defines the visual direction and contribution rules for artwork in th
 
 - `warm-painterly`（暖光厚涂 / Warm Painterly）：默认风格，以 `incident-log-illustration.png` 与 `-v4` 系列为参考，采用下文「Style reference」描述的画风。
 - `clean-flat`（清透扁平 / Clean Flat）：第二套风格，使用纯色块与简化几何造型、留白充足、少量无描边细节；配色沿用深蓝、暖奶油、灰绿与原木色，不要厚涂笔触、渐变、复杂阴影或 Q 版比例。样图见 `src/assets/illustrations/clean-flat/kuzee-notes-v1.png`。
+- `line-wash`（轻线淡彩 / Line & Wash）：第三套风格。使用深蓝灰（`#26374D` 附近，不用纯黑）均匀细描边，外轮廓必须闭合清晰；平涂底色加薄水彩晕染与轻微纸纹，阴影只用同色系淡水彩色块，不要厚涂笔触、柔和 3D 渐变高光或塑料玩具质感。配色沿用深蓝、暖奶油、灰绿与原木色，可用少量赭石/黄铜色点缀；人物保持自然成人比例、东亚面孔与克制写实的五官（避免大眼动漫感），手部与握持结构必须准确。全套 181 个场景均已覆盖，初期 4 张定稿样图位于 `src/assets/illustrations/line-wash/`（`analytics-v4.png`、`kuzee-notes-v1.png`、`morning-coffee-v1.png`、`empty-folder-v4.png`）。
 
-默认场景登记在 `src/data/illustrations.ts` 的 `META`；清透扁平资源按同场景文件名放入 `src/assets/illustrations/clean-flat/`，由数据层自动配对，详情页可切换两种风格。需要为清透扁平版本保留独立文案时，在 `CUSTOM_STYLE_VARIANTS` 中登记；其他新增风格通过“风格 id 目录 + 场景变体”扩展，同一场景共用默认风格资源的 slug 作为 `scene`。
+默认场景登记在 `src/data/illustrations.ts` 的 `META`；非默认风格把同名文件（`<sceneId>.png` 或 `<sceneId>.webp`）放入 `src/assets/illustrations/<styleId>/` 即由数据层自动配对，缺该风格的场景会跳过，不要求一次补齐全部场景。需要为某个非默认风格版本保留独立文案时，在 `CUSTOM_STYLE_VARIANTS` 中按 `style` + `scene` 登记（`scene` 为默认场景 slug）；若文件名与默认场景不同，同样在 `CUSTOM_STYLE_VARIANTS` 中指定 `file` 和 `scene`。详情页只对已覆盖两种及以上风格的场景显示切换器。
 
 ## Style reference
 
@@ -35,7 +36,8 @@ The established palette favors deep and mid blues, warm cream, natural wood, and
 - Do not place the scene on a colored or white rectangular canvas. Do not add a card, frame, border, full-image outline, vignette, background gradient, glow, or a blanket fade around the artwork.
 - Preserve the scene's natural silhouette. Use alpha only for normal antialiasing and local translucency that belongs to an object; do not deliberately feather the entire perimeter.
 - Keep contact shadows close to the objects that cast them. Avoid ambient color fields that appear as a background when composited on a page.
-- Review the PNG composited on the intended page color. A transparent file can still contain a visible matte, halo, or unwanted background tint.
+- Review the PNG composited on the intended page color. A transparent file can still contain a visible matte, halo, or unwanted background tint. Check on warm paper (`#f7f3ea`) as well as a dark background; white-backed cutouts can hide paper holes or white fringes on cream pages.
+- When the image generator cannot emit native alpha, generate on a flat, uniform digital chroma green (`#00FF00` or `#00FF88`) with no background paper texture, gradient, or cast shadow, and keep bright green out of the subject (use muted sage for green props). Cut out with adaptive color-distance keying that also removes enclosed background pockets (hair gaps, handle loops, arm gaps), then de-spill edge pixels before saving RGBA PNG (`node scripts/line-wash-tools.mjs cutout <raw.png> <out.png>`). Avoid watercolor-bleed edges without a pen outline on large props such as desks. After adding files, run `node scripts/line-wash-tools.mjs sync-info` to regenerate `src/data/asset-info.json`.
 
 ## File naming and revisions
 

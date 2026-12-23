@@ -1085,6 +1085,1092 @@
     "bytes": 614893,
     "transparent": true
   },
+  "line-wash/about-hero-background-v1.webp": {
+    "width": 2060,
+    "height": 763,
+    "bytes": 266258,
+    "transparent": false
+  },
+  "line-wash/about-illustration-v2.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1498234,
+    "transparent": true
+  },
+  "line-wash/about-illustration-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2214410,
+    "transparent": true
+  },
+  "line-wash/academic-research-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 897383,
+    "transparent": true
+  },
+  "line-wash/access-denied-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 936032,
+    "transparent": true
+  },
+  "line-wash/accessibility-hero-background-v1.webp": {
+    "width": 2058,
+    "height": 764,
+    "bytes": 92274,
+    "transparent": false
+  },
+  "line-wash/accessibility-illustration-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1312431,
+    "transparent": true
+  },
+  "line-wash/accessibility-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1691142,
+    "transparent": true
+  },
+  "line-wash/ai-usage-hero-background-v1.webp": {
+    "width": 2059,
+    "height": 764,
+    "bytes": 113728,
+    "transparent": false
+  },
+  "line-wash/analytics-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1433707,
+    "transparent": true
+  },
+  "line-wash/augmented-reality-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1719809,
+    "transparent": true
+  },
+  "line-wash/auth-signin-study-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1970569,
+    "transparent": true
+  },
+  "line-wash/auth-signup-start-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1343153,
+    "transparent": true
+  },
+  "line-wash/bookletmaker-booklet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 984648,
+    "transparent": true
+  },
+  "line-wash/books-course-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 552006,
+    "transparent": true
+  },
+  "line-wash/bug-hunt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1003408,
+    "transparent": true
+  },
+  "line-wash/build-workbench-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1873476,
+    "transparent": true
+  },
+  "line-wash/calendar-clock-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 639774,
+    "transparent": true
+  },
+  "line-wash/certificate-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 907967,
+    "transparent": true
+  },
+  "line-wash/cet-hero-study-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2338524,
+    "transparent": true
+  },
+  "line-wash/cet-paper-cet4-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1294719,
+    "transparent": true
+  },
+  "line-wash/cet-paper-cet6-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1830305,
+    "transparent": true
+  },
+  "line-wash/cet-paper-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1787794,
+    "transparent": true
+  },
+  "line-wash/chatbot-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1701577,
+    "transparent": true
+  },
+  "line-wash/checkout-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1098991,
+    "transparent": true
+  },
+  "line-wash/circuit-lab-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1330867,
+    "transparent": true
+  },
+  "line-wash/cisum-audio-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1206594,
+    "transparent": true
+  },
+  "line-wash/cloud-server-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 430116,
+    "transparent": true
+  },
+  "line-wash/cloud-storage-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1394320,
+    "transparent": true
+  },
+  "line-wash/code-terminal-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 823033,
+    "transparent": true
+  },
+  "line-wash/code-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1625223,
+    "transparent": true
+  },
+  "line-wash/construction-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1868137,
+    "transparent": true
+  },
+  "line-wash/content-guard-lock-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1835560,
+    "transparent": true
+  },
+  "line-wash/cookie-preference-hero-background-v1.webp": {
+    "width": 2060,
+    "height": 763,
+    "bytes": 80652,
+    "transparent": false
+  },
+  "line-wash/cosy-ui-components-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1145987,
+    "transparent": true
+  },
+  "line-wash/course-pricing-hero-background-v1.webp": {
+    "width": 2059,
+    "height": 764,
+    "bytes": 84944,
+    "transparent": false
+  },
+  "line-wash/course-study-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1464878,
+    "transparent": true
+  },
+  "line-wash/data-chart-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 544351,
+    "transparent": true
+  },
+  "line-wash/data-report-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1565872,
+    "transparent": true
+  },
+  "line-wash/design-studio-desk-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 895842,
+    "transparent": true
+  },
+  "line-wash/designer-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1720785,
+    "transparent": true
+  },
+  "line-wash/developer-toolbox-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1647656,
+    "transparent": true
+  },
+  "line-wash/devices-responsive-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 685970,
+    "transparent": true
+  },
+  "line-wash/diskdeck-drive-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 918321,
+    "transparent": true
+  },
+  "line-wash/document-search-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 648526,
+    "transparent": true
+  },
+  "line-wash/download-complete-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 528739,
+    "transparent": true
+  },
+  "line-wash/email-marketing-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1678463,
+    "transparent": true
+  },
+  "line-wash/email-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1178382,
+    "transparent": true
+  },
+  "line-wash/empty-cart-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 448009,
+    "transparent": true
+  },
+  "line-wash/empty-folder-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 575599,
+    "transparent": true
+  },
+  "line-wash/empty-folder-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1193036,
+    "transparent": true
+  },
+  "line-wash/empty-inbox-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 596535,
+    "transparent": true
+  },
+  "line-wash/empty-state-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 456632,
+    "transparent": true
+  },
+  "line-wash/exams-hero-papers-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1676593,
+    "transparent": true
+  },
+  "line-wash/exams-paper-archive-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1719147,
+    "transparent": true
+  },
+  "line-wash/experiment-discovery-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1426424,
+    "transparent": true
+  },
+  "line-wash/feedback-hero-background-v1.webp": {
+    "width": 2058,
+    "height": 764,
+    "bytes": 85178,
+    "transparent": false
+  },
+  "line-wash/file-upload-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1310910,
+    "transparent": true
+  },
+  "line-wash/finance-ledger-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1353812,
+    "transparent": true
+  },
+  "line-wash/founding-story-hero-background-v1.webp": {
+    "width": 2060,
+    "height": 763,
+    "bytes": 175154,
+    "transparent": false
+  },
+  "line-wash/founding-story-illustration-v2.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2433085,
+    "transparent": true
+  },
+  "line-wash/founding-story-illustration-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1754666,
+    "transparent": true
+  },
+  "line-wash/gaokao-hero-study-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2187845,
+    "transparent": true
+  },
+  "line-wash/gaokao-paper-jiangsu-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1309113,
+    "transparent": true
+  },
+  "line-wash/gaokao-paper-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1718693,
+    "transparent": true
+  },
+  "line-wash/gaokao-paper-national-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1255337,
+    "transparent": true
+  },
+  "line-wash/gaokao-paper-shandong-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1441830,
+    "transparent": true
+  },
+  "line-wash/gift-reward-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 436160,
+    "transparent": true
+  },
+  "line-wash/gitok-project-board-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1231831,
+    "transparent": true
+  },
+  "line-wash/goal-setting-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1691355,
+    "transparent": true
+  },
+  "line-wash/gongkao-hero-study-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1592839,
+    "transparent": true
+  },
+  "line-wash/gongkao-paper-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2103210,
+    "transparent": true
+  },
+  "line-wash/gongkao-paper-xingce-guokao-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1699287,
+    "transparent": true
+  },
+  "line-wash/graduation-cap-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 944164,
+    "transparent": true
+  },
+  "line-wash/home-knowledge-hero.webp": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 281344,
+    "transparent": false
+  },
+  "line-wash/home-mortgage-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1249801,
+    "transparent": true
+  },
+  "line-wash/idea-lightbulb-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 214771,
+    "transparent": true
+  },
+  "line-wash/incident-log-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1119910,
+    "transparent": true
+  },
+  "line-wash/interview-prep-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1718172,
+    "transparent": true
+  },
+  "line-wash/interview-whiteboard-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 960994,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-computer-408-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 618238,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-economics-396-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 685493,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-education-311-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 732851,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-education-333-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 621378,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-english-exam-1-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 819050,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-english-exam-2-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 640697,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-higher-mathematics-2-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 665716,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-higher-mathematics-3-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 928796,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-higher-mathematics-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 972891,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-history-313-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 598288,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-management-199-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 854241,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-politics-exam-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 699438,
+    "transparent": true
+  },
+  "line-wash/kaoyan-card-psychology-312-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 645050,
+    "transparent": true
+  },
+  "line-wash/kaoyan-entry-papers-v1.webp": {
+    "width": 1024,
+    "height": 768,
+    "bytes": 88460,
+    "transparent": false
+  },
+  "line-wash/kaoyan-entry-practice-v1.webp": {
+    "width": 1024,
+    "height": 768,
+    "bytes": 94152,
+    "transparent": false
+  },
+  "line-wash/kaoyan-entry-syllabus-v1.webp": {
+    "width": 1024,
+    "height": 768,
+    "bytes": 114042,
+    "transparent": false
+  },
+  "line-wash/kaoyan-hero-study-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1778860,
+    "transparent": true
+  },
+  "line-wash/kuzee-notes-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 620878,
+    "transparent": true
+  },
+  "line-wash/landing-page-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1783154,
+    "transparent": true
+  },
+  "line-wash/launch-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1052456,
+    "transparent": true
+  },
+  "line-wash/library-shelf-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1783012,
+    "transparent": true
+  },
+  "line-wash/loading-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1263527,
+    "transparent": true
+  },
+  "line-wash/lode-database-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1161234,
+    "transparent": true
+  },
+  "line-wash/love-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2042574,
+    "transparent": true
+  },
+  "line-wash/lumi-assistant-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1376167,
+    "transparent": true
+  },
+  "line-wash/mail-newsletter-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 371553,
+    "transparent": true
+  },
+  "line-wash/maintenance-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 473571,
+    "transparent": true
+  },
+  "line-wash/map-location-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 464316,
+    "transparent": true
+  },
+  "line-wash/match-not-found-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1710744,
+    "transparent": true
+  },
+  "line-wash/math-abacus-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1200301,
+    "transparent": true
+  },
+  "line-wash/math-geometry-set-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 977973,
+    "transparent": true
+  },
+  "line-wash/mcp-plugboard-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1362002,
+    "transparent": true
+  },
+  "line-wash/meeting-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1937218,
+    "transparent": true
+  },
+  "line-wash/morning-coffee-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 716464,
+    "transparent": true
+  },
+  "line-wash/music-rhythm-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1043332,
+    "transparent": true
+  },
+  "line-wash/nature-specimen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1882694,
+    "transparent": true
+  },
+  "line-wash/netpause-shield-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1029628,
+    "transparent": true
+  },
+  "line-wash/notes-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1255813,
+    "transparent": true
+  },
+  "line-wash/notification-bell-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 369018,
+    "transparent": true
+  },
+  "line-wash/notification-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 897297,
+    "transparent": true
+  },
+  "line-wash/offline-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 821198,
+    "transparent": true
+  },
+  "line-wash/onboarding-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 981489,
+    "transparent": true
+  },
+  "line-wash/optics-prism-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 778217,
+    "transparent": true
+  },
+  "line-wash/package-delivery-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 430878,
+    "transparent": true
+  },
+  "line-wash/page-not-found-kit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1163575,
+    "transparent": true
+  },
+  "line-wash/page-not-found-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 995308,
+    "transparent": true
+  },
+  "line-wash/pair-programming-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1559936,
+    "transparent": true
+  },
+  "line-wash/password-vault-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1160501,
+    "transparent": true
+  },
+  "line-wash/payment-wallet-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 451376,
+    "transparent": true
+  },
+  "line-wash/photography-kit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 581565,
+    "transparent": true
+  },
+  "line-wash/physics-pendulum-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 849239,
+    "transparent": true
+  },
+  "line-wash/piano-keys-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1296577,
+    "transparent": true
+  },
+  "line-wash/playmoment-tabletop-games-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1089515,
+    "transparent": true
+  },
+  "line-wash/podcast-studio-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1408669,
+    "transparent": true
+  },
+  "line-wash/pricing-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1282121,
+    "transparent": true
+  },
+  "line-wash/privacy-hero-background-v1.webp": {
+    "width": 2060,
+    "height": 763,
+    "bytes": 76576,
+    "transparent": false
+  },
+  "line-wash/privacy-management-hero-background-v1.webp": {
+    "width": 2060,
+    "height": 763,
+    "bytes": 77524,
+    "transparent": false
+  },
+  "line-wash/reading-nook-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1274899,
+    "transparent": true
+  },
+  "line-wash/reelpod-video-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1455362,
+    "transparent": true
+  },
+  "line-wash/retro-handheld-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1547951,
+    "transparent": true
+  },
+  "line-wash/review-stars-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 689938,
+    "transparent": true
+  },
+  "line-wash/rocket-launch-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 305505,
+    "transparent": true
+  },
+  "line-wash/schedule-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 853998,
+    "transparent": true
+  },
+  "line-wash/school-teacher-v4.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2110887,
+    "transparent": true
+  },
+  "line-wash/search-no-result-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 882293,
+    "transparent": true
+  },
+  "line-wash/searching-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1165521,
+    "transparent": true
+  },
+  "line-wash/security-lock-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 463758,
+    "transparent": true
+  },
+  "line-wash/security-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1148588,
+    "transparent": true
+  },
+  "line-wash/server-rack-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1752383,
+    "transparent": true
+  },
+  "line-wash/service-availability-hero-background-v1.webp": {
+    "width": 2058,
+    "height": 764,
+    "bytes": 113524,
+    "transparent": false
+  },
+  "line-wash/settings-gears-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 407788,
+    "transparent": true
+  },
+  "line-wash/settings-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1306384,
+    "transparent": true
+  },
+  "line-wash/sign-in-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1315146,
+    "transparent": true
+  },
+  "line-wash/smart-desk-gadgets-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1460085,
+    "transparent": true
+  },
+  "line-wash/something-went-wrong-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1038169,
+    "transparent": true
+  },
+  "line-wash/space-exploration-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 562137,
+    "transparent": true
+  },
+  "line-wash/stars-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1044328,
+    "transparent": true
+  },
+  "line-wash/storefront-market-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1330300,
+    "transparent": true
+  },
+  "line-wash/success-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1006689,
+    "transparent": true
+  },
+  "line-wash/success-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 956220,
+    "transparent": true
+  },
+  "line-wash/support-illustration.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1047344,
+    "transparent": true
+  },
+  "line-wash/system-design-board-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1364639,
+    "transparent": true
+  },
+  "line-wash/tea-time-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 981300,
+    "transparent": true
+  },
+  "line-wash/teacher-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1274252,
+    "transparent": true
+  },
+  "line-wash/terms-hero-background-v1.webp": {
+    "width": 2060,
+    "height": 763,
+    "bytes": 82066,
+    "transparent": false
+  },
+  "line-wash/terms-illustration-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1277939,
+    "transparent": true
+  },
+  "line-wash/terms-illustration.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1689211,
+    "transparent": true
+  },
+  "line-wash/textbook-library-kit-v1.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2024385,
+    "transparent": true
+  },
+  "line-wash/thank-you-note-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1138212,
+    "transparent": true
+  },
+  "line-wash/ticktone-metronome-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 797510,
+    "transparent": true
+  },
+  "line-wash/time-manager-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 974523,
+    "transparent": true
+  },
+  "line-wash/to-the-moon-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 665218,
+    "transparent": true
+  },
+  "line-wash/travel-planning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 936809,
+    "transparent": true
+  },
+  "line-wash/trophy-award-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 987733,
+    "transparent": true
+  },
+  "line-wash/values-hero-background-v1.webp": {
+    "width": 2060,
+    "height": 763,
+    "bytes": 189660,
+    "transparent": false
+  },
+  "line-wash/values-illustration-v3.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 886844,
+    "transparent": true
+  },
+  "line-wash/values-illustration-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1069838,
+    "transparent": true
+  },
+  "line-wash/vision-test-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 858329,
+    "transparent": true
+  },
+  "line-wash/wakey-break-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1203412,
+    "transparent": true
+  },
+  "line-wash/welcome-v4.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 948454,
+    "transparent": true
+  },
+  "line-wash/writing-workshop-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1016788,
+    "transparent": true
+  },
   "warm-painterly/about-hero-background-v1.webp": {
     "width": 2060,
     "height": 763,
