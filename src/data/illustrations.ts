@@ -163,7 +163,7 @@ export const CATEGORY_MAP = Object.fromEntries(
 	CATEGORIES.map((category) => [category.id, category]),
 ) as Record<CategoryId, Category>;
 
-export type StyleId = "warm-painterly" | "clean-flat" | "line-wash";
+export type StyleId = "warm-painterly" | "clean-flat" | "line-wash" | "toon-3d";
 
 export interface Style {
 	id: StyleId;
@@ -194,6 +194,13 @@ export const STYLES: Style[] = [
 		nameEn: "Line & Wash",
 		description: "深蓝灰细描边与薄水彩晕染，清爽留白，适合产品页与空状态",
 		order: 2,
+	},
+	{
+		id: "toon-3d",
+		name: "萌趣立体",
+		nameEn: "Toon 3D",
+		description: "皮克斯感 3D 动画质感，圆润造型、通透大眼与柔和光影",
+		order: 3,
 	},
 ];
 
