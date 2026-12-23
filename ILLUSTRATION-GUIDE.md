@@ -7,7 +7,7 @@ This guide defines the visual direction and contribution rules for artwork in th
 - `warm-painterly`（暖光厚涂 / Warm Painterly）：默认风格，以 `incident-log-illustration.png` 与 `-v4` 系列为参考，采用下文「Style reference」描述的画风。
 - `clean-flat`（清透扁平 / Clean Flat）：第二套风格，使用纯色块与简化几何造型、留白充足、少量无描边细节；配色沿用深蓝、暖奶油、灰绿与原木色，不要厚涂笔触、渐变、复杂阴影或 Q 版比例。样图见 `src/assets/illustrations/clean-flat/kuzee-notes-v1.png`。
 
-新风格通过“风格 id 目录 + 场景变体”扩展：在 `src/assets/illustrations/<styleId>/` 放入透明 PNG，并在 `src/data/illustrations.ts` 的 `STYLES` 与 `STYLE_VARIANTS` 中登记；同一场景的各风格变体共用默认风格资源的 slug 作为 `scene`。
+默认场景登记在 `src/data/illustrations.ts` 的 `META`；清透扁平资源按同场景文件名放入 `src/assets/illustrations/clean-flat/`，由数据层自动配对，详情页可切换两种风格。需要为清透扁平版本保留独立文案时，在 `CUSTOM_STYLE_VARIANTS` 中登记；其他新增风格通过“风格 id 目录 + 场景变体”扩展，同一场景共用默认风格资源的 slug 作为 `scene`。
 
 ## Style reference
 

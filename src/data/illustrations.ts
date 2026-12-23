@@ -1574,10 +1574,9 @@ interface StyleVariantSource {
 }
 
 /**
- * 非默认风格的场景变体。同一场景只需在这里登记变体，
- * 详情页会自动出现风格切换器；新场景请先加入默认风格的 META。
+ * 已有清透扁平插画的独立文案；其余场景复用默认风格元数据。
  */
-const STYLE_VARIANTS: StyleVariantSource[] = [
+const CUSTOM_STYLE_VARIANTS: StyleVariantSource[] = [
 	{
 		style: "clean-flat",
 		file: "kuzee-notes-v1.png",
@@ -1837,15 +1836,23 @@ const baseSourceByFile = new Map(
 	baseSources.map((source) => [source.path.slice(DEFAULT_STYLE_ID.length + 1), source] as const),
 );
 
-const variantSources: AssetSource[] = STYLE_VARIANTS.map((variant) => {
-	if (!STYLE_MAP[variant.style] || variant.style === DEFAULT_STYLE_ID) {
-		throw new Error(`Invalid variant style: ${variant.style}`);
+const variantSources: AssetSource[] = baseSources.map((base) => {
+	const customVariant = CUSTOM_STYLE_VARIANTS.find(
+		(variant) => variant.scene === base.sceneId,
+	);
+	const file =
+		customVariant?.file ??
+		["png", "webp"]
+			.map((extension) => `${base.sceneId}.${extension}`)
+			.find((name) => imageByPath.has(`clean-flat/${name}`));
+	if (!file) {
+		throw new Error(`Missing clean-flat variant for ${base.sceneId}`);
 	}
 	return {
-		styleId: variant.style,
-		path: `${variant.style}/${variant.file}`,
-		sceneId: variant.scene,
-		meta: variant.meta,
+		styleId: "clean-flat",
+		path: `clean-flat/${file}`,
+		sceneId: base.sceneId,
+		meta: customVariant?.meta ?? base.meta,
 	};
 });
 
