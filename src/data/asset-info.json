@@ -527,16 +527,52 @@
     "bytes": 381501,
     "transparent": true
   },
+  "clean-flat/exam-baoyan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 468044,
+    "transparent": true
+  },
+  "clean-flat/exam-cet-oral-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 416867,
+    "transparent": true
+  },
+  "clean-flat/exam-civil-interview-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 298551,
+    "transparent": true
+  },
   "clean-flat/exam-cpa-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 430231,
     "transparent": true
   },
+  "clean-flat/exam-gaokao-admission-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 399393,
+    "transparent": true
+  },
   "clean-flat/exam-ielts-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 480172,
+    "transparent": true
+  },
+  "clean-flat/exam-kaoyan-medicine-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 323195,
+    "transparent": true
+  },
+  "clean-flat/exam-kaoyan-retest-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 292861,
     "transparent": true
   },
   "clean-flat/exam-law-v1.png": {
@@ -549,6 +585,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 551173,
+    "transparent": true
+  },
+  "clean-flat/exam-teacher-interview-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 381943,
     "transparent": true
   },
   "clean-flat/exam-toefl-v1.png": {
@@ -1437,6 +1479,36 @@
     "width": 1024,
     "height": 1024,
     "bytes": 109589,
+    "transparent": true
+  },
+  "clean-flat/ruankao-architect-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 463276,
+    "transparent": true
+  },
+  "clean-flat/ruankao-exam-kit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 400660,
+    "transparent": true
+  },
+  "clean-flat/ruankao-network-engineer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 261649,
+    "transparent": true
+  },
+  "clean-flat/ruankao-project-manager-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 328599,
+    "transparent": true
+  },
+  "clean-flat/ruankao-software-designer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 354536,
     "transparent": true
   },
   "clean-flat/schedule-illustration.png": {
@@ -2561,16 +2633,52 @@
     "bytes": 456632,
     "transparent": true
   },
+  "line-wash/exam-baoyan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 880559,
+    "transparent": true
+  },
+  "line-wash/exam-cet-oral-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 886158,
+    "transparent": true
+  },
+  "line-wash/exam-civil-interview-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 579822,
+    "transparent": true
+  },
   "line-wash/exam-cpa-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 621048,
     "transparent": true
   },
+  "line-wash/exam-gaokao-admission-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 878817,
+    "transparent": true
+  },
   "line-wash/exam-ielts-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 864984,
+    "transparent": true
+  },
+  "line-wash/exam-kaoyan-medicine-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 615921,
+    "transparent": true
+  },
+  "line-wash/exam-kaoyan-retest-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 472269,
     "transparent": true
   },
   "line-wash/exam-law-v1.png": {
@@ -2583,6 +2691,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 916908,
+    "transparent": true
+  },
+  "line-wash/exam-teacher-interview-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 782784,
     "transparent": true
   },
   "line-wash/exam-toefl-v1.png": {
@@ -3471,6 +3585,36 @@
     "width": 1024,
     "height": 1024,
     "bytes": 305505,
+    "transparent": true
+  },
+  "line-wash/ruankao-architect-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 804629,
+    "transparent": true
+  },
+  "line-wash/ruankao-exam-kit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 826216,
+    "transparent": true
+  },
+  "line-wash/ruankao-network-engineer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 530427,
+    "transparent": true
+  },
+  "line-wash/ruankao-project-manager-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 545163,
+    "transparent": true
+  },
+  "line-wash/ruankao-software-designer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 530436,
     "transparent": true
   },
   "line-wash/schedule-illustration.png": {
@@ -5885,16 +6029,52 @@
     "bytes": 1139871,
     "transparent": true
   },
+  "warm-painterly/exam-baoyan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 792630,
+    "transparent": true
+  },
+  "warm-painterly/exam-cet-oral-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 739194,
+    "transparent": true
+  },
+  "warm-painterly/exam-civil-interview-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 477742,
+    "transparent": true
+  },
   "warm-painterly/exam-cpa-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 842922,
     "transparent": true
   },
+  "warm-painterly/exam-gaokao-admission-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 806422,
+    "transparent": true
+  },
   "warm-painterly/exam-ielts-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 706215,
+    "transparent": true
+  },
+  "warm-painterly/exam-kaoyan-medicine-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 524788,
+    "transparent": true
+  },
+  "warm-painterly/exam-kaoyan-retest-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 389298,
     "transparent": true
   },
   "warm-painterly/exam-law-v1.png": {
@@ -5907,6 +6087,12 @@
     "width": 1024,
     "height": 1024,
     "bytes": 1026690,
+    "transparent": true
+  },
+  "warm-painterly/exam-teacher-interview-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 649178,
     "transparent": true
   },
   "warm-painterly/exam-toefl-v1.png": {
@@ -6795,6 +6981,36 @@
     "width": 1024,
     "height": 1024,
     "bytes": 501581,
+    "transparent": true
+  },
+  "warm-painterly/ruankao-architect-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 697663,
+    "transparent": true
+  },
+  "warm-painterly/ruankao-exam-kit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 715803,
+    "transparent": true
+  },
+  "warm-painterly/ruankao-network-engineer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 468074,
+    "transparent": true
+  },
+  "warm-painterly/ruankao-project-manager-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 509947,
+    "transparent": true
+  },
+  "warm-painterly/ruankao-software-designer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 437086,
     "transparent": true
   },
   "warm-painterly/schedule-illustration.png": {
