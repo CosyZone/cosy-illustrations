@@ -833,6 +833,210 @@
     "bytes": 545861,
     "transparent": true
   },
+  "clean-flat/region-anhui-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 632408,
+    "transparent": true
+  },
+  "clean-flat/region-beijing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 657835,
+    "transparent": true
+  },
+  "clean-flat/region-chongqing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 963961,
+    "transparent": true
+  },
+  "clean-flat/region-fujian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 668715,
+    "transparent": true
+  },
+  "clean-flat/region-gansu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 731362,
+    "transparent": true
+  },
+  "clean-flat/region-guangdong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 727039,
+    "transparent": true
+  },
+  "clean-flat/region-guangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1051132,
+    "transparent": true
+  },
+  "clean-flat/region-guizhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 993727,
+    "transparent": true
+  },
+  "clean-flat/region-hainan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 477746,
+    "transparent": true
+  },
+  "clean-flat/region-hebei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 928263,
+    "transparent": true
+  },
+  "clean-flat/region-heilongjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 840959,
+    "transparent": true
+  },
+  "clean-flat/region-henan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 963187,
+    "transparent": true
+  },
+  "clean-flat/region-hong-kong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 911179,
+    "transparent": true
+  },
+  "clean-flat/region-hubei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 977665,
+    "transparent": true
+  },
+  "clean-flat/region-hunan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 805541,
+    "transparent": true
+  },
+  "clean-flat/region-inner-mongolia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 408458,
+    "transparent": true
+  },
+  "clean-flat/region-jiangsu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 667789,
+    "transparent": true
+  },
+  "clean-flat/region-jiangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1022221,
+    "transparent": true
+  },
+  "clean-flat/region-jilin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 767077,
+    "transparent": true
+  },
+  "clean-flat/region-liaoning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 367419,
+    "transparent": true
+  },
+  "clean-flat/region-macau-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 524069,
+    "transparent": true
+  },
+  "clean-flat/region-ningxia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 657968,
+    "transparent": true
+  },
+  "clean-flat/region-qinghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 878343,
+    "transparent": true
+  },
+  "clean-flat/region-shaanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 558350,
+    "transparent": true
+  },
+  "clean-flat/region-shandong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 819009,
+    "transparent": true
+  },
+  "clean-flat/region-shanghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 425163,
+    "transparent": true
+  },
+  "clean-flat/region-shanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 493964,
+    "transparent": true
+  },
+  "clean-flat/region-sichuan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 499642,
+    "transparent": true
+  },
+  "clean-flat/region-taiwan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 571206,
+    "transparent": true
+  },
+  "clean-flat/region-tianjin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 501518,
+    "transparent": true
+  },
+  "clean-flat/region-tibet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 636884,
+    "transparent": true
+  },
+  "clean-flat/region-xinjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 555042,
+    "transparent": true
+  },
+  "clean-flat/region-yunnan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 878903,
+    "transparent": true
+  },
+  "clean-flat/region-zhejiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 590975,
+    "transparent": true
+  },
   "clean-flat/retro-handheld-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -1917,6 +2121,210 @@
     "width": 1024,
     "height": 1024,
     "bytes": 1455362,
+    "transparent": true
+  },
+  "line-wash/region-anhui-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1401336,
+    "transparent": true
+  },
+  "line-wash/region-beijing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1057872,
+    "transparent": true
+  },
+  "line-wash/region-chongqing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1266121,
+    "transparent": true
+  },
+  "line-wash/region-fujian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1295502,
+    "transparent": true
+  },
+  "line-wash/region-gansu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1044062,
+    "transparent": true
+  },
+  "line-wash/region-guangdong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1009483,
+    "transparent": true
+  },
+  "line-wash/region-guangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1607159,
+    "transparent": true
+  },
+  "line-wash/region-guizhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1530544,
+    "transparent": true
+  },
+  "line-wash/region-hainan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 758295,
+    "transparent": true
+  },
+  "line-wash/region-hebei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1301365,
+    "transparent": true
+  },
+  "line-wash/region-heilongjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1097848,
+    "transparent": true
+  },
+  "line-wash/region-henan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1382393,
+    "transparent": true
+  },
+  "line-wash/region-hong-kong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1356766,
+    "transparent": true
+  },
+  "line-wash/region-hubei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1073193,
+    "transparent": true
+  },
+  "line-wash/region-hunan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1409470,
+    "transparent": true
+  },
+  "line-wash/region-inner-mongolia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 787913,
+    "transparent": true
+  },
+  "line-wash/region-jiangsu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 838899,
+    "transparent": true
+  },
+  "line-wash/region-jiangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1338744,
+    "transparent": true
+  },
+  "line-wash/region-jilin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1190638,
+    "transparent": true
+  },
+  "line-wash/region-liaoning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 689522,
+    "transparent": true
+  },
+  "line-wash/region-macau-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 936612,
+    "transparent": true
+  },
+  "line-wash/region-ningxia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1190741,
+    "transparent": true
+  },
+  "line-wash/region-qinghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1515922,
+    "transparent": true
+  },
+  "line-wash/region-shaanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1014620,
+    "transparent": true
+  },
+  "line-wash/region-shandong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1620249,
+    "transparent": true
+  },
+  "line-wash/region-shanghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 907995,
+    "transparent": true
+  },
+  "line-wash/region-shanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1088349,
+    "transparent": true
+  },
+  "line-wash/region-sichuan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1193240,
+    "transparent": true
+  },
+  "line-wash/region-taiwan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 878486,
+    "transparent": true
+  },
+  "line-wash/region-tianjin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 752266,
+    "transparent": true
+  },
+  "line-wash/region-tibet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 982623,
+    "transparent": true
+  },
+  "line-wash/region-xinjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1290136,
+    "transparent": true
+  },
+  "line-wash/region-yunnan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1479563,
+    "transparent": true
+  },
+  "line-wash/region-zhejiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1157060,
     "transparent": true
   },
   "line-wash/retro-handheld-v1.png": {
@@ -4089,6 +4497,210 @@
     "width": 1024,
     "height": 1024,
     "bytes": 1345934,
+    "transparent": true
+  },
+  "warm-painterly/region-anhui-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1500388,
+    "transparent": true
+  },
+  "warm-painterly/region-beijing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1003003,
+    "transparent": true
+  },
+  "warm-painterly/region-chongqing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1249710,
+    "transparent": true
+  },
+  "warm-painterly/region-fujian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1250118,
+    "transparent": true
+  },
+  "warm-painterly/region-gansu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 998548,
+    "transparent": true
+  },
+  "warm-painterly/region-guangdong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 841413,
+    "transparent": true
+  },
+  "warm-painterly/region-guangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1596156,
+    "transparent": true
+  },
+  "warm-painterly/region-guizhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1445231,
+    "transparent": true
+  },
+  "warm-painterly/region-hainan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 742903,
+    "transparent": true
+  },
+  "warm-painterly/region-hebei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1205161,
+    "transparent": true
+  },
+  "warm-painterly/region-heilongjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1248895,
+    "transparent": true
+  },
+  "warm-painterly/region-henan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1410736,
+    "transparent": true
+  },
+  "warm-painterly/region-hong-kong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1236884,
+    "transparent": true
+  },
+  "warm-painterly/region-hubei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1022849,
+    "transparent": true
+  },
+  "warm-painterly/region-hunan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1527753,
+    "transparent": true
+  },
+  "warm-painterly/region-inner-mongolia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 701201,
+    "transparent": true
+  },
+  "warm-painterly/region-jiangsu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 829476,
+    "transparent": true
+  },
+  "warm-painterly/region-jiangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1395520,
+    "transparent": true
+  },
+  "warm-painterly/region-jilin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1149637,
+    "transparent": true
+  },
+  "warm-painterly/region-liaoning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 579299,
+    "transparent": true
+  },
+  "warm-painterly/region-macau-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 989905,
+    "transparent": true
+  },
+  "warm-painterly/region-ningxia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1042520,
+    "transparent": true
+  },
+  "warm-painterly/region-qinghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1310237,
+    "transparent": true
+  },
+  "warm-painterly/region-shaanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 989858,
+    "transparent": true
+  },
+  "warm-painterly/region-shandong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1503571,
+    "transparent": true
+  },
+  "warm-painterly/region-shanghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 834843,
+    "transparent": true
+  },
+  "warm-painterly/region-shanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1024625,
+    "transparent": true
+  },
+  "warm-painterly/region-sichuan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 951532,
+    "transparent": true
+  },
+  "warm-painterly/region-taiwan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 765118,
+    "transparent": true
+  },
+  "warm-painterly/region-tianjin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 613308,
+    "transparent": true
+  },
+  "warm-painterly/region-tibet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 963260,
+    "transparent": true
+  },
+  "warm-painterly/region-xinjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1278847,
+    "transparent": true
+  },
+  "warm-painterly/region-yunnan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1300300,
+    "transparent": true
+  },
+  "warm-painterly/region-zhejiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1019553,
     "transparent": true
   },
   "warm-painterly/retro-handheld-v1.png": {
