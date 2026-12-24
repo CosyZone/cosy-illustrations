@@ -1985,6 +1985,246 @@
     "bytes": 319070,
     "transparent": true
   },
+  "clean-flat/university-bit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 580374,
+    "transparent": true
+  },
+  "clean-flat/university-bnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 487545,
+    "transparent": true
+  },
+  "clean-flat/university-buaa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 620270,
+    "transparent": true
+  },
+  "clean-flat/university-cau-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 582898,
+    "transparent": true
+  },
+  "clean-flat/university-cqu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 742021,
+    "transparent": true
+  },
+  "clean-flat/university-csu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 580763,
+    "transparent": true
+  },
+  "clean-flat/university-dlut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 697577,
+    "transparent": true
+  },
+  "clean-flat/university-ecnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 611905,
+    "transparent": true
+  },
+  "clean-flat/university-fudan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 774762,
+    "transparent": true
+  },
+  "clean-flat/university-hit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 506234,
+    "transparent": true
+  },
+  "clean-flat/university-hnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 531181,
+    "transparent": true
+  },
+  "clean-flat/university-hust-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 701677,
+    "transparent": true
+  },
+  "clean-flat/university-jlu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 928250,
+    "transparent": true
+  },
+  "clean-flat/university-lzu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 853745,
+    "transparent": true
+  },
+  "clean-flat/university-minzu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 838259,
+    "transparent": true
+  },
+  "clean-flat/university-nankai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 855857,
+    "transparent": true
+  },
+  "clean-flat/university-neu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 669256,
+    "transparent": true
+  },
+  "clean-flat/university-nju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 861805,
+    "transparent": true
+  },
+  "clean-flat/university-nudt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 682025,
+    "transparent": true
+  },
+  "clean-flat/university-nwafu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1084644,
+    "transparent": true
+  },
+  "clean-flat/university-nwpu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 679952,
+    "transparent": true
+  },
+  "clean-flat/university-ouc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 569396,
+    "transparent": true
+  },
+  "clean-flat/university-pku-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 813848,
+    "transparent": true
+  },
+  "clean-flat/university-ruc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 881867,
+    "transparent": true
+  },
+  "clean-flat/university-scu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 775872,
+    "transparent": true
+  },
+  "clean-flat/university-scut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 803172,
+    "transparent": true
+  },
+  "clean-flat/university-sdu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 816515,
+    "transparent": true
+  },
+  "clean-flat/university-seu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 523388,
+    "transparent": true
+  },
+  "clean-flat/university-sjtu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 677959,
+    "transparent": true
+  },
+  "clean-flat/university-sysu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 691803,
+    "transparent": true
+  },
+  "clean-flat/university-tju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 664653,
+    "transparent": true
+  },
+  "clean-flat/university-tongji-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 464607,
+    "transparent": true
+  },
+  "clean-flat/university-tsinghua-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 704437,
+    "transparent": true
+  },
+  "clean-flat/university-ucas-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 819510,
+    "transparent": true
+  },
+  "clean-flat/university-uestc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 774426,
+    "transparent": true
+  },
+  "clean-flat/university-ustc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 741445,
+    "transparent": true
+  },
+  "clean-flat/university-whu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1188311,
+    "transparent": true
+  },
+  "clean-flat/university-xjtu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 633486,
+    "transparent": true
+  },
+  "clean-flat/university-xmu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 980770,
+    "transparent": true
+  },
+  "clean-flat/university-zju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 729991,
+    "transparent": true
+  },
   "clean-flat/values-hero-background-v1.webp": {
     "width": 2560,
     "height": 1080,
@@ -4089,6 +4329,246 @@
     "width": 1024,
     "height": 1024,
     "bytes": 987733,
+    "transparent": true
+  },
+  "line-wash/university-bit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1026234,
+    "transparent": true
+  },
+  "line-wash/university-bnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 949172,
+    "transparent": true
+  },
+  "line-wash/university-buaa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 967034,
+    "transparent": true
+  },
+  "line-wash/university-cau-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1451434,
+    "transparent": true
+  },
+  "line-wash/university-cqu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1229265,
+    "transparent": true
+  },
+  "line-wash/university-csu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1365831,
+    "transparent": true
+  },
+  "line-wash/university-dlut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1227045,
+    "transparent": true
+  },
+  "line-wash/university-ecnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1447412,
+    "transparent": true
+  },
+  "line-wash/university-fudan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1318356,
+    "transparent": true
+  },
+  "line-wash/university-hit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 806981,
+    "transparent": true
+  },
+  "line-wash/university-hnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1287032,
+    "transparent": true
+  },
+  "line-wash/university-hust-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1129360,
+    "transparent": true
+  },
+  "line-wash/university-jlu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1105007,
+    "transparent": true
+  },
+  "line-wash/university-lzu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1300093,
+    "transparent": true
+  },
+  "line-wash/university-minzu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1172287,
+    "transparent": true
+  },
+  "line-wash/university-nankai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1174064,
+    "transparent": true
+  },
+  "line-wash/university-neu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1430184,
+    "transparent": true
+  },
+  "line-wash/university-nju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1210632,
+    "transparent": true
+  },
+  "line-wash/university-nudt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 931498,
+    "transparent": true
+  },
+  "line-wash/university-nwafu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1397434,
+    "transparent": true
+  },
+  "line-wash/university-nwpu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 988968,
+    "transparent": true
+  },
+  "line-wash/university-ouc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 904531,
+    "transparent": true
+  },
+  "line-wash/university-pku-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1309303,
+    "transparent": true
+  },
+  "line-wash/university-ruc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1199912,
+    "transparent": true
+  },
+  "line-wash/university-scu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1614217,
+    "transparent": true
+  },
+  "line-wash/university-scut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1479364,
+    "transparent": true
+  },
+  "line-wash/university-sdu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1213222,
+    "transparent": true
+  },
+  "line-wash/university-seu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 792255,
+    "transparent": true
+  },
+  "line-wash/university-sjtu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1336726,
+    "transparent": true
+  },
+  "line-wash/university-sysu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1502672,
+    "transparent": true
+  },
+  "line-wash/university-tju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1463609,
+    "transparent": true
+  },
+  "line-wash/university-tongji-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1063882,
+    "transparent": true
+  },
+  "line-wash/university-tsinghua-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1256660,
+    "transparent": true
+  },
+  "line-wash/university-ucas-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1152936,
+    "transparent": true
+  },
+  "line-wash/university-uestc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1285743,
+    "transparent": true
+  },
+  "line-wash/university-ustc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1127974,
+    "transparent": true
+  },
+  "line-wash/university-whu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1587078,
+    "transparent": true
+  },
+  "line-wash/university-xjtu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1185279,
+    "transparent": true
+  },
+  "line-wash/university-xmu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1241454,
+    "transparent": true
+  },
+  "line-wash/university-zju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1047388,
     "transparent": true
   },
   "line-wash/values-hero-background-v1.webp": {
@@ -7485,6 +7965,246 @@
     "width": 1024,
     "height": 1024,
     "bytes": 981814,
+    "transparent": true
+  },
+  "warm-painterly/university-bit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1161459,
+    "transparent": true
+  },
+  "warm-painterly/university-bnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 956606,
+    "transparent": true
+  },
+  "warm-painterly/university-buaa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 973231,
+    "transparent": true
+  },
+  "warm-painterly/university-cau-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1415553,
+    "transparent": true
+  },
+  "warm-painterly/university-cqu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1177484,
+    "transparent": true
+  },
+  "warm-painterly/university-csu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1250834,
+    "transparent": true
+  },
+  "warm-painterly/university-dlut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1229469,
+    "transparent": true
+  },
+  "warm-painterly/university-ecnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1287521,
+    "transparent": true
+  },
+  "warm-painterly/university-fudan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1396274,
+    "transparent": true
+  },
+  "warm-painterly/university-hit-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 770533,
+    "transparent": true
+  },
+  "warm-painterly/university-hnu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1232852,
+    "transparent": true
+  },
+  "warm-painterly/university-hust-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1104719,
+    "transparent": true
+  },
+  "warm-painterly/university-jlu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1047974,
+    "transparent": true
+  },
+  "warm-painterly/university-lzu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1110166,
+    "transparent": true
+  },
+  "warm-painterly/university-minzu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1180874,
+    "transparent": true
+  },
+  "warm-painterly/university-nankai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1262520,
+    "transparent": true
+  },
+  "warm-painterly/university-neu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1346745,
+    "transparent": true
+  },
+  "warm-painterly/university-nju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1219062,
+    "transparent": true
+  },
+  "warm-painterly/university-nudt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 897573,
+    "transparent": true
+  },
+  "warm-painterly/university-nwafu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1420818,
+    "transparent": true
+  },
+  "warm-painterly/university-nwpu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 934771,
+    "transparent": true
+  },
+  "warm-painterly/university-ouc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 879278,
+    "transparent": true
+  },
+  "warm-painterly/university-pku-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1331362,
+    "transparent": true
+  },
+  "warm-painterly/university-ruc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1421929,
+    "transparent": true
+  },
+  "warm-painterly/university-scu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1573079,
+    "transparent": true
+  },
+  "warm-painterly/university-scut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1452044,
+    "transparent": true
+  },
+  "warm-painterly/university-sdu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1216739,
+    "transparent": true
+  },
+  "warm-painterly/university-seu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 777825,
+    "transparent": true
+  },
+  "warm-painterly/university-sjtu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1307439,
+    "transparent": true
+  },
+  "warm-painterly/university-sysu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1504826,
+    "transparent": true
+  },
+  "warm-painterly/university-tju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1463597,
+    "transparent": true
+  },
+  "warm-painterly/university-tongji-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1110514,
+    "transparent": true
+  },
+  "warm-painterly/university-tsinghua-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1374717,
+    "transparent": true
+  },
+  "warm-painterly/university-ucas-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1115371,
+    "transparent": true
+  },
+  "warm-painterly/university-uestc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1216618,
+    "transparent": true
+  },
+  "warm-painterly/university-ustc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 907054,
+    "transparent": true
+  },
+  "warm-painterly/university-whu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1484297,
+    "transparent": true
+  },
+  "warm-painterly/university-xjtu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1111171,
+    "transparent": true
+  },
+  "warm-painterly/university-xmu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1121575,
+    "transparent": true
+  },
+  "warm-painterly/university-zju-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1083826,
     "transparent": true
   },
   "warm-painterly/values-hero-background-v1.webp": {
