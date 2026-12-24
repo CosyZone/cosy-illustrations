@@ -59,6 +59,42 @@
     "bytes": 639957,
     "transparent": true
   },
+  "clean-flat/architecture-diaojiaolou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1020794,
+    "transparent": true
+  },
+  "clean-flat/architecture-huizhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 752461,
+    "transparent": true
+  },
+  "clean-flat/architecture-jiangnan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1083425,
+    "transparent": true
+  },
+  "clean-flat/architecture-siheyuan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 714480,
+    "transparent": true
+  },
+  "clean-flat/architecture-tulou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 906802,
+    "transparent": true
+  },
+  "clean-flat/architecture-yaodong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 725583,
+    "transparent": true
+  },
   "clean-flat/augmented-reality-v4.png": {
     "width": 1536,
     "height": 1024,
@@ -105,6 +141,54 @@
     "width": 1024,
     "height": 1024,
     "bytes": 266021,
+    "transparent": true
+  },
+  "clean-flat/campus-club-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 301801,
+    "transparent": true
+  },
+  "clean-flat/campus-dorm-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 886043,
+    "transparent": true
+  },
+  "clean-flat/campus-exam-week-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 468810,
+    "transparent": true
+  },
+  "clean-flat/campus-first-day-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 543599,
+    "transparent": true
+  },
+  "clean-flat/campus-graduation-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 338458,
+    "transparent": true
+  },
+  "clean-flat/campus-lab-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 286820,
+    "transparent": true
+  },
+  "clean-flat/campus-library-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 237496,
+    "transparent": true
+  },
+  "clean-flat/campus-score-check-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 220772,
     "transparent": true
   },
   "clean-flat/certificate-illustration.png": {
@@ -161,16 +245,70 @@
     "bytes": 341198,
     "transparent": true
   },
+  "clean-flat/city-chengdu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 818001,
+    "transparent": true
+  },
+  "clean-flat/city-hangzhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 779819,
+    "transparent": true
+  },
+  "clean-flat/city-qingdao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 798237,
+    "transparent": true
+  },
+  "clean-flat/city-suzhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 877418,
+    "transparent": true
+  },
+  "clean-flat/city-xiamen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 620768,
+    "transparent": true
+  },
+  "clean-flat/city-xian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 504675,
+    "transparent": true
+  },
+  "clean-flat/cloud-backup-restore-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 379133,
+    "transparent": true
+  },
   "clean-flat/cloud-server-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 97711,
     "transparent": true
   },
+  "clean-flat/cloud-storage-full-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 243642,
+    "transparent": true
+  },
   "clean-flat/cloud-storage-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 530037,
+    "transparent": true
+  },
+  "clean-flat/cloud-sync-conflict-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 386787,
     "transparent": true
   },
   "clean-flat/code-terminal-illustration.png": {
@@ -203,6 +341,42 @@
     "bytes": 56514,
     "transparent": false
   },
+  "clean-flat/costume-dai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 321255,
+    "transparent": true
+  },
+  "clean-flat/costume-hanfu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 367515,
+    "transparent": true
+  },
+  "clean-flat/costume-miao-silver-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 559425,
+    "transparent": true
+  },
+  "clean-flat/costume-mongolian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 510440,
+    "transparent": true
+  },
+  "clean-flat/costume-tibetan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 346342,
+    "transparent": true
+  },
+  "clean-flat/costume-uyghur-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 593948,
+    "transparent": true
+  },
   "clean-flat/cosy-ui-components-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -219,6 +393,42 @@
     "width": 1536,
     "height": 1024,
     "bytes": 734430,
+    "transparent": true
+  },
+  "clean-flat/culture-beijing-opera-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 688012,
+    "transparent": true
+  },
+  "clean-flat/culture-calligraphy-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 244605,
+    "transparent": true
+  },
+  "clean-flat/culture-embroidery-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 435988,
+    "transparent": true
+  },
+  "clean-flat/culture-papercut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 469686,
+    "transparent": true
+  },
+  "clean-flat/culture-shadow-puppet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 355614,
+    "transparent": true
+  },
+  "clean-flat/culture-tea-ceremony-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 347448,
     "transparent": true
   },
   "clean-flat/data-chart-illustration.png": {
@@ -317,6 +527,42 @@
     "bytes": 381501,
     "transparent": true
   },
+  "clean-flat/exam-cpa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 430231,
+    "transparent": true
+  },
+  "clean-flat/exam-ielts-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 480172,
+    "transparent": true
+  },
+  "clean-flat/exam-law-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 289351,
+    "transparent": true
+  },
+  "clean-flat/exam-teacher-cert-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 551173,
+    "transparent": true
+  },
+  "clean-flat/exam-toefl-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 259891,
+    "transparent": true
+  },
+  "clean-flat/exam-zhongkao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 385787,
+    "transparent": true
+  },
   "clean-flat/exams-hero-papers-v1.png": {
     "width": 1024,
     "height": 768,
@@ -341,6 +587,36 @@
     "bytes": 54750,
     "transparent": false
   },
+  "clean-flat/festival-chongyang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 552485,
+    "transparent": true
+  },
+  "clean-flat/festival-chunjie-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 643379,
+    "transparent": true
+  },
+  "clean-flat/festival-duanwu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 514883,
+    "transparent": true
+  },
+  "clean-flat/festival-yuanxiao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 469622,
+    "transparent": true
+  },
+  "clean-flat/festival-zhongqiu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 674197,
+    "transparent": true
+  },
   "clean-flat/file-upload-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -351,6 +627,54 @@
     "width": 1024,
     "height": 1024,
     "bytes": 542960,
+    "transparent": true
+  },
+  "clean-flat/food-candied-hawthorn-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 281655,
+    "transparent": true
+  },
+  "clean-flat/food-dumplings-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 274319,
+    "transparent": true
+  },
+  "clean-flat/food-hotpot-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 626961,
+    "transparent": true
+  },
+  "clean-flat/food-lanzhou-noodles-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 486151,
+    "transparent": true
+  },
+  "clean-flat/food-mooncake-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 421372,
+    "transparent": true
+  },
+  "clean-flat/food-peking-duck-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 490701,
+    "transparent": true
+  },
+  "clean-flat/food-xiaolongbao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 512254,
+    "transparent": true
+  },
+  "clean-flat/food-zongzi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 448282,
     "transparent": true
   },
   "clean-flat/founding-story-hero-background-v1.webp": {
@@ -605,6 +929,42 @@
     "bytes": 481654,
     "transparent": true
   },
+  "clean-flat/life-baking-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 466954,
+    "transparent": true
+  },
+  "clean-flat/life-family-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 374871,
+    "transparent": true
+  },
+  "clean-flat/life-gardening-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 371897,
+    "transparent": true
+  },
+  "clean-flat/life-home-workout-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 301817,
+    "transparent": true
+  },
+  "clean-flat/life-organizing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 291791,
+    "transparent": true
+  },
+  "clean-flat/life-pet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 393252,
+    "transparent": true
+  },
   "clean-flat/loading-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -681,6 +1041,30 @@
     "width": 1024,
     "height": 1024,
     "bytes": 312761,
+    "transparent": true
+  },
+  "clean-flat/mountain-beiyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1001795,
+    "transparent": true
+  },
+  "clean-flat/mountain-huashan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 884022,
+    "transparent": true
+  },
+  "clean-flat/mountain-nanyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 758943,
+    "transparent": true
+  },
+  "clean-flat/mountain-zhongyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 995987,
     "transparent": true
   },
   "clean-flat/music-rhythm-v1.png": {
@@ -1079,10 +1463,28 @@
     "bytes": 397386,
     "transparent": true
   },
+  "clean-flat/security-2fa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 222268,
+    "transparent": true
+  },
+  "clean-flat/security-key-vault-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 309893,
+    "transparent": true
+  },
   "clean-flat/security-lock-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 124030,
+    "transparent": true
+  },
+  "clean-flat/security-privacy-shield-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 589828,
     "transparent": true
   },
   "clean-flat/security-v4.png": {
@@ -1127,6 +1529,150 @@
     "bytes": 453381,
     "transparent": true
   },
+  "clean-flat/solar-bailu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 480930,
+    "transparent": true
+  },
+  "clean-flat/solar-chunfen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 541589,
+    "transparent": true
+  },
+  "clean-flat/solar-chushu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 652970,
+    "transparent": true
+  },
+  "clean-flat/solar-dahan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 424384,
+    "transparent": true
+  },
+  "clean-flat/solar-dashu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 466959,
+    "transparent": true
+  },
+  "clean-flat/solar-daxue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 378564,
+    "transparent": true
+  },
+  "clean-flat/solar-dongzhi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 303181,
+    "transparent": true
+  },
+  "clean-flat/solar-guyu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 565316,
+    "transparent": true
+  },
+  "clean-flat/solar-hanlu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 457899,
+    "transparent": true
+  },
+  "clean-flat/solar-jingzhe-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 439032,
+    "transparent": true
+  },
+  "clean-flat/solar-lichun-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 476840,
+    "transparent": true
+  },
+  "clean-flat/solar-lidong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 417887,
+    "transparent": true
+  },
+  "clean-flat/solar-liqiu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 557415,
+    "transparent": true
+  },
+  "clean-flat/solar-lixia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 500503,
+    "transparent": true
+  },
+  "clean-flat/solar-mangzhong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 456843,
+    "transparent": true
+  },
+  "clean-flat/solar-qingming-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 537510,
+    "transparent": true
+  },
+  "clean-flat/solar-qiufen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 472059,
+    "transparent": true
+  },
+  "clean-flat/solar-shuangjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 650462,
+    "transparent": true
+  },
+  "clean-flat/solar-xiaohan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 387528,
+    "transparent": true
+  },
+  "clean-flat/solar-xiaoman-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 613660,
+    "transparent": true
+  },
+  "clean-flat/solar-xiaoshu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 418117,
+    "transparent": true
+  },
+  "clean-flat/solar-xiaoxue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 633200,
+    "transparent": true
+  },
+  "clean-flat/solar-xiazhi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 722758,
+    "transparent": true
+  },
+  "clean-flat/solar-yushui-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 478704,
+    "transparent": true
+  },
   "clean-flat/something-went-wrong-v4.png": {
     "width": 1024,
     "height": 1024,
@@ -1145,10 +1691,130 @@
     "bytes": 348690,
     "transparent": true
   },
+  "clean-flat/state-empty-data-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 262881,
+    "transparent": true
+  },
+  "clean-flat/state-loading-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 278096,
+    "transparent": true
+  },
+  "clean-flat/state-reviewing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 316969,
+    "transparent": true
+  },
+  "clean-flat/state-timeout-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 329282,
+    "transparent": true
+  },
+  "clean-flat/state-unread-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 251766,
+    "transparent": true
+  },
+  "clean-flat/state-update-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 292966,
+    "transparent": true
+  },
+  "clean-flat/state-verifying-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 263139,
+    "transparent": true
+  },
+  "clean-flat/state-warning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 178293,
+    "transparent": true
+  },
   "clean-flat/storefront-market-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 401910,
+    "transparent": true
+  },
+  "clean-flat/subject-art-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 385419,
+    "transparent": true
+  },
+  "clean-flat/subject-biology-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 464931,
+    "transparent": true
+  },
+  "clean-flat/subject-chemistry-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 307038,
+    "transparent": true
+  },
+  "clean-flat/subject-chinese-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 381351,
+    "transparent": true
+  },
+  "clean-flat/subject-english-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 335178,
+    "transparent": true
+  },
+  "clean-flat/subject-geography-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 387624,
+    "transparent": true
+  },
+  "clean-flat/subject-history-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 424752,
+    "transparent": true
+  },
+  "clean-flat/subject-it-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 362926,
+    "transparent": true
+  },
+  "clean-flat/subject-math-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 397399,
+    "transparent": true
+  },
+  "clean-flat/subject-pe-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 311861,
+    "transparent": true
+  },
+  "clean-flat/subject-physics-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 293851,
+    "transparent": true
+  },
+  "clean-flat/subject-politics-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 282058,
     "transparent": true
   },
   "clean-flat/success-illustration.png": {
@@ -1283,6 +1949,84 @@
     "bytes": 423630,
     "transparent": true
   },
+  "clean-flat/work-collab-doc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 402454,
+    "transparent": true
+  },
+  "clean-flat/work-focus-timer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 279310,
+    "transparent": true
+  },
+  "clean-flat/work-habit-tracker-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 215745,
+    "transparent": true
+  },
+  "clean-flat/work-handoff-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 273957,
+    "transparent": true
+  },
+  "clean-flat/work-incident-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 268280,
+    "transparent": true
+  },
+  "clean-flat/work-release-checklist-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 305170,
+    "transparent": true
+  },
+  "clean-flat/work-todo-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 336847,
+    "transparent": true
+  },
+  "clean-flat/world-egypt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 732248,
+    "transparent": true
+  },
+  "clean-flat/world-france-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 687915,
+    "transparent": true
+  },
+  "clean-flat/world-greece-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 629708,
+    "transparent": true
+  },
+  "clean-flat/world-italy-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 484632,
+    "transparent": true
+  },
+  "clean-flat/world-japan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 756716,
+    "transparent": true
+  },
+  "clean-flat/world-uk-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 317696,
+    "transparent": true
+  },
   "clean-flat/writing-workshop-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -1349,6 +2093,42 @@
     "bytes": 1433707,
     "transparent": true
   },
+  "line-wash/architecture-diaojiaolou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1393622,
+    "transparent": true
+  },
+  "line-wash/architecture-huizhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1104513,
+    "transparent": true
+  },
+  "line-wash/architecture-jiangnan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1413746,
+    "transparent": true
+  },
+  "line-wash/architecture-siheyuan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1030232,
+    "transparent": true
+  },
+  "line-wash/architecture-tulou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1412113,
+    "transparent": true
+  },
+  "line-wash/architecture-yaodong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1209241,
+    "transparent": true
+  },
   "line-wash/augmented-reality-v4.png": {
     "width": 1536,
     "height": 1024,
@@ -1395,6 +2175,54 @@
     "width": 1024,
     "height": 1024,
     "bytes": 639774,
+    "transparent": true
+  },
+  "line-wash/campus-club-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 720852,
+    "transparent": true
+  },
+  "line-wash/campus-dorm-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 966003,
+    "transparent": true
+  },
+  "line-wash/campus-exam-week-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 783742,
+    "transparent": true
+  },
+  "line-wash/campus-first-day-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 887347,
+    "transparent": true
+  },
+  "line-wash/campus-graduation-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 613199,
+    "transparent": true
+  },
+  "line-wash/campus-lab-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 588426,
+    "transparent": true
+  },
+  "line-wash/campus-library-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 429859,
+    "transparent": true
+  },
+  "line-wash/campus-score-check-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 380675,
     "transparent": true
   },
   "line-wash/certificate-illustration.png": {
@@ -1451,16 +2279,70 @@
     "bytes": 1206594,
     "transparent": true
   },
+  "line-wash/city-chengdu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1212329,
+    "transparent": true
+  },
+  "line-wash/city-hangzhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1202963,
+    "transparent": true
+  },
+  "line-wash/city-qingdao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1499490,
+    "transparent": true
+  },
+  "line-wash/city-suzhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1304657,
+    "transparent": true
+  },
+  "line-wash/city-xiamen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1220896,
+    "transparent": true
+  },
+  "line-wash/city-xian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 865565,
+    "transparent": true
+  },
+  "line-wash/cloud-backup-restore-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 709762,
+    "transparent": true
+  },
   "line-wash/cloud-server-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 430116,
     "transparent": true
   },
+  "line-wash/cloud-storage-full-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 652633,
+    "transparent": true
+  },
   "line-wash/cloud-storage-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1394320,
+    "transparent": true
+  },
+  "line-wash/cloud-sync-conflict-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 824922,
     "transparent": true
   },
   "line-wash/code-terminal-illustration.png": {
@@ -1493,6 +2375,42 @@
     "bytes": 80652,
     "transparent": false
   },
+  "line-wash/costume-dai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 506094,
+    "transparent": true
+  },
+  "line-wash/costume-hanfu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 861157,
+    "transparent": true
+  },
+  "line-wash/costume-miao-silver-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 805015,
+    "transparent": true
+  },
+  "line-wash/costume-mongolian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 852169,
+    "transparent": true
+  },
+  "line-wash/costume-tibetan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 677832,
+    "transparent": true
+  },
+  "line-wash/costume-uyghur-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 797204,
+    "transparent": true
+  },
   "line-wash/cosy-ui-components-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -1509,6 +2427,42 @@
     "width": 1536,
     "height": 1024,
     "bytes": 1464878,
+    "transparent": true
+  },
+  "line-wash/culture-beijing-opera-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1002902,
+    "transparent": true
+  },
+  "line-wash/culture-calligraphy-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 500074,
+    "transparent": true
+  },
+  "line-wash/culture-embroidery-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 674443,
+    "transparent": true
+  },
+  "line-wash/culture-papercut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 680750,
+    "transparent": true
+  },
+  "line-wash/culture-shadow-puppet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 562744,
+    "transparent": true
+  },
+  "line-wash/culture-tea-ceremony-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 555700,
     "transparent": true
   },
   "line-wash/data-chart-illustration.png": {
@@ -1607,6 +2561,42 @@
     "bytes": 456632,
     "transparent": true
   },
+  "line-wash/exam-cpa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 621048,
+    "transparent": true
+  },
+  "line-wash/exam-ielts-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 864984,
+    "transparent": true
+  },
+  "line-wash/exam-law-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 720039,
+    "transparent": true
+  },
+  "line-wash/exam-teacher-cert-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 916908,
+    "transparent": true
+  },
+  "line-wash/exam-toefl-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 489649,
+    "transparent": true
+  },
+  "line-wash/exam-zhongkao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 749935,
+    "transparent": true
+  },
   "line-wash/exams-hero-papers-v1.png": {
     "width": 1536,
     "height": 1024,
@@ -1631,6 +2621,36 @@
     "bytes": 85178,
     "transparent": false
   },
+  "line-wash/festival-chongyang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 895360,
+    "transparent": true
+  },
+  "line-wash/festival-chunjie-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1076295,
+    "transparent": true
+  },
+  "line-wash/festival-duanwu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 773877,
+    "transparent": true
+  },
+  "line-wash/festival-yuanxiao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 812924,
+    "transparent": true
+  },
+  "line-wash/festival-zhongqiu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1236414,
+    "transparent": true
+  },
   "line-wash/file-upload-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -1641,6 +2661,54 @@
     "width": 1024,
     "height": 1024,
     "bytes": 1353812,
+    "transparent": true
+  },
+  "line-wash/food-candied-hawthorn-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 504918,
+    "transparent": true
+  },
+  "line-wash/food-dumplings-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 434747,
+    "transparent": true
+  },
+  "line-wash/food-hotpot-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 764576,
+    "transparent": true
+  },
+  "line-wash/food-lanzhou-noodles-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 949653,
+    "transparent": true
+  },
+  "line-wash/food-mooncake-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 775718,
+    "transparent": true
+  },
+  "line-wash/food-peking-duck-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 770848,
+    "transparent": true
+  },
+  "line-wash/food-xiaolongbao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 690480,
+    "transparent": true
+  },
+  "line-wash/food-zongzi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 711610,
     "transparent": true
   },
   "line-wash/founding-story-hero-background-v1.webp": {
@@ -1895,6 +2963,42 @@
     "bytes": 1783012,
     "transparent": true
   },
+  "line-wash/life-baking-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 771871,
+    "transparent": true
+  },
+  "line-wash/life-family-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 632783,
+    "transparent": true
+  },
+  "line-wash/life-gardening-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 644294,
+    "transparent": true
+  },
+  "line-wash/life-home-workout-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 901716,
+    "transparent": true
+  },
+  "line-wash/life-organizing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 635580,
+    "transparent": true
+  },
+  "line-wash/life-pet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 646354,
+    "transparent": true
+  },
   "line-wash/loading-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -1971,6 +3075,30 @@
     "width": 1024,
     "height": 1024,
     "bytes": 716464,
+    "transparent": true
+  },
+  "line-wash/mountain-beiyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1475704,
+    "transparent": true
+  },
+  "line-wash/mountain-huashan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1558019,
+    "transparent": true
+  },
+  "line-wash/mountain-nanyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1177736,
+    "transparent": true
+  },
+  "line-wash/mountain-zhongyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1438581,
     "transparent": true
   },
   "line-wash/music-rhythm-v1.png": {
@@ -2369,10 +3497,28 @@
     "bytes": 1165521,
     "transparent": true
   },
+  "line-wash/security-2fa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 588769,
+    "transparent": true
+  },
+  "line-wash/security-key-vault-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 584763,
+    "transparent": true
+  },
   "line-wash/security-lock-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 463758,
+    "transparent": true
+  },
+  "line-wash/security-privacy-shield-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1014573,
     "transparent": true
   },
   "line-wash/security-v4.png": {
@@ -2417,6 +3563,150 @@
     "bytes": 1460085,
     "transparent": true
   },
+  "line-wash/solar-bailu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 650701,
+    "transparent": true
+  },
+  "line-wash/solar-chunfen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 704370,
+    "transparent": true
+  },
+  "line-wash/solar-chushu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 815803,
+    "transparent": true
+  },
+  "line-wash/solar-dahan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 807361,
+    "transparent": true
+  },
+  "line-wash/solar-dashu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 761726,
+    "transparent": true
+  },
+  "line-wash/solar-daxue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 621968,
+    "transparent": true
+  },
+  "line-wash/solar-dongzhi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 500480,
+    "transparent": true
+  },
+  "line-wash/solar-guyu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1219153,
+    "transparent": true
+  },
+  "line-wash/solar-hanlu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 855335,
+    "transparent": true
+  },
+  "line-wash/solar-jingzhe-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 835437,
+    "transparent": true
+  },
+  "line-wash/solar-lichun-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 983863,
+    "transparent": true
+  },
+  "line-wash/solar-lidong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 876167,
+    "transparent": true
+  },
+  "line-wash/solar-liqiu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 899155,
+    "transparent": true
+  },
+  "line-wash/solar-lixia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1107998,
+    "transparent": true
+  },
+  "line-wash/solar-mangzhong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 584446,
+    "transparent": true
+  },
+  "line-wash/solar-qingming-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1053130,
+    "transparent": true
+  },
+  "line-wash/solar-qiufen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 825931,
+    "transparent": true
+  },
+  "line-wash/solar-shuangjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1058836,
+    "transparent": true
+  },
+  "line-wash/solar-xiaohan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 742644,
+    "transparent": true
+  },
+  "line-wash/solar-xiaoman-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 844310,
+    "transparent": true
+  },
+  "line-wash/solar-xiaoshu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 647738,
+    "transparent": true
+  },
+  "line-wash/solar-xiaoxue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1151777,
+    "transparent": true
+  },
+  "line-wash/solar-xiazhi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1148947,
+    "transparent": true
+  },
+  "line-wash/solar-yushui-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 913133,
+    "transparent": true
+  },
   "line-wash/something-went-wrong-v4.png": {
     "width": 1024,
     "height": 1024,
@@ -2435,10 +3725,130 @@
     "bytes": 1044328,
     "transparent": true
   },
+  "line-wash/state-empty-data-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 500071,
+    "transparent": true
+  },
+  "line-wash/state-loading-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 689516,
+    "transparent": true
+  },
+  "line-wash/state-reviewing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 643137,
+    "transparent": true
+  },
+  "line-wash/state-timeout-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 895347,
+    "transparent": true
+  },
+  "line-wash/state-unread-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 560523,
+    "transparent": true
+  },
+  "line-wash/state-update-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 656230,
+    "transparent": true
+  },
+  "line-wash/state-verifying-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 659372,
+    "transparent": true
+  },
+  "line-wash/state-warning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 496093,
+    "transparent": true
+  },
   "line-wash/storefront-market-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1330300,
+    "transparent": true
+  },
+  "line-wash/subject-art-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 643219,
+    "transparent": true
+  },
+  "line-wash/subject-biology-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 599742,
+    "transparent": true
+  },
+  "line-wash/subject-chemistry-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 668933,
+    "transparent": true
+  },
+  "line-wash/subject-chinese-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 604846,
+    "transparent": true
+  },
+  "line-wash/subject-english-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 726231,
+    "transparent": true
+  },
+  "line-wash/subject-geography-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 634761,
+    "transparent": true
+  },
+  "line-wash/subject-history-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 652116,
+    "transparent": true
+  },
+  "line-wash/subject-it-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 730138,
+    "transparent": true
+  },
+  "line-wash/subject-math-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 824207,
+    "transparent": true
+  },
+  "line-wash/subject-pe-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 646815,
+    "transparent": true
+  },
+  "line-wash/subject-physics-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 493975,
+    "transparent": true
+  },
+  "line-wash/subject-politics-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 530755,
     "transparent": true
   },
   "line-wash/success-illustration.png": {
@@ -2571,6 +3981,84 @@
     "width": 1024,
     "height": 1024,
     "bytes": 948454,
+    "transparent": true
+  },
+  "line-wash/work-collab-doc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 873926,
+    "transparent": true
+  },
+  "line-wash/work-focus-timer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 519758,
+    "transparent": true
+  },
+  "line-wash/work-habit-tracker-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 411605,
+    "transparent": true
+  },
+  "line-wash/work-handoff-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 609870,
+    "transparent": true
+  },
+  "line-wash/work-incident-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 702978,
+    "transparent": true
+  },
+  "line-wash/work-release-checklist-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 610228,
+    "transparent": true
+  },
+  "line-wash/work-todo-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 708700,
+    "transparent": true
+  },
+  "line-wash/world-egypt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1099620,
+    "transparent": true
+  },
+  "line-wash/world-france-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1023290,
+    "transparent": true
+  },
+  "line-wash/world-greece-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 997320,
+    "transparent": true
+  },
+  "line-wash/world-italy-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 745969,
+    "transparent": true
+  },
+  "line-wash/world-japan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1038135,
+    "transparent": true
+  },
+  "line-wash/world-uk-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 612594,
     "transparent": true
   },
   "line-wash/writing-workshop-v1.png": {
@@ -3413,6 +4901,210 @@
     "bytes": 1228204,
     "transparent": true
   },
+  "toon-3d/region-anhui-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1571559,
+    "transparent": true
+  },
+  "toon-3d/region-beijing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1038747,
+    "transparent": true
+  },
+  "toon-3d/region-chongqing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1443258,
+    "transparent": true
+  },
+  "toon-3d/region-fujian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1371763,
+    "transparent": true
+  },
+  "toon-3d/region-gansu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1289968,
+    "transparent": true
+  },
+  "toon-3d/region-guangdong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 851523,
+    "transparent": true
+  },
+  "toon-3d/region-guangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1519657,
+    "transparent": true
+  },
+  "toon-3d/region-guizhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1789840,
+    "transparent": true
+  },
+  "toon-3d/region-hainan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1164817,
+    "transparent": true
+  },
+  "toon-3d/region-hebei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1280867,
+    "transparent": true
+  },
+  "toon-3d/region-heilongjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1399622,
+    "transparent": true
+  },
+  "toon-3d/region-henan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1606317,
+    "transparent": true
+  },
+  "toon-3d/region-hong-kong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1425478,
+    "transparent": true
+  },
+  "toon-3d/region-hubei-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1181967,
+    "transparent": true
+  },
+  "toon-3d/region-hunan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1468005,
+    "transparent": true
+  },
+  "toon-3d/region-inner-mongolia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 795409,
+    "transparent": true
+  },
+  "toon-3d/region-jiangsu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1218391,
+    "transparent": true
+  },
+  "toon-3d/region-jiangxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1494882,
+    "transparent": true
+  },
+  "toon-3d/region-jilin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1213499,
+    "transparent": true
+  },
+  "toon-3d/region-liaoning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 698576,
+    "transparent": true
+  },
+  "toon-3d/region-macau-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1016271,
+    "transparent": true
+  },
+  "toon-3d/region-ningxia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1197354,
+    "transparent": true
+  },
+  "toon-3d/region-qinghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1434039,
+    "transparent": true
+  },
+  "toon-3d/region-shaanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1210822,
+    "transparent": true
+  },
+  "toon-3d/region-shandong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1636970,
+    "transparent": true
+  },
+  "toon-3d/region-shanghai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 859585,
+    "transparent": true
+  },
+  "toon-3d/region-shanxi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1397496,
+    "transparent": true
+  },
+  "toon-3d/region-sichuan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1290586,
+    "transparent": true
+  },
+  "toon-3d/region-taiwan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1208792,
+    "transparent": true
+  },
+  "toon-3d/region-tianjin-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 736687,
+    "transparent": true
+  },
+  "toon-3d/region-tibet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1169985,
+    "transparent": true
+  },
+  "toon-3d/region-xinjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1401940,
+    "transparent": true
+  },
+  "toon-3d/region-yunnan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1686305,
+    "transparent": true
+  },
+  "toon-3d/region-zhejiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1311823,
+    "transparent": true
+  },
   "toon-3d/retro-handheld-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -3725,6 +5417,42 @@
     "bytes": 1614674,
     "transparent": true
   },
+  "warm-painterly/architecture-diaojiaolou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1465591,
+    "transparent": true
+  },
+  "warm-painterly/architecture-huizhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1106260,
+    "transparent": true
+  },
+  "warm-painterly/architecture-jiangnan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1488908,
+    "transparent": true
+  },
+  "warm-painterly/architecture-siheyuan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1044316,
+    "transparent": true
+  },
+  "warm-painterly/architecture-tulou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1283434,
+    "transparent": true
+  },
+  "warm-painterly/architecture-yaodong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1173803,
+    "transparent": true
+  },
   "warm-painterly/augmented-reality-v4.png": {
     "width": 1536,
     "height": 1024,
@@ -3771,6 +5499,54 @@
     "width": 1024,
     "height": 1024,
     "bytes": 967728,
+    "transparent": true
+  },
+  "warm-painterly/campus-club-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 665021,
+    "transparent": true
+  },
+  "warm-painterly/campus-dorm-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1248927,
+    "transparent": true
+  },
+  "warm-painterly/campus-exam-week-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 770445,
+    "transparent": true
+  },
+  "warm-painterly/campus-first-day-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 757309,
+    "transparent": true
+  },
+  "warm-painterly/campus-graduation-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 676004,
+    "transparent": true
+  },
+  "warm-painterly/campus-lab-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 544289,
+    "transparent": true
+  },
+  "warm-painterly/campus-library-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 945342,
+    "transparent": true
+  },
+  "warm-painterly/campus-score-check-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 360488,
     "transparent": true
   },
   "warm-painterly/certificate-illustration.png": {
@@ -3827,16 +5603,70 @@
     "bytes": 967097,
     "transparent": true
   },
+  "warm-painterly/city-chengdu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1091237,
+    "transparent": true
+  },
+  "warm-painterly/city-hangzhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1181849,
+    "transparent": true
+  },
+  "warm-painterly/city-qingdao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1400405,
+    "transparent": true
+  },
+  "warm-painterly/city-suzhou-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1342575,
+    "transparent": true
+  },
+  "warm-painterly/city-xiamen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1270435,
+    "transparent": true
+  },
+  "warm-painterly/city-xian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 857686,
+    "transparent": true
+  },
+  "warm-painterly/cloud-backup-restore-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 901951,
+    "transparent": true
+  },
   "warm-painterly/cloud-server-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 621058,
     "transparent": true
   },
+  "warm-painterly/cloud-storage-full-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 570546,
+    "transparent": true
+  },
   "warm-painterly/cloud-storage-v4.png": {
     "width": 1536,
     "height": 1024,
     "bytes": 1476074,
+    "transparent": true
+  },
+  "warm-painterly/cloud-sync-conflict-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1129777,
     "transparent": true
   },
   "warm-painterly/code-terminal-illustration.png": {
@@ -3869,6 +5699,42 @@
     "bytes": 37638,
     "transparent": false
   },
+  "warm-painterly/costume-dai-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 515101,
+    "transparent": true
+  },
+  "warm-painterly/costume-hanfu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 788874,
+    "transparent": true
+  },
+  "warm-painterly/costume-miao-silver-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 792862,
+    "transparent": true
+  },
+  "warm-painterly/costume-mongolian-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 840197,
+    "transparent": true
+  },
+  "warm-painterly/costume-tibetan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 694786,
+    "transparent": true
+  },
+  "warm-painterly/costume-uyghur-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 839941,
+    "transparent": true
+  },
   "warm-painterly/cosy-ui-components-v1.png": {
     "width": 1024,
     "height": 1024,
@@ -3885,6 +5751,42 @@
     "width": 1108,
     "height": 724,
     "bytes": 71518,
+    "transparent": true
+  },
+  "warm-painterly/culture-beijing-opera-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 936642,
+    "transparent": true
+  },
+  "warm-painterly/culture-calligraphy-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 474106,
+    "transparent": true
+  },
+  "warm-painterly/culture-embroidery-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 749386,
+    "transparent": true
+  },
+  "warm-painterly/culture-papercut-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 638613,
+    "transparent": true
+  },
+  "warm-painterly/culture-shadow-puppet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 609701,
+    "transparent": true
+  },
+  "warm-painterly/culture-tea-ceremony-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 584037,
     "transparent": true
   },
   "warm-painterly/data-chart-illustration.png": {
@@ -3983,6 +5885,42 @@
     "bytes": 1139871,
     "transparent": true
   },
+  "warm-painterly/exam-cpa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 842922,
+    "transparent": true
+  },
+  "warm-painterly/exam-ielts-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 706215,
+    "transparent": true
+  },
+  "warm-painterly/exam-law-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 608135,
+    "transparent": true
+  },
+  "warm-painterly/exam-teacher-cert-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1026690,
+    "transparent": true
+  },
+  "warm-painterly/exam-toefl-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 444008,
+    "transparent": true
+  },
+  "warm-painterly/exam-zhongkao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 709052,
+    "transparent": true
+  },
   "warm-painterly/exams-hero-papers-v1.webp": {
     "width": 875,
     "height": 753,
@@ -4007,6 +5945,36 @@
     "bytes": 37668,
     "transparent": false
   },
+  "warm-painterly/festival-chongyang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 913367,
+    "transparent": true
+  },
+  "warm-painterly/festival-chunjie-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1106972,
+    "transparent": true
+  },
+  "warm-painterly/festival-duanwu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 763481,
+    "transparent": true
+  },
+  "warm-painterly/festival-yuanxiao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 774162,
+    "transparent": true
+  },
+  "warm-painterly/festival-zhongqiu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1185528,
+    "transparent": true
+  },
   "warm-painterly/file-upload-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -4017,6 +5985,54 @@
     "width": 1024,
     "height": 1024,
     "bytes": 1420513,
+    "transparent": true
+  },
+  "warm-painterly/food-candied-hawthorn-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 518025,
+    "transparent": true
+  },
+  "warm-painterly/food-dumplings-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 452157,
+    "transparent": true
+  },
+  "warm-painterly/food-hotpot-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 868725,
+    "transparent": true
+  },
+  "warm-painterly/food-lanzhou-noodles-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 988224,
+    "transparent": true
+  },
+  "warm-painterly/food-mooncake-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 756042,
+    "transparent": true
+  },
+  "warm-painterly/food-peking-duck-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 850366,
+    "transparent": true
+  },
+  "warm-painterly/food-xiaolongbao-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 702683,
+    "transparent": true
+  },
+  "warm-painterly/food-zongzi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 818775,
     "transparent": true
   },
   "warm-painterly/founding-story-hero-background-v1.webp": {
@@ -4271,6 +6287,42 @@
     "bytes": 1871893,
     "transparent": true
   },
+  "warm-painterly/life-baking-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 826428,
+    "transparent": true
+  },
+  "warm-painterly/life-family-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 633440,
+    "transparent": true
+  },
+  "warm-painterly/life-gardening-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 585358,
+    "transparent": true
+  },
+  "warm-painterly/life-home-workout-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 748696,
+    "transparent": true
+  },
+  "warm-painterly/life-organizing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 610766,
+    "transparent": true
+  },
+  "warm-painterly/life-pet-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 745810,
+    "transparent": true
+  },
   "warm-painterly/loading-illustration.png": {
     "width": 1536,
     "height": 1024,
@@ -4347,6 +6399,30 @@
     "width": 1024,
     "height": 1024,
     "bytes": 983599,
+    "transparent": true
+  },
+  "warm-painterly/mountain-beiyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1439550,
+    "transparent": true
+  },
+  "warm-painterly/mountain-huashan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1617476,
+    "transparent": true
+  },
+  "warm-painterly/mountain-nanyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1202647,
+    "transparent": true
+  },
+  "warm-painterly/mountain-zhongyue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1448088,
     "transparent": true
   },
   "warm-painterly/music-rhythm-v1.png": {
@@ -4745,10 +6821,28 @@
     "bytes": 1197904,
     "transparent": true
   },
+  "warm-painterly/security-2fa-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 474072,
+    "transparent": true
+  },
+  "warm-painterly/security-key-vault-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 575902,
+    "transparent": true
+  },
   "warm-painterly/security-lock-illustration.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 838344,
+    "transparent": true
+  },
+  "warm-painterly/security-privacy-shield-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 824559,
     "transparent": true
   },
   "warm-painterly/security-v4.png": {
@@ -4793,6 +6887,150 @@
     "bytes": 1369803,
     "transparent": true
   },
+  "warm-painterly/solar-bailu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 658382,
+    "transparent": true
+  },
+  "warm-painterly/solar-chunfen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1184312,
+    "transparent": true
+  },
+  "warm-painterly/solar-chushu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 937819,
+    "transparent": true
+  },
+  "warm-painterly/solar-dahan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 685288,
+    "transparent": true
+  },
+  "warm-painterly/solar-dashu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 750099,
+    "transparent": true
+  },
+  "warm-painterly/solar-daxue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 629763,
+    "transparent": true
+  },
+  "warm-painterly/solar-dongzhi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 515959,
+    "transparent": true
+  },
+  "warm-painterly/solar-guyu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1145956,
+    "transparent": true
+  },
+  "warm-painterly/solar-hanlu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 860963,
+    "transparent": true
+  },
+  "warm-painterly/solar-jingzhe-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 847161,
+    "transparent": true
+  },
+  "warm-painterly/solar-lichun-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 975676,
+    "transparent": true
+  },
+  "warm-painterly/solar-lidong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 811712,
+    "transparent": true
+  },
+  "warm-painterly/solar-liqiu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 918534,
+    "transparent": true
+  },
+  "warm-painterly/solar-lixia-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1081866,
+    "transparent": true
+  },
+  "warm-painterly/solar-mangzhong-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 746730,
+    "transparent": true
+  },
+  "warm-painterly/solar-qingming-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1331767,
+    "transparent": true
+  },
+  "warm-painterly/solar-qiufen-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 810032,
+    "transparent": true
+  },
+  "warm-painterly/solar-shuangjiang-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 994937,
+    "transparent": true
+  },
+  "warm-painterly/solar-xiaohan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 721914,
+    "transparent": true
+  },
+  "warm-painterly/solar-xiaoman-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 829393,
+    "transparent": true
+  },
+  "warm-painterly/solar-xiaoshu-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 664155,
+    "transparent": true
+  },
+  "warm-painterly/solar-xiaoxue-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1144572,
+    "transparent": true
+  },
+  "warm-painterly/solar-xiazhi-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1287598,
+    "transparent": true
+  },
+  "warm-painterly/solar-yushui-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 925368,
+    "transparent": true
+  },
   "warm-painterly/something-went-wrong-v4.png": {
     "width": 1254,
     "height": 1254,
@@ -4811,10 +7049,130 @@
     "bytes": 1149678,
     "transparent": true
   },
+  "warm-painterly/state-empty-data-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 425488,
+    "transparent": true
+  },
+  "warm-painterly/state-loading-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 605827,
+    "transparent": true
+  },
+  "warm-painterly/state-reviewing-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 548080,
+    "transparent": true
+  },
+  "warm-painterly/state-timeout-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 820270,
+    "transparent": true
+  },
+  "warm-painterly/state-unread-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 531441,
+    "transparent": true
+  },
+  "warm-painterly/state-update-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 374115,
+    "transparent": true
+  },
+  "warm-painterly/state-verifying-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 599418,
+    "transparent": true
+  },
+  "warm-painterly/state-warning-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 443713,
+    "transparent": true
+  },
   "warm-painterly/storefront-market-v1.png": {
     "width": 1024,
     "height": 1024,
     "bytes": 1426109,
+    "transparent": true
+  },
+  "warm-painterly/subject-art-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 609388,
+    "transparent": true
+  },
+  "warm-painterly/subject-biology-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 746267,
+    "transparent": true
+  },
+  "warm-painterly/subject-chemistry-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 614685,
+    "transparent": true
+  },
+  "warm-painterly/subject-chinese-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 678779,
+    "transparent": true
+  },
+  "warm-painterly/subject-english-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 713141,
+    "transparent": true
+  },
+  "warm-painterly/subject-geography-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 623358,
+    "transparent": true
+  },
+  "warm-painterly/subject-history-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 805793,
+    "transparent": true
+  },
+  "warm-painterly/subject-it-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 697486,
+    "transparent": true
+  },
+  "warm-painterly/subject-math-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 781839,
+    "transparent": true
+  },
+  "warm-painterly/subject-pe-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 674043,
+    "transparent": true
+  },
+  "warm-painterly/subject-physics-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 496644,
+    "transparent": true
+  },
+  "warm-painterly/subject-politics-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 501101,
     "transparent": true
   },
   "warm-painterly/success-illustration.png": {
@@ -4947,6 +7305,84 @@
     "width": 1254,
     "height": 1254,
     "bytes": 961817,
+    "transparent": true
+  },
+  "warm-painterly/work-collab-doc-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 898005,
+    "transparent": true
+  },
+  "warm-painterly/work-focus-timer-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 496429,
+    "transparent": true
+  },
+  "warm-painterly/work-habit-tracker-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 323591,
+    "transparent": true
+  },
+  "warm-painterly/work-handoff-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 547961,
+    "transparent": true
+  },
+  "warm-painterly/work-incident-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 708680,
+    "transparent": true
+  },
+  "warm-painterly/work-release-checklist-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 558762,
+    "transparent": true
+  },
+  "warm-painterly/work-todo-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 671508,
+    "transparent": true
+  },
+  "warm-painterly/world-egypt-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1165522,
+    "transparent": true
+  },
+  "warm-painterly/world-france-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 852201,
+    "transparent": true
+  },
+  "warm-painterly/world-greece-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 981750,
+    "transparent": true
+  },
+  "warm-painterly/world-italy-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 711220,
+    "transparent": true
+  },
+  "warm-painterly/world-japan-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1038001,
+    "transparent": true
+  },
+  "warm-painterly/world-uk-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 601938,
     "transparent": true
   },
   "warm-painterly/writing-workshop-v1.png": {
