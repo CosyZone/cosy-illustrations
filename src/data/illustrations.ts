@@ -2332,6 +2332,26 @@ const META: Record<string, RawMeta> = {
 		category: "states",
 		tags: ["等待验证","验证","状态","盾牌","验证码","verifying","state","states"],
 	},
+
+	"external-leaving-door-v1.png": {
+		title: "离开本站 · 门与纸飞机",
+		titleEn: "Leaving site · Open door and paper plane",
+		description:
+			"微开的深蓝拱门、向外飞出的纸飞机与方向路牌，适合离开本站、外部链接与跳转确认提示。",
+		category: "states",
+		tags: [
+			"离开本站",
+			"外部链接",
+			"跳转提示",
+			"门",
+			"纸飞机",
+			"路牌",
+			"状态",
+			"external",
+			"redirect",
+			"leaving",
+		],
+	},
 	"work-focus-timer-v1.png": {
 		title: "专注计时 · 番茄钟",
 		titleEn: "Focus Timer · Tomato Timer and Headphones",

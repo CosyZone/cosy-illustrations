@@ -623,6 +623,12 @@
     "bytes": 360049,
     "transparent": true
   },
+  "clean-flat/external-leaving-door-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 254018,
+    "transparent": true
+  },
   "clean-flat/feedback-hero-background-v1.webp": {
     "width": 2560,
     "height": 1080,
@@ -2969,6 +2975,12 @@
     "bytes": 1426424,
     "transparent": true
   },
+  "line-wash/external-leaving-door-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 573013,
+    "transparent": true
+  },
   "line-wash/feedback-hero-background-v1.webp": {
     "width": 2058,
     "height": 764,
@@ -5027,6 +5039,12 @@
     "bytes": 1287196,
     "transparent": true
   },
+  "toon-3d/external-leaving-door-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 262454,
+    "transparent": true
+  },
   "toon-3d/feedback-hero-background-v1.webp": {
     "width": 2058,
     "height": 764,
@@ -6603,6 +6621,12 @@
     "width": 947,
     "height": 663,
     "bytes": 55978,
+    "transparent": true
+  },
+  "warm-painterly/external-leaving-door-v1.png": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 580838,
     "transparent": true
   },
   "warm-painterly/feedback-hero-background-v1.webp": {
